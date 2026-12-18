@@ -1,0 +1,37 @@
+before (cold start true):
+  Spider-Man: Brand New Day (2026, en, Science Fiction/Action/Adventure)
+  Breaking Bad (2008, en, Drama/Crime)
+  Mirror Game (2016, bn, Crime/Mystery/Thriller)
+  Bad Day (2026, en, Comedy)
+  Band of Brothers (2001, en, Drama/War & Politics)
+  Abby Sen (2015, bn, Comedy/Drama/Science Fiction)
+  The Odyssey (2026, en, Adventure/Action/Fantasy)
+  The Shawshank Redemption (1994, en, Drama/Crime)
+  Monpura (2009, bn, Romance/Music/Drama)
+  Wildwood (2026, en, Animation/Fantasy/Adventure)
+  Chernobyl (2019, en, Drama)
+  Chaalchitro: The Ekchala Murders (2026, bn, Crime/Mystery)
+  Clayface (2026, en, Horror/Thriller/Science Fiction)
+  Game of Thrones (2011, en, Sci-Fi & Fantasy/Drama/Action & Adventure)
+  Mohanagar (2021, bn, Crime/Drama)
+finished: Parasite, Oldboy, Train to Busan, Decision to Leave, The Gangster, the Cop, the Devil
+disliked: DeSu7, Monpura
+after (cold start false):
+  Recalled (2021, ko, Mystery/Thriller)
+  Night in Paradise (2020, ko, Crime/Thriller/Action)
+  Colony (2026, ko, Horror/Action/Science Fiction)
+  The Outlaws (2017, ko, Action/Crime/Thriller)
+  Joker (2019, en, Crime/Thriller/Drama)
+  Montage (2013, ko, Thriller/Drama/Crime/Mystery)
+  Luckiest Girl Alive (2022, en, Drama/Thriller/Mystery)
+  Scene (2026, ta, Comedy/Thriller)
+  Absolution (2024, en, Action/Crime/Thriller/Mystery)
+  Resident Evil (2026, en, Horror/Science Fiction/Adventure)
+  Squid Game (2021, ko, Action & Adventure/Mystery/Drama)
+  Revelations (2025, ko, Thriller/Crime/Mystery/Horror)
+  Wildwood (2026, en, Animation/Fantasy/Adventure)
+  Hope (2026, ko, Science Fiction/Mystery/Action)
+  The Odyssey (2026, en, Adventure/Action/Fantasy)
+because you watched The Gangster, the Cop, the Devil: Absolution, Changeling, The Outlaws, The Roundup: Punishment, Gangs of Wasseypur - Part 1, Night in Paradise, Phantom, Goodachari
+because you watched Decision to Leave: Recalled, Haseen Dillruba, Shuklopokkho, Montage, Kahaani, Unlocked, Phir Aayi Hasseen Dillruba, Ugly
+Korean or thriller in the first 15: before 2, after 12. Bangla romance after: 0

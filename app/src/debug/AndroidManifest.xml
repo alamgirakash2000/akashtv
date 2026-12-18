@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: tools to start the player and drive it from adb with test streams. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <activity
+            android:name="com.akashtv.player.debug.DebugPlayActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay" />
+
+        <receiver
+            android:name="com.akashtv.player.debug.DebugKeyHold"
+            android:exported="true" />
+
+        <provider
+            android:name="com.akashtv.player.debug.DebugInit"
+            android:authorities="${applicationId}.debuginit"
+            android:exported="false" />
+
+        <!-- Debug builds only: hero like screen to check the trailer preview and its fallback. -->
+        <activity
+            android:name="com.akashtv.trailer.TrailerDebugActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="landscape"
+            android:theme="@style/Theme.AkashTV" />
+    </application>
+</manifest>

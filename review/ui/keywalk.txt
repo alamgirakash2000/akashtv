@@ -1,0 +1,136 @@
+start: {'cls': 'View', 'bounds': '[232,657][704,923]', 'label': 'LIVE | Sport TV 1'}
+
+== Home rows
+  right  -> [232,657][704,923]           LIVE | Sport TV 2  [ok]
+  right  -> [232,657][704,923]           LIVE | Sport TV 3  [ok]
+  down   -> [232,660][472,1020]          Abby Sen | 2015  [ok]
+  right  -> [232,660][472,1020]          Prahaar: The Untold Story of Ujjwal Nika | 2026  [ok]
+  right  -> [232,660][472,1020]          Nayyi Navelli | 2026  [ok]
+  down   -> [232,660][472,1020]          Chaalchitro: The Ekchala Murders | 2026  [ok]
+  down   -> [232,660][472,1020]          Bad Day | 2026  [ok]
+  up     -> [232,660][472,1020]          Chaalchitro: The Ekchala Murders | 2026  [ok]
+  left   -> [24,271][472,367]            Home | Home  [ok]
+  up     -> [24,171][472,267]            Search | Search  [ok]
+  left   -> [24,171][472,267]            Search | Search  [STUCK]
+  left   -> [24,171][472,267]            Search | Search  [STUCK]
+
+== Home back to top
+  back   -> [232,657][704,923]           LIVE | Sport TV 1  [ok]
+
+== Sidebar to Live TV
+  left   -> [24,271][472,367]            Home | Home  [ok]
+  down   -> [24,371][472,467]            Live TV | Live TV  [ok]
+  ok     -> [612,168][1228,276]          1 | Jamuna TV  [ok]
+
+== Live TV channels
+  down   -> [612,284][1228,392]          2 | Jamuna TV (bkup)  [ok]
+  down   -> [612,400][1228,511]          3 | Somoy TV  [ok]
+  up     -> [612,284][1228,392]          2 | Jamuna TV (bkup)  [ok]
+  left   -> [192,317][584,413]           Sports Football | 128  [ok]
+  down   -> [192,317][584,413]           Sports Football | 128  [STUCK]
+  up     -> [192,233][584,329]           Sports | 98  [ok]
+  right  -> [612,284][1228,392]          99 | Live Sports 2  [ok]
+
+== Sidebar to Movies
+  left   -> [192,317][584,413]           Sports Football | 128  [ok]
+  left   -> [24,371][472,467]            Live TV | Live TV  [ok]
+  down   -> [24,471][472,567]            Movies | Movies  [ok]
+  ok     -> [192,149][604,245]           All movies | Sort: Recently Added  [ok]
+
+== Movies categories and grid
+  down   -> [192,233][604,329]           Bangla | Sort: Recently Added  [ok]
+  down   -> [192,317][604,413]           Kolkata | Sort: Recently Added  [ok]
+  up     -> [192,233][604,329]           Bangla | Sort: Recently Added  [ok]
+  right  -> [660,207][872,525]           Selfie | 2026  [ok]
+  right  -> [907,207][1119,525]          Rongin Shurma | 2026  [ok]
+  down   -> [907,606][1119,924]          Padatik | 2024  [ok]
+  right  -> [1153,606][1365,924]         Malik | 2026  [ok]
+  left   -> [907,606][1119,924]          Padatik | 2024  [ok]
+  up     -> [907,207][1119,525]          Rongin Shurma | 2026  [ok]
+
+== Open a movie and come back
+  ok     -> [112,613][314,709]           Play | Cast and crew  [ok]
+  right  -> [334,613][568,709]           Trailer | Cast and crew  [ok]
+  right  -> [584,613][680,709]           Cast and crew | RH  [ok]
+  left   -> [334,613][568,709]           Trailer | Cast and crew  [ok]
+  left   -> [112,613][314,709]           Play | Cast and crew  [ok]
+  down   -> [128,814][304,990]           RH | AH  [ok]
+  up     -> [112,613][314,709]           Play | Cast and crew  [ok]
+  back   -> [907,207][1119,525]          Rongin Shurma | 2026  [ok]
+  back to the same card: True
+
+== Sidebar to Series
+  left   -> [660,207][872,525]           Selfie | 2026  [ok]
+  left   -> [192,317][604,413]           Kolkata | Sort: Recently Added  [ok]
+  left   -> [24,471][472,567]            Movies | Movies  [ok]
+  down   -> [24,571][472,667]            Series | Series  [ok]
+  ok     -> [192,149][604,245]           All series | Sort: Recently Added  [ok]
+
+== Series grid and details
+  right  -> [660,207][872,525]           Chaalchitro: The Ekchala Murders | 2026  [ok]
+  ok     -> [112,763][394,855]           Play S1 E1 | Season 1  [ok]
+  down   -> [112,875][329,967]           Season 1 | UP NEXT  [ok]
+  down   -> [112,627][584,893]           E1 | UP NEXT  [ok]
+  right  -> [414,763][648,855]           Trailer | Season 1  [ok]
+  up     -> [414,763][648,855]           Trailer | Season 1  [STUCK]
+  up     -> [414,763][648,855]           Trailer | Season 1  [STUCK]
+  back   -> [660,207][872,525]           Chaalchitro: The Ekchala Murders | 2026  [ok]
+
+== Sidebar to My List
+  left   -> [192,317][604,413]           Kolkata | Sort: Recently Added  [ok]
+  left   -> [24,571][472,667]            Series | Series  [ok]
+  down   -> [24,671][472,767]            My List | My List  [ok]
+  ok     -> [24,671][472,767]            My List | My List  [ok]
+
+== Sidebar to Search
+  up     -> [24,571][472,667]            Series | Series  [ok]
+  up     -> [24,471][472,567]            Movies | Movies  [ok]
+  up     -> [24,371][472,467]            Live TV | Live TV  [ok]
+  up     -> [24,271][472,367]            Home | Home  [ok]
+  up     -> [24,171][472,267]            Search | Search  [ok]
+  ok     -> [208,307][304,403]           A | G  [ok]
+
+== Search keyboard
+  down   -> [208,407][304,503]           G | M  [ok]
+  right  -> [308,407][404,503]           H | M  [ok]
+  right  -> [408,407][504,503]           I | M  [ok]
+  down   -> [408,507][504,603]           O | S  [ok]
+  ok     -> [408,507][504,603]           O | S  [ok]
+  ok     -> [408,507][504,603]           O | S  [ok]
+  left   -> [308,507][404,603]           N | S  [ok]
+  up     -> [308,407][404,503]           H | M  [ok]
+
+== Sidebar to Settings
+  left   -> [208,407][304,503]           G | M  [ok]
+  left   -> [24,171][472,267]            Search | Search  [ok]
+  down   -> [24,271][472,367]            Home | Home  [ok]
+  down   -> [24,371][472,467]            Live TV | Live TV  [ok]
+  down   -> [24,471][472,567]            Movies | Movies  [ok]
+  down   -> [24,571][472,667]            Series | Series  [ok]
+  down   -> [24,671][472,767]            My List | My List  [ok]
+  down   -> [24,771][472,867]            Settings | Settings  [ok]
+  ok     -> [192,151][652,247]           Profiles | Profiles  [ok]
+
+== Settings sections and content
+  down   -> [192,235][652,331]           Playback | Playback  [ok]
+  down   -> [192,319][652,415]           Subtitle style | Subtitle style  [ok]
+  down   -> [192,403][652,499]           Home rows | Home rows  [ok]
+  up     -> [192,319][652,415]           Subtitle style | Subtitle style  [ok]
+  up     -> [192,235][652,331]           Playback | Playback  [ok]
+  up     -> [192,151][652,247]           Profiles | Profiles  [ok]
+  right  -> [712,278][1820,388]          Akash | Personal profile  [ok]
+  down   -> [712,396][1820,506]          Ripha | Personal profile  [ok]
+  up     -> [712,278][1820,388]          Akash | Personal profile  [ok]
+  left   -> [192,319][652,415]           Subtitle style | Subtitle style  [ok]
+
+== Back to Home
+  back   -> [232,657][704,923]           LIVE | Sport TV 1  [ok]
+
+steps 95, focus lost 0, stuck 5
+
+Notes on the five STUCK steps. All five are edges where nothing lies in that direction:
+- Left twice from Search in the open sidebar (the left edge of the screen).
+- Down from Sports Football, the last Live TV category.
+- Up twice from the Trailer button, the top row of the details page.
+Right from E1 of Chaalchitro goes up to the Trailer button because that season has one episode.
+Back from the player was checked on its own. See review/ui/back_from_player.txt.

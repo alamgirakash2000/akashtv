@@ -1,0 +1,62 @@
+Applications Graphics Acceleration Info:
+Uptime: 15997788 Realtime: 15997788
+
+** Graphics info for pid 12509 [com.akashtv] **
+
+Stats since: 15957648010200ns
+Total frames rendered: 222
+Janky frames: 213 (95.95%)
+50th percentile: 117ms
+90th percentile: 200ms
+95th percentile: 250ms
+99th percentile: 600ms
+Number Missed Vsync: 122
+Number High input latency: 1
+Number Slow UI thread: 135
+Number Slow bitmap uploads: 15
+Number Slow issue draw commands: 202
+Number Frame deadline missed: 213
+HISTOGRAM: 5ms=0 6ms=0 7ms=1 8ms=1 9ms=2 10ms=0 11ms=2 12ms=0 13ms=1 14ms=0 15ms=1 16ms=1 17ms=0 18ms=0 19ms=1 20ms=1 21ms=1 22ms=0 23ms=0 24ms=1 25ms=2 26ms=1 27ms=0 28ms=4 29ms=1 30ms=0 31ms=3 32ms=0 34ms=2 36ms=0 38ms=0 40ms=1 42ms=4 44ms=1 46ms=2 48ms=3 53ms=2 57ms=1 61ms=4 65ms=4 69ms=5 73ms=7 77ms=3 81ms=5 85ms=9 89ms=6 93ms=6 97ms=2 101ms=5 105ms=4 109ms=4 113ms=6 117ms=4 121ms=7 125ms=5 129ms=7 133ms=10 150ms=51 200ms=11 250ms=7 300ms=3 350ms=1 400ms=1 450ms=0 500ms=1 550ms=1 600ms=1 650ms=0 700ms=1 750ms=1 800ms=0 850ms=0 900ms=0 950ms=0 1000ms=0 1050ms=0 1100ms=0 1150ms=0 1200ms=0 1250ms=0 1300ms=0 1350ms=0 1400ms=0 1450ms=0 1500ms=0 1550ms=0 1600ms=0 1650ms=0 1700ms=0 1750ms=0 1800ms=0 1850ms=0 1900ms=0 1950ms=0 2000ms=0 2050ms=0 2100ms=0 2150ms=0 2200ms=0 2250ms=0 2300ms=0 2350ms=0 2400ms=0 2450ms=0 2500ms=0 2550ms=0 2600ms=0 2650ms=0 2700ms=0 2750ms=0 2800ms=0 2850ms=0 2900ms=0 2950ms=0 3000ms=0 3050ms=0 3100ms=0 3150ms=0 3200ms=0 3250ms=0 3300ms=0 3350ms=0 3400ms=0 3450ms=0 3500ms=0 3550ms=0 3600ms=0 3650ms=0 3700ms=0 3750ms=0 3800ms=0 3850ms=0 3900ms=0 3950ms=0 4000ms=0 4050ms=0 4100ms=0 4150ms=0 4200ms=0 4250ms=0 4300ms=0 4350ms=0 4400ms=0 4450ms=0 4500ms=0 4550ms=0 4600ms=0 4650ms=0 4700ms=0 4750ms=0 4800ms=0 4850ms=0 4900ms=0 4950ms=0
+50th gpu percentile: 20ms
+90th gpu percentile: 4950ms
+95th gpu percentile: 4950ms
+99th gpu percentile: 4950ms
+GPU HISTOGRAM: 1ms=0 2ms=0 3ms=12 4ms=11 5ms=7 6ms=3 7ms=6 8ms=9 9ms=9 10ms=7 11ms=4 12ms=4 13ms=6 14ms=4 15ms=6 16ms=8 17ms=4 18ms=2 19ms=7 20ms=4 21ms=4 22ms=5 23ms=1 24ms=1 25ms=2 4950ms=96
+Font Cache (CPU):
+  Size: 191.75 kB 
+  Glyph Count: 32 
+CPU Caches:
+GPU Caches:
+  Shadow Gaussian Falloff:
+    Texture: 128.00 bytes (1 entry)
+  Other:
+    Other: 67.02 KB (1 entry)
+  Image:
+    Texture: 17.34 MB (44 entries)
+  Scratch:
+    Texture: 2.75 MB (5 entries)
+    Buffer Object: 142.00 KB (4 entries)
+    RenderTarget: 28.81 MB (104 entries)
+Other Caches:
+                         Current / Maximum
+  Layer Info:
+    GlLayer size 1536x864
+  Layers Total         5184.00 KB (numLayers = 1)
+Total GPU memory usage:
+  51488744 bytes, 49.10 MB (44.71 MB is purgeable)
+
+
+Pipeline=Skia (OpenGL)
+Profile data in ms:
+
+	com.akashtv/com.akashtv.MainActivity/android.view.ViewRootImpl@4d8bd (visibility=0)
+View hierarchy:
+
+  com.akashtv/com.akashtv.MainActivity/android.view.ViewRootImpl@4d8bd
+  9 views, 9.94 kB of render nodes
+
+
+Total ViewRootImpl   : 1
+Total attached Views : 9
+Total RenderNode     : 9.94 kB (used) / 42.61 kB (capacity)
+

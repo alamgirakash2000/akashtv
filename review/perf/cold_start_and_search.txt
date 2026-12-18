@@ -1,0 +1,8 @@
+cold start 1: am start TotalTime 5090 ms, profiles shown 5131ms after process start, home rows shown 11021ms after process start
+  cpu at home +0s: 157% cpu, 432M res
+  cpu at home +3s: 0.0% cpu, 404M res
+  cpu at home +6s: 0.0% cpu, 404M res
+  first search after cold start: query="panchayat" took=298ms results=4
+  cpu after search: 0.0% cpu, 408M res
+cold start 2: am start TotalTime 3901 ms, profiles shown 4222ms after process start, home rows shown 9788ms after process start
+cold start 3: am start TotalTime 3929 ms, profiles shown 4212ms after process start, home rows shown 9342ms after process start

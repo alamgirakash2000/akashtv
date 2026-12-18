@@ -1,0 +1,8 @@
+groups with the same name and year in different categories: 6
+  kept apart: Hawa (2022, TMDB 925715) and Hawa (2022, TMDB 961707): Original = Hawa (2022) [category 14]  |  Original = Hawa (2022) [category 21]
+  kept apart: Live (2022, TMDB 1145926) and Live (2023, TMDB 1048291): Original = Live (2023) [category 14]  |  Original = Live (2023) [category 21]
+  merged: K.G.F: Chapter 1 (2018, TMDB 564147): Original = K.G.F: Chapter 1 (2018) [category 17]  |  Original = K.G.F: Chapter 1 (2018) [category 21]
+  merged: Train to Busan (2016, TMDB 396535): Hindi = Train to Busan (2016) Hindi [category 21]  |  Original = Train to Busan (2016) [category 18]
+  kept apart: Beast (2022, TMDB 800383) and Beast (2022, TMDB 760741): Hindi + Tamil = Beast (2022) Hindi-Tamil Dual Audio [category 21]  |  Hindi = Beast (2022) Hindi [category 21]  |  Original = Beast (2022) [category 18]
+  merged: Boo (2023, TMDB 1130781): Hindi = Boo (2023) Hindi [category 21]  |  Original = Boo (2023) [category 17]
+merged 3 of 6 groups into one card, the rest are different films

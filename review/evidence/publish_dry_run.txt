@@ -1,0 +1,38 @@
+Dry run: git and gh commands are printed, not run. Nothing is changed.
+
+1. Tools
+  [dry run] winget install --id GitHub.cli -e
+
+2. GitHub login
+  [dry run] gh auth status
+
+3. Update link
+  [dry run] gh api user --jq .login
+  [dry run] gh repo view your-github-name/AkashTV --json name --jq .name
+  The repository your-github-name/AkashTV is already on GitHub.
+  [dry run] would set UPDATE_URL in secrets/akashtv.env to https://github.com/your-github-name/AkashTV/releases/latest/download/AkashTV.apk
+  [dry run] would run tools\release\build_release.bat so the APK carries the link
+
+4. Checks
+  Version file matches, secret scan passed.
+  [dry run] gh release view v1.0.0 --repo your-github-name/AkashTV
+
+5. Repository
+  [dry run] git init -b main
+  [dry run] git config user.name your-github-name
+  [dry run] git config user.email your-github-name@users.noreply.github.com
+  [dry run] git remote get-url origin
+  [dry run] git remote add origin https://github.com/your-github-name/AkashTV.git
+
+6. Push
+  [dry run] git add -A
+  [dry run] git commit -m 'AkashTV v1.0.0'
+  [dry run] git ls-remote --heads origin main
+  [dry run] git push -u origin main
+
+7. Release
+  [dry run] gh release create v1.0.0 release/AkashTV.apk --repo your-github-name/AkashTV --title 'AkashTV v1.0.0' --notes-file release/NOTES.md
+
+8. Done
+Dry run finished. A real run would publish AkashTV v1.0.0. Nothing was changed.
+

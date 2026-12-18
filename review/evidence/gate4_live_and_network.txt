@@ -1,0 +1,37 @@
+Live TV and network drop on the emulator, 18 Dec 2026 (debug build of the same player code).
+Sport TV 1 opened from Football Live, Up to Sport TV 2, Down back to Sport TV 1, OK for the mini guide.
+Then wifi off for 44 s while Sport TV 1 played, then on again.
+
+12-18 02:39:39.006 I/AkashPlayer( 5142): start LIVE live:164
+12-18 02:39:43.096 I/AkashPlayer( 5142): tracks: 1 audio, 0 subtitles, start audio=Audio 1 sub=off
+12-18 02:39:43.925 I/AkashPlayer( 5142): first frame after 4918 ms
+12-18 02:40:22.793 I/AkashPlayer( 5142): start LIVE live:1524
+12-18 02:40:24.742 I/AkashPlayer( 5142): tracks: 1 audio, 0 subtitles, start audio=Audio 1 sub=off
+12-18 02:40:25.491 I/AkashPlayer( 5142): first frame after 2699 ms
+12-18 02:40:42.200 I/AkashPlayer( 5142): start LIVE live:164
+12-18 02:40:44.663 I/AkashPlayer( 5142): tracks: 1 audio, 0 subtitles, start audio=Audio 1 sub=off
+12-18 02:40:45.336 I/AkashPlayer( 5142): first frame after 3136 ms
+12-18 02:41:40.068 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:41:40.094 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:41:41.116 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:41:43.145 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:34.876 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:34.876 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:35.866 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:37.895 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:40.873 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:44.945 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:49.914 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:50.013 W/AkashPlayer( 5142): playback error ERROR_CODE_IO_NETWORK_CONNECTION_FAILED for live:164
+12-18 02:42:50.013 I/AkashPlayer( 5142): reconnect attempt 1 in 1000ms
+12-18 02:42:51.128 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:51.132 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:52.127 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:54.176 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:54.180 W/AkashPlayer( 5142): playback error ERROR_CODE_IO_NETWORK_CONNECTION_FAILED for live:164
+12-18 02:42:54.180 I/AkashPlayer( 5142): reconnect attempt 2 in 2000ms
+12-18 02:42:56.320 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:57.343 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:59.376 W/AkashPlayer( 5142): load error HttpDataSourceException, player retries
+12-18 02:42:59.379 W/AkashPlayer( 5142): playback error ERROR_CODE_IO_NETWORK_CONNECTION_FAILED for live:164
+12-18 02:42:59.379 I/AkashPlayer( 5142): reconnect attempt 3 in 4000ms

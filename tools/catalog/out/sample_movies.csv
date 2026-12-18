@@ -1,0 +1,501 @@
+kind,id,name,category,clean_title,year,lang,accepted,source,confidence,tmdb_id,tmdb_title,tmdb_year,candidates
+movie,8687,Toofan (2024),Bangla,Toofan,2024,,1,provider_id,1.0,1216385,Toofan,2024,1216385
+movie,6404,Prohelika,Bangla,Prohelika,,,1,provider_id,1.0,1128217,Prohelika,2023,1128217
+movie,1169,Troll (2021),Bangla,Troll,2021,,1,provider_id,1.0,788593,Troll,2021,788593
+movie,845,Anil Bagchir Ekdin (2015),Bangla,Anil Bagchir Ekdin,2015,,1,provider_id,1.0,400044,A Day in the Life of Anil Bagchi,2015,400044
+movie,858,Agnee 2 (2015),Bangla,Agnee 2,2015,,1,provider_id,1.0,652391,Agnee 2,2015,652391
+movie,3723,Dui Diner Duniya (2022),Bangla,Dui Diner Duniya,2022,,1,provider_id,1.0,1020493,Dui Diner Duniya,2022,1020493
+movie,5807,Patalghor (2023),Bangla,Patalghor,2023,,1,provider_id,1.0,1049984,Patalghor,2023,1049984
+movie,6564,Shujon Majhi (2023),Bangla,Shujon Majhi,2023,,1,provider_id,1.0,1176436,Shujon Majhi,2023,1176436
+movie,8857,Tribhuj (2024),Bangla,Tribhuj,2024,,1,provider_id,0.95,1146958,Tribhuj,,1146958
+movie,9815,Dorod (2024),Bangla,Dorod,2024,,1,provider_id,1.0,1150425,Dorod,2024,1150425
+movie,10391,Morichika (2020),Bangla,Morichika,2020,,1,provider_id,0.8,961819,Morichika,,961819
+movie,10475,Fatima (2024),Bangla,Fatima,2024,,1,provider_id,1.0,1294369,Fatima,2024,1294369
+movie,11559,Khub Kacheri Keu (2025),Bangla,Khub Kacheri Keu,2025,,1,provider_id,1.0,1544113,Khub Kacheri Keu,2025,1544113
+movie,5296,Coffin (2022),Bangla,Coffin,2022,,1,search,1.0,1051629,Coffin,2022,1051629 970221 746038 1012308 955500
+movie,6522,Din - The Day (2022),Bangla,Din - The Day,2022,,1,search,1.0,997936,Din - The Day,2022,997936 1034168
+movie,465,Television (2012),Bangla,Television,2012,,1,search,1.0,133479,Television,2012,133479 258033 10774
+movie,10406,Probashi 4 (2025),Bangla,Probashi 4,2025,,0,,0.0,,,,
+movie,11761,Payer Tolay Mati Nai (2026),Bangla,Payer Tolay Mati Nai,2026,,0,,0.382,,,,1816668 1649700 1244517
+movie,4913,Unish20 (2023),Bangla,Unish20,2023,,1,search,1.0,1077208,Unish20,2023,1077208 1577579
+movie,762,Captain Khan,Bangla,Captain Khan,,,1,search,1.0,557241,Captain Khan,2018,557241
+movie,10965,Utshob (2025),Bangla,Utshob,2025,,1,search,1.0,1443184,Utshob,2025,1443184
+movie,5223,Neera 2023,Bangla,Neera,2023,,0,,0.73,,,,1244357 1190023 1201349 1019253 1553636
+movie,5544,Live (2023),Bangla,Live,2023,,1,people,1.0,1145926,Live,2022,1145926 1034216 1048291 808960 1151711
+movie,11198,Nokshi Kathar Jomin (2025),Bangla,Nokshi Kathar Jomin,2025,,1,search,1.0,1049651,A Tale of Two Sisters,2024,1049651
+movie,1695,Bhaijaan Elo Re (2018),Bangla,Bhaijaan Elo Re,2018,,1,search,1.0,548915,Bhaijaan Elo Re,2018,548915
+movie,10800,Taandob (2025),Bangla,Taandob,2025,,1,search,1.0,1396122,Taandob,2025,1396122
+movie,1174,Bhuban Majhi (2017),Bangla,Bhuban Majhi,2017,,1,search,1.0,467575,Bhuban Majhi,2017,467575
+movie,6427,Hawa (2022),Bangla,Hawa,2022,,1,search,1.0,925715,Hawa,2022,925715 961707 1642939 1315506 982363
+movie,5535,Nikosh (2023),Bangla,Nikosh,2023,,1,search,1.0,1144624,Nikosh,2023,1144624
+movie,1670,Raat Jaga Phool (2021),Bangla,Raat Jaga Phool,2021,,1,search,0.955,893571,Raat Jaga Phool,2021,893571
+movie,852,Surja Dighal Bari (1979),Bangla,Surja Dighal Bari,1979,,1,people,1.0,93290,The Ominous House,1979,93290
+movie,1229,No Dorai (2019),Bangla,No Dorai,2019,,1,search,1.0,652895,Dare to Surf,2019,652895 581609 1282543
+movie,399,9 April (2022),Bangla,9 April,2022,,0,,0.65,,,,1578675 332179 1238563 1144663 1353747
+movie,3064,Sahosh (2022),Bangla,Sahosh,2022,,1,search,1.0,935970,Sahosh,2022,935970
+movie,3275,Omanush (2022),Bangla,Omanush,2022,,1,search,1.0,1000230,Omanush,2022,1000230
+movie,337,Taan (2022),Bangla,Taan,2022,,1,search,0.955,929727,Taan,2022,929727 851634 957754
+movie,6565,Something Like an Autobiography (2023),Bangla,Something Like an Autobiography,2023,,1,search,1.0,1171567,Something Like an Autobiography,2023,1171567
+movie,4976,Bidrohi - The Rebel (2022),Bangla,Bidrohi - The Rebel,2022,,1,search,1.0,911394,Bidrohi - The Rebel,2022,911394
+movie,764,Kistimaat (2014),Bangla,Kistimaat,2014,,1,search,1.0,326411,Kistimaat,2014,326411
+movie,276,Hridoyer Kotha (2006),Bangla,Hridoyer Kotha,2006,,1,search,1.0,413169,Words of the Heart,2006,413169
+movie,11470,Hridita (2022),Bangla,Hridita,2022,,1,search,1.0,1034285,Hridita,2022,1034285
+movie,2697,Chok 2021,Bangla,Chok,2021,,0,,0.519,,,,911912 633113 944152 571117 910364
+movie,10904,Jinn 3 (2025),Bangla,Jinn 3,2025,,1,search,1.0,1442537,Jinn 3,2025,1442537
+movie,10740,Daagi (2025),Bangla,Daagi,2025,,1,search,1.0,1376255,Daagi,2025,1376255
+movie,277,Jalaler Golpo (2014),Bangla,Jalaler Golpo,2014,,1,search,1.0,361154,Jalal's Story,2014,361154
+movie,1607,Padma Nadir Majhi (1993),Bangla,Padma Nadir Majhi,1993,,1,search,1.0,93525,The Padma Boatman,1993,93525
+movie,7522,Adim (2023),Bangla,Adim,2023,,1,search,1.0,1011799,The Instinct,2023,1011799 1268352 683641 527641 9474
+movie,4506,Golui (2022),Bangla,Golui,2022,,1,search,1.0,962872,Golui,2022,962872
+movie,1606,Chhutir Ghonta (1980),Bangla,Chhutir Ghonta,1980,,0,,0.0,,,,
+movie,1235,Musafir (2016),Bangla,Musafir,2016,,1,search,1.0,405021,Musafir,2016,405021 241848
+movie,11247,Perfect Wife (2025),Bangla,Perfect Wife,2025,,1,search,1.0,1565403,Perfect Wife,2025,1565403
+movie,401,The Dark Side of Dhaka (2021),Bangla,The Dark Side of Dhaka,2021,,1,search,1.0,843792,The Dark Side of Dhaka,2021,843792
+movie,1669,Mukhosh (2022),Bangla,Mukhosh,2022,,1,search,1.0,898638,Mukhosh,2022,898638
+movie,3166,Kalo Projapoti (2022),Bangla,Kalo Projapoti,2022,,0,,0.481,,,,992429 939067 958916 591120 988357
+movie,11245,Gerakol (2025),Bangla,Gerakol,2025,,1,search,1.0,1563369,Gerakol,2025,1563369 1563430
+movie,8720,A River Called Titas (1973),Bangla,A River Called Titas,1973,,1,search,1.0,93164,A River Called Titas,1973,93164
+movie,4566,Rickshaw Girl (2021),Bangla,Rickshaw Girl,2021,,1,search,1.0,526943,Rickshaw Girl,2022,526943
+movie,711,Wrong Number (2004),Bangla,Wrong Number,2004,,1,search,1.0,643677,Wrong Number,2004,643677
+movie,275,Guerrilla (2011),Bangla,Guerrilla,2011,,1,search,1.0,91662,Guerrilla,2011,91662 1227566
+movie,1227,Juju (2020),Bangla,Juju,2020,,0,,0.45,,,,819962 846785 1011285 843098 810693
+movie,1228,Kathbirali (2020),Bangla,Kathbirali,2020,,1,search,1.0,671569,Kathbirali,2020,671569
+movie,4292,Mayashalik (2022),Bangla,Mayashalik,2022,,1,search,1.0,1063622,Mayashalik,2022,1063622
+movie,7510,Dostojee (2022),Bangla,Dostojee,2022,,1,search,1.0,872556,Dostojee,2022,872556
+movie,8590,Ekti Khola Janala (2024),Bangla,Ekti Khola Janala,2024,,1,search,1.0,1351989,Ekti Khola Janala,2024,1351989
+movie,1696,Half Chance (2022) EID Natok Teleflim,Bangla,Half Chance,2022,,0,,0.515,,,,1026388 1043381 959684 1094200 1025898
+movie,297,Third Person Singular Number (2009),Bangla,Third Person Singular Number,2009,,1,search,1.0,78310,Third Person Singular Number,2009,78310
+movie,273,Ghetu Putro Komola (2012),Bangla,Ghetu Putro Komola,2012,,1,search,1.0,136732,Pleasure Boy Komola,2012,136732
+movie,3440,Nishwas (2022),Bangla,Nishwas,2022,,1,search,1.0,1020125,Nishwas,2022,1020125
+movie,5294,Kura Pokkhir Shunne Ura (2022),Bangla,Kura Pokkhir Shunne Ura,2022,,1,search,1.0,1048679,The Golden Wings of Watercocks,2022,1048679
+movie,719,Dhaka Attack (2017),Bangla,Dhaka Attack,2017,,1,search,1.0,482239,Dhaka Attack,2017,482239
+movie,11481,Nilanjona Express (2026),Bangla,Nilanjona Express,2026,,0,,0.315,,,,1759509
+movie,712,Bachelor: The Circle (2004),Bangla,Bachelor: The Circle,2004,,1,search,1.0,421718,Bachelor,2004,421718
+movie,3241,Shapludu (2019),Bangla,Shapludu,2019,,1,search,1.0,638189,Shapludu,2019,638189
+movie,284,Most Welcome 2 (2014),Bangla,Most Welcome 2,2014,,1,search,1.0,643681,Most Welcome 2,2014,643681
+movie,6574,Mone Rekho (2019),Bangla,Mone Rekho,2019,,1,search,0.97,1705386,Mone Rekho,2018,1705386
+movie,1210,The Broker (2021),Bangla,The Broker,2021,,1,search,1.0,879918,The Broker,2021,879918 879003 876663
+movie,264,Chorabali (2012),Bangla,Chorabali,2012,,1,search,1.0,541662,Chorabali,2012,541662
+movie,9956,Neel Shukh (2025),Bangla,Neel Shukh,2025,,1,search,1.0,1430094,Neel Shukh,2025,1430094
+movie,12189,Ice Cream (2016),Bangla,Ice Cream,2016,,1,search,1.0,879604,Ice Cream,2016,879604 979930 1579752 502390 635679
+movie,280,Lal Tip (2012),Bangla,Lal Tip,2012,,1,search,1.0,467564,The Red Point,2012,467564
+movie,6497,Neel Joler Kabyo (2023),Bangla,Neel Joler Kabyo,2023,,1,search,1.0,1199621,Neel Joler Kabyo,2023,1199621
+movie,282,Moner Majhe Tumi (2003),Bangla,Moner Majhe Tumi,2003,,1,search,1.0,245159,Moner Majhe Tumi,2003,245159
+movie,1604,Komola Rocket (2018),Bangla,Komola Rocket,2018,,1,search,0.96,579474,Komola Rocket,2018,579474
+movie,470,Rehana Maryam Noor (2021),Bangla,Rehana Maryam Noor,2021,,1,search,1.0,836490,Rehana Maryam Noor,2021,836490
+movie,3970,Shaan (2022),Bangla,Shaan,2022,,1,search,1.0,894121,Shaan,2022,894121
+movie,11803,Lifeline (2026),Bangla,Lifeline,2026,,1,search,1.0,1598210,Lifeline,2026,1598210 1545459 1861484 1807931 1515179
+movie,754,Antor Jala (2017),Bangla,Antor Jala,2017,,1,search,0.95,1086008,Antor Jala,2017,1086008
+movie,271,FAAD,Bangla,FAAD,,,0,,0.0,,,,
+movie,287,Rajkahini (2015),Kolkata,Rajkahini,2015,,1,provider_id,1.0,371791,Rajkahini,2015,371791
+movie,743,Shedin Dekha Hoyechilo (2010),Kolkata,Shedin Dekha Hoyechilo,2010,,1,provider_id,1.0,558079,Shedin Dekha Hoyechilo,2010,558079
+movie,752,Brahma Janen Gopon Kommoti (2020),Kolkata,Brahma Janen Gopon Kommoti,2020,,1,provider_id,1.0,682212,Brahma Janen Gopon Kommoti,2020,682212
+movie,1245,Chander Pahar (2013),Kolkata,Chander Pahar,2013,,1,provider_id,1.0,246575,Mountains of the Moon,2013,246575
+movie,1262,Gondi (2020),Kolkata,Gondi,2020,,1,provider_id,1.0,692005,Boundary,2020,692005
+movie,1267,Parineeta (2019),Kolkata,Parineeta,2019,,1,provider_id,1.0,628595,Parineeta,2019,628595
+movie,1268,Amanush (2010),Kolkata,Amanush,2010,,1,provider_id,1.0,717936,Amanush,2010,717936
+movie,2693,F.I.R NO. 339/07/06 (2021),Kolkata,F.I.R NO. 339/07/06,2021,,1,provider_id,1.0,877324,F.I.R NO. 339/07/06,2021,877324
+movie,2695,Chupkotha (2018),Kolkata,Chupkotha,2018,,1,provider_id,1.0,550624,Chupkotha,2018,550624
+movie,6000,Tenida And Company (2023),Kolkata,Tenida And Company,2023,,1,provider_id,1.0,718350,Tenida And Company,2023,718350
+movie,6086,Shibpur (2023),Kolkata,Shibpur,2023,,1,provider_id,1.0,994290,Shibpur,2023,994290
+movie,6628,Shesh Rokkha (2024),Kolkata,Shesh Rokkha,2024,,1,provider_id,1.0,1230171,Shesh Rokkha,2024,1230171
+movie,9052,Abohomaan (2009),Kolkata,Abohomaan,2009,,1,provider_id,1.0,66643,Abohomaan,2009,66643
+movie,10386,Ei Raat Tomar Amaar (2025),Kolkata,Ei Raat Tomar Amaar,2025,,1,provider_id,1.0,1230458,Ei Raat Tomar Amaar,2025,1230458
+movie,11406,Joto Kando Kolkatatei (2025),Kolkata,Joto Kando Kolkatatei,2025,,1,provider_id,1.0,1046732,Joto Kando Kolkatatei,2025,1046732
+movie,11840,Nari Choritro Bejay Jotil (2026),Kolkata,Nari Choritro Bejay Jotil,2026,,1,provider_id,1.0,1445278,Nari Choritro Bejay Jotil,2026,1445278
+movie,12093,Katukutu Buro (2026),Kolkata,Katukutu Buro,2026,,1,provider_id,1.0,1534882,Katukutu Buro,2026,1534882
+movie,720,Noukadubi (2011),Kolkata,Noukadubi,2011,,1,search,1.0,72579,Noukadubi,2011,72579
+movie,5952,Michael (2018),Kolkata,Michael,2018,,1,search,1.0,593679,Michael,2018,593679 539985 588487 481984 497004
+movie,4565,Toke Chhara Banchbo Na (2022),Kolkata,Toke Chhara Banchbo Na,2022,,1,search,1.0,1039480,Toke Chhara Banchbo Na,2022,1039480
+movie,8702,Vinci Da (2019),Kolkata,Vinci Da,2019,,1,search,1.0,596690,Vinci Da,2019,596690 677208 597749 641578 676503
+movie,8468,Chiroshakha Hey (2023),Kolkata,Chiroshakha Hey,2023,,1,search,1.0,938501,Chiroshakha Hey,2023,938501
+movie,9051,Tokhon Kuasa Chilo (2020),Kolkata,Tokhon Kuasa Chilo,2020,,1,search,1.0,724474,Tokhon Kuasa Chilo,2021,724474
+movie,8686,Khoj (2017),Kolkata,Khoj,2017,,1,search,1.0,464222,Khoj,2017,464222 495876
+movie,1767,Homecoming (2022),Kolkata,Homecoming,2022,,1,search,0.853,852659,#Homecoming,2022,852659 1036296 1000058 1391738 987824
+movie,1601,Poran Jai Jolia Re (2009),Kolkata,Poran Jai Jolia Re,2009,,0,,0.0,,,,41804
+movie,3426,Jonaki (2018),Kolkata,Jonaki,2018,,1,search,1.0,499456,Jonaki,2018,499456
+movie,3424,Anubrata Bhalo Acho? (2015),Kolkata,Anubrata Bhalo Acho?,2015,,1,search,1.0,661972,Anubrata Bhalo Acho?,2015,661972
+movie,5157,Projapati (2022),Kolkata,Projapati,2022,,1,search,1.0,922931,Projapati,2022,922931 1061279
+movie,2699,Basu Poribar,Kolkata,Basu Poribar,,,0,,0.32,,,,1010922 155129 797912 280332 1509151
+movie,4502,Dispassionate Love (2018),Kolkata,Dispassionate Love,2018,,1,search,1.0,617359,Dispassionate Love,2018,617359
+movie,6081,Antarjaal (2022),Kolkata,Antarjaal,2022,,1,search,0.95,961820,Antarjaal,2022,961820
+movie,4815,Khela Jawkhon (2022),Kolkata,Khela Jawkhon,2022,,1,search,1.0,917620,Khela Jawkhon,2022,917620
+movie,1768,Ekti Bangali Alien Er Golpo (2021),Kolkata,Ekti Bangali Alien Er Golpo,2021,,1,search,0.955,915509,Ekti Bangali Alien Er Golpo,2021,915509
+movie,4503,Mini,Kolkata,Mini,,,1,search,1.0,1060628,Mini,,1060628 922597 50261 1020290 1231635
+movie,1259,Shantilal O Projapoti Rohoshyo (2019),Kolkata,Shantilal O Projapoti Rohoshyo,2019,,1,search,1.0,624480,Shantilal O Projapoti Rohoshyo,2019,624480
+movie,1769,Aloukik (2021),Kolkata,Aloukik,2021,,1,search,1.0,790018,Aloukik,2021,790018 926866
+movie,6520,Jyeshthoputro (2019),Kolkata,Jyeshthoputro,2019,,1,search,1.0,646565,Jyeshthoputro,2019,646565
+movie,757,Hemlock Society (2012),Kolkata,Hemlock Society,2012,,1,search,1.0,197368,Hemlock Society,2012,197368
+movie,1556,Aashiqui: True Love (2015),Kolkata,Aashiqui: True Love,2015,,1,search,1.0,512387,Aashiqui - True Love,2015,512387
+movie,5351,Jhilli (2021),Kolkata,Jhilli,2021,,1,search,1.0,903884,Jhilli,2023,903884
+movie,8721,Ei Ami Renu (2021),Kolkata,Ei Ami Renu,2021,,1,search,1.0,806855,Ei Ami Renu,2021,806855
+movie,1754,Meghnadbodh Rohoshyo (2017),Kolkata,Meghnadbodh Rohoshyo,2017,,1,search,1.0,468052,Meghnadbodh Rohoshyo,2017,468052
+movie,8458,Jongole Mitin Mashi (2023),Kolkata,Jongole Mitin Mashi,2023,,1,search,1.0,1020091,Jongole Mitin Mashi,2023,1020091
+movie,9050,Nilacholey Kiriti (2018),Kolkata,Nilacholey Kiriti,2018,,1,search,1.0,539509,Nilacholey Kiriti,2018,539509
+movie,5402,Love Story (2020),Kolkata,Love Story,2020,,1,search,1.0,718051,Love Story,2020,718051 679247 731587 745905 617397
+movie,1757,Guptodhoner Sondhane (2018),Kolkata,Guptodhoner Sondhane,2018,,1,search,1.0,532362,Guptodhoner Sondhane,2018,532362
+movie,9684,Tekka (2024),Kolkata,Tekka,2024,,1,search,1.0,1126365,Tekka,2024,1126365
+movie,2700,Ahaa Re (2019),Kolkata,Ahaa Re,2019,,1,search,0.956,585972,Ahaa Re,2019,585972
+movie,4274,Reunion (2018),Kolkata,Reunion,2018,,1,search,1.0,567292,Reunion,2018,567292 1192317 564481 516713 1187171
+movie,2694,Ekannoborti (2021),Kolkata,Ekannoborti,2021,,1,search,1.0,845857,Ekannoborti,2021,845857
+movie,7504,Bhootpori (2024),Kolkata,Bhootpori,2024,,1,search,1.0,716387,Bhootpori,2024,716387
+movie,3269,X Equals To Prem (2022),Kolkata,X Equals To Prem,2022,,0,,0.0,,,,
+movie,8431,Pariah Vol. 1 (2024),Kolkata,Pariah Vol. 1,2024,,1,search,1.0,1044677,Pariah Vol. 1,2024,1044677
+movie,11474,Oporichito (2025),Kolkata,Oporichito,2025,,1,search,1.0,1287157,Oporichito,2025,1287157
+movie,11681,Saralakkho Holmes (2025),Kolkata,Saralakkho Holmes,2025,,1,search,1.0,1040048,Saralakkho Holmes,2025,1040048
+movie,1192,Praktan (2016),Kolkata,Praktan,2016,,1,search,0.963,420952,Praktan,2016,420952
+movie,6431,Neel Akasher Chandni (2009),Kolkata,Neel Akasher Chandni,2009,,1,search,1.0,962298,Neel Akasher Chandni,2009,962298
+movie,4504,Ajker Shortcut (2022),Kolkata,Ajker Shortcut,2022,,1,search,1.0,1006224,Ajker Shortcut,2022,1006224
+movie,1244,Challenge 2 (2012),Kolkata,Challenge 2,2012,,1,search,1.0,575760,Challenge 2,2012,575760 55093
+movie,5295,Mitin Mashi (2019),Kolkata,Mitin Mashi,2019,,1,search,1.0,641282,Mitin Mashi,2019,641282
+movie,5420,Teko (2019),Kolkata,Teko,2019,,1,search,1.0,719972,Teko,2019,719972
+movie,3719,The Fruit of Evil (2022),Kolkata,The Fruit of Evil,2022,,1,search,1.0,1028484,The Fruit of Evil,2022,1028484
+movie,1249,Bandhan (2004),Kolkata,Bandhan,2004,,1,search,0.959,491187,Bandhan,2004,491187
+movie,1759,Projapoti Biskut (2017),Kolkata,Projapoti Biskut,2017,,1,search,0.956,504793,Projapoti Biskut,2017,504793
+movie,5419,Open Tee Bioscope (2015),Kolkata,Open Tee Bioscope,2015,,1,search,1.0,401204,Open Tee Bioscope,2015,401204
+movie,1240,Buno Haansh (2014),Kolkata,Buno Haansh,2014,,1,search,1.0,286988,Buno Haansh,2014,286988
+movie,3271,Kolkatar Harry (2022),Kolkata,Kolkatar Harry,2022,,1,search,1.0,796606,Kolkatar Harry,2022,796606
+movie,8393,Chaar (2014),Kolkata,Chaar,2014,,1,search,1.0,303980,Chaar,2014,303980 303457 307211 35790
+movie,3718,Posto (2017),Kolkata,Posto,2017,,1,search,1.0,490229,Posto,2017,490229 380812 392788 130987
+movie,1541,Kakababur Protyaborton (2022),Kolkata,Kakababur Protyaborton,2022,,1,search,1.0,716395,Kakababur Protyaborton,2022,716395
+movie,2722,Brombhodoityo (2020),Kolkata,Brombhodoityo,2020,,1,search,1.0,741611,Brombhodoityo,2020,741611
+movie,1247,Bangali Babu English Mem (2014),Kolkata,Bangali Babu English Mem,2014,,1,search,1.0,528415,Bangali Babu English Mem,2014,528415
+movie,1191,Tonic (2021),Kolkata,Tonic,2021,,1,search,1.0,717917,Tonic,2021,717917 1063629
+movie,1764,Pratighat (2021),Kolkata,Pratighat,2021,,1,search,1.0,866304,Pratighat,2021,866304
+movie,755,Baishe Srabon (2011),Kolkata,Baishe Srabon,2011,,1,search,1.0,90843,Baishe Srabon,2011,90843
+movie,6223,Haami 2 (2022),Kolkata,Haami 2,2022,,1,search,1.0,898937,Haami 2,2022,898937
+movie,5998,Nabab (2017),Kolkata,Nabab,2017,,1,search,1.0,520211,Nabab,2017,520211
+movie,1222,Bojhena Shey Bojhena (2012),Kolkata,Bojhena Shey Bojhena,2012,,1,search,1.0,244537,Bojhena Shey Bojhena,2012,244537
+movie,1263,Jamai Badal (2019),Kolkata,Jamai Badal,2019,,1,search,1.0,673711,Jamai Badal,2019,673711
+movie,1761,Natoker Moto: Like a Play (2015),Kolkata,Natoker Moto: Like a Play,2015,,1,search,0.95,569786,Natoker Moto: Like a Play,2015,569786
+movie,6001,Biye Bibhrat (2023),Kolkata,Biye Bibhrat,2023,,1,search,1.0,993988,Biye Bibhrat,2023,993988
+movie,475,Mishawr Rawhoshyo (2013),Kolkata,Mishawr Rawhoshyo,2013,,1,search,1.0,256457,The Egyptian Mystery,2013,256457
+movie,5021,Aay Khuku Aay (2022),Kolkata,Aay Khuku Aay,2022,,1,search,1.0,898592,Aay Khuku Aay,2022,898592
+movie,3267,"Baba, Baby O... (2022)",Kolkata,"Baba, Baby O...",2022,,1,search,1.0,821949,"Baba, Baby O...",2022,821949
+movie,750,Jaanbaaz (2019),Kolkata,Jaanbaaz,2019,,1,search,1.0,789195,Jaanbaaz,2019,789195
+movie,8239,Bagha Jatin (2023),Kolkata,Bagha Jatin,2023,,1,search,1.0,1003038,Bagha Jatin,2023,1003038
+movie,4505,Kishmish (2022),Kolkata,Kishmish,2022,,1,search,1.0,718099,Kishmish,2022,718099
+movie,11436,Mastiii 4 (2025),Hindi,Mastiii 4,2025,,1,provider_id,1.0,1228827,Mastiii 4,2025,1228827
+movie,5523,Barot House (2019),Hindi,Barot House,2019,,1,provider_id,1.0,621385,Barot House,2019,621385
+movie,667,3 Idiots (2009),Hindi,3 Idiots,2009,,1,provider_id,1.0,20453,3 Idiots,2009,20453
+movie,571,War (2019),Hindi,War,2019,,1,provider_id,1.0,585268,War,2019,585268
+movie,602,Tumhari Sulu (2017),Hindi,Tumhari Sulu,2017,,1,provider_id,1.0,460844,Tumhari Sulu,2017,460844
+movie,659,Jolly LLB 2 (2017),Hindi,Jolly LLB 2,2017,,1,provider_id,1.0,412090,Jolly LLB 2,2017,412090
+movie,1221,Ek Villain (2014),Hindi,Ek Villain,2014,,1,provider_id,1.0,276935,Ek Villain,2014,276935
+movie,1487,Dhobi Ghat (2010),Hindi,Dhobi Ghat,2010,,1,provider_id,1.0,54890,Dhobi Ghat,2010,54890
+movie,1493,Queen (2014),Hindi,Queen,2014,,1,provider_id,1.0,247645,Queen,2014,247645
+movie,1499,Mere Brother Ki Dulhan (2011),Hindi,Mere Brother Ki Dulhan,2011,,1,provider_id,1.0,74458,Mere Brother Ki Dulhan,2011,74458
+movie,1550,Dedh Ishqiya (2014),Hindi,Dedh Ishqiya,2014,,1,provider_id,1.0,248698,Dedh Ishqiya,2014,248698
+movie,1560,Tere Naam (2003),Hindi,Tere Naam,2003,,1,provider_id,1.0,56969,Tere Naam,2003,56969
+movie,1561,Swades (2004),Hindi,Swades,2004,,1,provider_id,1.0,15774,Swades,2004,15774
+movie,1564,Partner (2007),Hindi,Partner,2007,,1,provider_id,1.0,27298,Partner,2007,27298
+movie,1595,Aashiqui (1990),Hindi,Aashiqui,1990,,1,provider_id,1.0,34369,Aashiqui,1990,34369
+movie,1609,AK vs AK (2020),Hindi,AK vs AK,2020,,1,provider_id,1.0,735919,AK vs AK,2020,735919
+movie,1623,Luka Chuppi (2019),Hindi,Luka Chuppi,2019,,1,provider_id,1.0,585062,Luka Chuppi,2019,585062
+movie,1632,Gangubai Kathiawadi (2022),Hindi,Gangubai Kathiawadi,2022,,1,provider_id,1.0,664332,Gangubai Kathiawadi,2022,664332
+movie,2758,Saand Ki Aankh (2019),Hindi,Saand Ki Aankh,2019,,1,provider_id,1.0,523278,Saand Ki Aankh,2019,523278
+movie,2764,Khaali Peeli (2020),Hindi,Khaali Peeli,2020,,1,provider_id,1.0,693836,Khaali Peeli,2020,693836
+movie,3104,Rehnaa Hai Terre Dil Mein (2001),Hindi,Rehnaa Hai Terre Dil Mein,2001,,1,provider_id,1.0,46418,Rehnaa Hai Terre Dil Mein,2001,46418
+movie,3159,Om Shanti Om (2007),Hindi,Om Shanti Om,2007,,1,provider_id,1.0,8079,Om Shanti Om,2007,8079
+movie,3502,Liger (2022),Hindi,Liger,2022,,1,provider_id,1.0,787163,Liger,2022,787163
+movie,3537,Tum Bin (2001),Hindi,Tum Bin,2001,,1,provider_id,1.0,64880,Tum Bin,2001,64880
+movie,3538,Plan (2004),Hindi,Plan,2004,,1,provider_id,1.0,232817,Plan,2004,232817
+movie,3547,Jaadugar (2022),Hindi,Jaadugar,2022,,1,provider_id,1.0,821119,Jaadugar,2022,821119
+movie,3559,Yaariyan (2014),Hindi,Yaariyan,2014,,1,provider_id,1.0,252053,Yaariyan,2014,252053
+movie,3683,Hacked (2020),Hindi,Hacked,2020,,1,provider_id,1.0,662231,Hacked,2020,662231
+movie,4286,Govinda Naam Mera (2022),Hindi,Govinda Naam Mera,2022,,1,provider_id,1.0,663457,Govinda Naam Mera,2022,663457
+movie,4557,Chup (2022),Hindi,Chup,2022,,1,provider_id,1.0,883125,Chup,2022,883125
+movie,4558,Double XL (2022),Hindi,Double XL,2022,,1,provider_id,1.0,915776,Double XL,2022,915776
+movie,4834,Shaadisthan (2021),Hindi,Shaadisthan,2021,,1,provider_id,1.0,836263,Shaadisthan,2021,836263
+movie,4879,Unkahee (2020),Hindi,Unkahee,2020,,1,provider_id,1.0,748019,Unkahee,2020,748019
+movie,4881,The Disciple (2020),Hindi,The Disciple,2020,,1,provider_id,1.0,728116,The Disciple,2020,728116
+movie,5359,Vikram Vedha (2022) Hindi Bangla,Hindi,Vikram Vedha,2022,hi+bn,1,provider_id,1.0,851783,Vikram Vedha,2022,851783
+movie,5518,Udaan (2010),Hindi,Udaan,2010,,1,provider_id,1.0,45316,Udaan,2010,45316
+movie,5519,Yaara (2020),Hindi,Yaara,2020,,1,provider_id,1.0,720796,Yaara,2020,720796
+movie,6589,Three of Us (2023),Hindi,Three of Us,2023,,1,provider_id,1.0,1052873,Three of Us,2023,1052873
+movie,6882,Aazam (2023),Hindi,Aazam,2023,,1,provider_id,1.0,1038487,Aazam,2023,1038487
+movie,6909,Aankh Micholi (2023),Hindi,Aankh Micholi,2023,,1,provider_id,1.0,679031,Aankh Micholi,2023,679031
+movie,7498,Yaariyan 2 (2023),Hindi,Yaariyan 2,2023,,1,provider_id,1.0,1001241,Yaariyan 2,2023,1001241
+movie,8059,Dedh Bigha Zameen (2024),Hindi,Dedh Bigha Zameen,2024,,1,provider_id,1.0,863067,Dedh Bigha Zameen,2024,863067
+movie,8198,Do Aur Do Pyaar (2024),Hindi,Do Aur Do Pyaar,2024,,1,provider_id,1.0,951015,Do Aur Do Pyaar,2024,951015
+movie,9756,Hunterrr (2015),Hindi,Hunterrr,2015,,1,provider_id,1.0,325892,Hunterrr,2015,325892
+movie,10320,Be Happy (2025),Hindi,Be Happy,2025,,1,provider_id,1.0,607141,Be Happy,2025,607141
+movie,10732,Jaat (2025),Hindi,Jaat,2025,,1,provider_id,1.0,1306845,Jaat,2025,1306845
+movie,10873,Fakt Mahilao Maate (2022),Hindi,Fakt Mahilao Maate,2022,,1,provider_id,1.0,1014453,Fakt Mahilao Maate,2022,1014453
+movie,10874,Housefull 5A (2025),Hindi,Housefull 5A,2025,,1,provider_id,1.0,1146210,Housefull 5,2025,1146210
+movie,11089,Saiyaara (2025),Hindi,Saiyaara,2025,,1,provider_id,1.0,1241634,Saiyaara,2025,1241634
+movie,11292,The Bengal Files (2025),Hindi,The Bengal Files,2025,,1,provider_id,1.0,900838,The Bengal Files,2025,900838
+movie,12012,Aakhri Sawal (2026),Hindi,Aakhri Sawal,2026,,1,provider_id,1.0,1600771,Aakhri Sawal,2026,1600771
+movie,12298,Drishyam: The Conclusion (2026),Hindi,Drishyam: The Conclusion,2026,,1,provider_id,1.0,1269325,Drishyam: The Conclusion,2026,1269325
+movie,12059,Gandhari (2026),Hindi,Gandhari,2026,,1,search,1.0,1355228,Gandhari,2026,1355228
+movie,7506,Shaitaan (2024),Hindi,Shaitaan,2024,,1,search,1.0,1187619,Shaitaan,2024,1187619 9552
+movie,11460,Tu Meri Main Tera Main Tera Tu Meri (2025),Hindi,Tu Meri Main Tera Main Tera Tu Meri,2025,,1,search,1.0,1407523,Tu Meri Main Tera Main Tera Tu Meri,2025,1407523
+movie,4619,GodFather (2022),Hindi,GodFather,2022,,1,search,0.984,863931,GodFather,2022,863931 949766 1213041 1043805 807888
+movie,3161,Marjaavaan (2019),Hindi,Marjaavaan,2019,,1,search,1.0,627715,Marjaavaan,2019,627715
+movie,1491,Bang Bang! (2014),Hindi,Bang Bang!,2014,,1,search,1.0,283589,Bang Bang!,2014,283589 831917 269057 264053 683005
+movie,6495,Apurva (2023),Hindi,Apurva,2023,,1,search,1.0,1046688,Apurva,2023,1046688
+movie,9772,Kya Masti Kya Dhoom (2023),Hindi,Kya Masti Kya Dhoom,2023,,1,search,1.0,1211409,Kya Masti Kya Dhoom,2023,1211409
+movie,646,Satyameva Jayate (2018),Hindi,Satyameva Jayate,2018,,1,search,1.0,531597,Satyameva Jayate,2018,531597
+movie,7546,2 Band Radio (2019),Hindi,2 Band Radio,2019,,1,search,1.0,589971,2 Band Radio,2019,589971
+movie,4615,Rocket Gang (2022),Hindi,Rocket Gang,2022,,1,search,1.0,1035366,Rocket Gang,2022,1035366
+movie,4918,Lost (2023),Hindi,Lost,2023,,1,search,1.0,850180,Lost,2023,850180 1266970 1289227 1106525 1163194
+movie,7484,Article 370 (2024),Hindi,Article 370,2024,,1,search,1.0,1233531,Article 370,2024,1233531
+movie,4875,Lahore Confidential (2021),Hindi,Lahore Confidential,2021,,1,search,1.0,764336,Lahore Confidential,2021,764336
+movie,5308,Shiddat (2021),Hindi,Shiddat,2021,,1,search,1.0,824744,Shiddat,2021,824744
+movie,9491,Jigra (2024),Hindi,Jigra,2024,,1,search,1.0,1184889,Jigra,2024,1184889
+movie,1479,Ready (2011),Hindi,Ready,2011,,1,search,1.0,65946,Ready,2011,65946 1730669 332917 93486 336279
+movie,10456,Crazxy (2025),Hindi,Crazxy,2025,,1,search,1.0,1370264,Crazxy,2025,1370264
+movie,1507,Anwar Ka Ajab Kissa (2013),Hindi,Anwar Ka Ajab Kissa,2013,,0,,0.0,,,,
+movie,8491,Kill (2024),Hindi,Kill,2024,,1,search,1.0,1160018,KILL,2024,1160018 716309 1341508 1253964 1221099
+movie,610,Meri Pyaari Bindu (2017),Hindi,Meri Pyaari Bindu,2017,,1,search,1.0,455470,Meri Pyaari Bindu,2017,455470
+movie,361,Piku (2015),Hindi,Piku,2015,,1,search,1.0,332835,Piku,2015,332835
+movie,4915,Cirkus (2022),Hindi,Cirkus,2022,,1,search,1.0,755045,Cirkus,2022,755045 1025012 1047914 1326753 974822
+movie,7549,Zara Hatke Zara Bachke (2023),Hindi,Zara Hatke Zara Bachke,2023,,1,search,1.0,920679,Zara Hatke Zara Bachke,2023,920679
+movie,4985,Salaam Venky (2022),Hindi,Salaam Venky,2022,,1,search,1.0,881983,Salaam Venky,2022,881983
+movie,1573,Dum (2003),Hindi,Dum,2003,,1,search,1.0,69632,Dum,2003,69632 263881 69657 10152 10756
+movie,8536,Bad Newz (2024),Hindi,Bad Newz,2024,,1,search,1.0,984101,Bad Newz,2024,984101
+movie,5366,Odd Couple (2022),Hindi,Odd Couple,2022,,1,search,1.0,656999,Odd Couple,2022,656999
+movie,12188,Aryabhatt Ka Zero (2026),Hindi,Aryabhatt Ka Zero,2026,,1,search,1.0,1714993,Aryabhatt Ka Zero,2026,1714993
+movie,6477,Anu (2023),Hindi,Anu,2023,,1,search,1.0,1153051,Anu,2023,1153051 1118569 1039062 1173178 958483
+movie,6618,Tejas (2023),Hindi,Tejas,2023,,1,search,1.0,737370,Tejas,2023,737370
+movie,607,Ae Dil Hai Mushkil (2016),Hindi,Ae Dil Hai Mushkil,2016,,1,search,1.0,393445,Ae Dil Hai Mushkil,2016,393445
+movie,622,Welcome Back (2015),Hindi,Welcome Back,2015,,1,search,1.0,357563,Welcome Back,2015,357563 222936
+movie,3284,Mardaani (2014),Hindi,Mardaani,2014,,1,search,1.0,287767,Mardaani,2014,287767
+movie,5706,Firangi (2017),Hindi,Firangi,2017,,1,search,1.0,483208,Firangi,2017,483208
+movie,5883,Satyaprem Ki Katha (2023),Hindi,Satyaprem Ki Katha,2023,,1,search,1.0,1020376,Satyaprem Ki Katha,2023,1020376
+movie,4022,The Ghost (2022),Hindi,The Ghost,2022,,1,search,1.0,868666,The Ghost,2022,868666 1297515 1283276 1002258 1007983
+movie,3283,Rab Ne Bana Di Jodi (2008),Hindi,Rab Ne Bana Di Jodi,2008,,1,search,1.0,14072,Rab Ne Bana Di Jodi,2008,14072
+movie,5511,Chori Chori Chupke Chupke (2001),Hindi,Chori Chori Chupke Chupke,2001,,1,search,1.0,107548,Chori Chori Chupke Chupke,2001,107548
+movie,11795,Aliya Basu Gayab Hai (2024),Hindi,Aliya Basu Gayab Hai,2024,,1,search,1.0,1327907,Aliya Basu Gayab Hai,2024,1327907
+movie,10875,Housefull 5B (2025),Hindi,Housefull 5B,2025,,1,search,1.0,1146210,Housefull 5,2025,1146210
+movie,8392,Ladki (2022),Hindi,Ladki,2022,,1,search,1.0,651534,Ladki: Dragon Girl,2022,651534
+movie,8743,Love Aaj Kal (2009),Hindi,Love Aaj Kal,2009,,1,search,1.0,19663,Love Aaj Kal,2009,19663
+movie,11047,Akshardham: Operation Vajra Shakti (2025),Hindi,Akshardham: Operation Vajra Shakti,2025,,1,search,1.0,845861,Akshardham: Operation Vajra Shakti,2025,845861
+movie,4837,Time to Dance (2021),Hindi,Time to Dance,2021,,1,search,1.0,799719,Time to Dance,2021,799719 1073066
+movie,5381,Fanaa (2006),Hindi,Fanaa,2006,,1,search,1.0,8453,Fanaa,2006,8453
+movie,5608,Shanaya - An Unsolved Mystery (2023),Hindi,Shanaya - An Unsolved Mystery,2023,,1,search,1.0,1146132,Shanaya - An Unsolved Mystery,2023,1146132
+movie,595,Befikre (2016),Hindi,Befikre,2016,,1,search,1.0,399624,Befikre,2016,399624
+movie,5882,Notebook (2019),Hindi,Notebook,2019,,1,search,1.0,582375,Notebook,2019,582375 807118 741539 1166185 508774
+movie,11905,Hai Jawani Toh Ishq Hona Hai (2026),Hindi,Hai Jawani Toh Ishq Hona Hai,2026,,1,search,1.0,1308553,Hai Jawani Toh Ishq Hona Hai,2026,1308553
+movie,10015,Goldfish (2023),Hindi,Goldfish,2023,,1,search,1.0,997398,Goldfish,2022,997398 1370203 1182719 1142487 1065879
+movie,642,Stree (2018),Hindi,Stree,2018,,1,search,1.0,533991,Stree,2018,533991 645221 495890 662112 541580
+movie,1634,Tadap (2021),Hindi,Tadap,2021,,1,search,1.0,669696,Tadap,2021,669696
+movie,3685,Plan A Plan B (2022),Hindi,Plan A Plan B,2022,,1,search,1.0,1018220,Plan A Plan B,2022,1018220 847463 800301 619278 615585
+movie,11337,Thamma (2025),Hindi,Thamma,2025,,1,search,1.0,1196364,Thamma,2025,1196364
+movie,5329,Shabaash Mithu (2022),Hindi,Shabaash Mithu,2022,,1,search,1.0,911154,Shabaash Mithu,2022,911154
+movie,1486,Holiday (2014),Hindi,Holiday,2014,,1,search,0.902,273886,Holiday,2014,273886 297641 834012 875974 277368
+movie,11570,Mardaani 3 (2026),Hindi,Mardaani 3,2026,,1,search,1.0,1339876,Mardaani 3,2026,1339876
+movie,2974,Ram Singh Charlie (2020),Hindi,Ram Singh Charlie,2020,,1,search,1.0,735182,Ram Singh Charlie,2020,735182
+movie,12225,Meethe Mein Kya Hai (2026),Hindi,Meethe Mein Kya Hai,2026,,1,search,1.0,1802464,Meethe Mein Kya Hai,2026,1802464
+movie,4878,Jamun (2021),Hindi,Jamun,2021,,1,search,1.0,788122,Jamun,2021,788122
+movie,5886,OMG: Oh My God! (2012),Hindi,OMG: Oh My God!,2012,,1,search,1.0,135718,OMG: Oh My God!,2012,135718
+movie,5321,Don 2 (2011),Hindi,Don 2,2011,,1,search,1.0,41109,Don 2,2011,41109 48838 1291616 1267208 1267209
+movie,1494,Highway (2014),Hindi,Highway,2014,,1,search,1.0,252841,Highway,2014,252841 324802 1455945 431809 354592
+movie,11025,Rang De Basanti (2006),Hindi,Rang De Basanti,2006,,1,search,1.0,7913,Rang De Basanti,2006,7913
+movie,1481,Kai Po Che! (2013),Hindi,Kai Po Che!,2013,,1,search,1.0,168245,Kai Po Che!,2013,168245
+movie,5954,Neeyat (2023),Hindi,Neeyat,2023,,1,search,1.0,968748,Neeyat,2023,968748
+movie,1567,Golmaal - Fun Unlimited (2006),Hindi,Golmaal - Fun Unlimited,2006,,1,search,1.0,19670,Golmaal: Fun Unlimited,2006,19670
+movie,4017,"Monica, O My Darling (2022)",Hindi,"Monica, O My Darling",2022,,1,search,1.0,915831,"Monica, O My Darling",2022,915831
+movie,627,Toilet: A Love Story (2017),Hindi,Toilet: A Love Story,2017,,1,search,1.0,441875,Toilet: A Love Story,2017,441875
+movie,11588,Everybody Loves Sohrab Handa (2026),Hindi,Everybody Loves Sohrab Handa,2026,,1,search,1.0,1198380,Everybody Loves Sohrab Handa,2023,1198380
+movie,10428,Kaafir - The Movie (2025),Hindi,Kaafir - The Movie,2025,,1,search,1.0,1459180,Kaafir - The Movie,2025,1459180
+movie,379,The Invisible Man (2020),English,The Invisible Man,2020,,1,provider_id,1.0,570670,The Invisible Man,2020,570670
+movie,5139,65 (2023) 1080p,English,65,2023,,1,provider_id,1.0,700391,65,2023,700391
+movie,536,Love Actually (2003),English,Love Actually,2003,,1,provider_id,1.0,508,Love Actually,2003,508
+movie,542,Captain America: The Winter Soldier (2014),English,Captain America: The Winter Soldier,2014,,1,provider_id,1.0,100402,Captain America: The Winter Soldier,2014,100402
+movie,558,Hulk (2003),English,Hulk,2003,,1,provider_id,1.0,1927,Hulk,2003,1927
+movie,569,Fallen (2022),English,Fallen,2022,,1,provider_id,1.0,918356,Fallen,2022,918356
+movie,725,The Pilot. A Battle for Survival (2021),English,The Pilot. A Battle for Survival,2021,,1,provider_id,1.0,597859,The Pilot: A Battle for Survival,2021,597859
+movie,1554,Metamorphosis (2022),English,Metamorphosis,2022,,1,provider_id,1.0,951606,Metamorphosis,2022,951606
+movie,1656,Titanic (1997),English,Titanic,1997,,1,provider_id,1.0,597,Titanic,1997,597
+movie,1701,Sonic the Hedgehog 2 (2022),English,Sonic the Hedgehog 2,2022,,1,provider_id,1.0,675353,Sonic the Hedgehog 2,2022,675353
+movie,1716,The Messenger (2009),English,The Messenger,2009,,1,provider_id,1.0,28089,The Messenger,2009,28089
+movie,2770,Fear Street: 1666 (2021),English,Fear Street: 1666,2021,,1,provider_id,1.0,591275,Fear Street: 1666,2021,591275
+movie,2798,Last Seen Alive (2022),English,Last Seen Alive,2022,,1,provider_id,1.0,961484,Last Seen Alive,2022,961484
+movie,3222,Jurassic World Dominion (2022),English,Jurassic World Dominion,2022,,1,provider_id,1.0,507086,Jurassic World Dominion,2022,507086
+movie,3595,First Love (2022),English,First Love,2022,,1,provider_id,1.0,834742,First Love,2022,834742
+movie,3977,Enola Holmes 2 (2022),English,Enola Holmes 2,2022,,1,provider_id,1.0,829280,Enola Holmes 2,2022,829280
+movie,4020,Troll (2022),English,Troll,2022,,1,provider_id,1.0,736526,Troll,2022,736526
+movie,4283,Vesper (2022),English,Vesper,2022,,1,provider_id,1.0,976720,Vesper,2022,976720
+movie,4605,The Devil All the Time (2020),English,The Devil All the Time,2020,,1,provider_id,1.0,499932,The Devil All the Time,2020,499932
+movie,4607,Prey for the Devil (2022),English,Prey for the Devil,2022,,1,provider_id,1.0,676547,Prey for the Devil,2022,676547
+movie,4723,There's Something Wrong with the Children (2023),English,There's Something Wrong with the Children,2023,,1,provider_id,1.0,899579,There's Something Wrong with the Children,2023,899579
+movie,4822,Black Panther: Wakanda Forever (2022),English,Black Panther: Wakanda Forever,2022,,1,provider_id,1.0,505642,Black Panther: Wakanda Forever,2022,505642
+movie,4935,Knock at the Cabin (2023),English,Knock at the Cabin,2023,,1,provider_id,1.0,631842,Knock at the Cabin,2023,631842
+movie,5067,Missing (2023),English,Missing,2023,,1,provider_id,1.0,768362,Missing,2023,768362
+movie,5068,Mummies (2023),English,Mummies,2023,,1,provider_id,1.0,816904,Mummies,2023,816904
+movie,5188,Oblivion (2013),English,Oblivion,2013,,1,provider_id,1.0,75612,Oblivion,2013,75612
+movie,5332,Evil Dead Rise (2023),English,Evil Dead Rise,2023,,1,provider_id,1.0,713704,Evil Dead Rise,2023,713704
+movie,5423,The Black Demon (2023),English,The Black Demon,2023,,1,provider_id,1.0,890771,The Black Demon,2023,890771
+movie,5463,2067 (2020),English,2067,2020,,1,provider_id,1.0,528085,2067,2020,528085
+movie,5604,A Beautiful Life (2023),English,A Beautiful Life,2023,,1,provider_id,1.0,1119173,A Beautiful Life,2023,1119173
+movie,5735,The Out-Laws (2023),English,The Out-Laws,2023,,1,provider_id,1.0,921636,The Out-Laws,2023,921636
+movie,5801,Mission: Impossible - Dead Reckoning Part One (2023),English,Mission: Impossible - Dead Reckoning Part One,2023,,1,provider_id,1.0,575264,Mission: Impossible - Dead Reckoning Part One,2023,575264
+movie,5805,The Wave (2015),English,The Wave,2015,,1,provider_id,1.0,336882,The Wave,2015,336882
+movie,5811,Hidden Strike (2023),English,Hidden Strike,2023,,1,provider_id,1.0,457332,Hidden Strike,2023,457332
+movie,5815,Justice League: Warworld (2023),English,Justice League: Warworld,2023,,1,provider_id,1.0,1003581,Justice League: Warworld,2023,1003581
+movie,6549,Last Call for Istanbul (2023),English,Last Call for Istanbul,2023,,1,provider_id,1.0,1044302,Last Call for Istanbul,2023,1044302
+movie,6825,The Beach House Murders (2024),English,The Beach House Murders,2024,,1,provider_id,1.0,1245846,The Beach House Murders,2024,1245846
+movie,7395,Música (2024),English,Música,2024,,1,provider_id,1.0,968441,Música,2024,968441
+movie,8227,Adrift (2018),English,Adrift,2018,,1,provider_id,1.0,429300,Adrift,2018,429300
+movie,8530,Borderlands (2024),English,Borderlands,2024,,1,provider_id,1.0,365177,Borderlands,2024,365177
+movie,8810,Afraid (2024),English,Afraid,2024,,1,provider_id,1.0,1062215,Afraid,2024,1062215
+movie,8811,Deadpool & Wolverine (2024),English,Deadpool & Wolverine,2024,,1,provider_id,1.0,533535,Deadpool & Wolverine,2024,533535
+movie,8831,Speak No Evil (2024),English,Speak No Evil,2024,,1,provider_id,1.0,1114513,Speak No Evil,2024,1114513
+movie,8870,It Ends with Us (2024),English,It Ends with Us,2024,,1,provider_id,1.0,1079091,It Ends with Us,2024,1079091
+movie,8875,The Substance (2024),English,The Substance,2024,,1,provider_id,1.0,933260,The Substance,2024,933260
+movie,8937,Don't Move (2024),English,Don't Move,2024,,1,provider_id,1.0,1063877,Don't Move,2024,1063877
+movie,9844,Back in Action (2025),English,Back in Action,2025,,1,provider_id,1.0,993710,Back in Action,2025,993710
+movie,9897,Moana 2 (2024),English,Moana 2,2024,,1,provider_id,1.0,1241982,Moana 2,2024,1241982
+movie,10002,Dog Man (2025),English,Dog Man,2025,,1,provider_id,1.0,774370,Dog Man,2025,774370
+movie,10515,iHostage (2025),English,iHostage,2025,,1,provider_id,1.0,1371202,iHostage,2025,1371202
+movie,10689,Avengers: Age of Ultron (Hindi En) (2015),English,Avengers: Age of Ultron,2015,hi+en,1,provider_id,1.0,99861,Avengers: Age of Ultron,2015,99861
+movie,10734,Juliet & Romeo (2025),English,Juliet & Romeo,2025,,1,provider_id,1.0,1103857,Juliet & Romeo,2025,1103857
+movie,10856,The Old Guard 2 (2025),English,The Old Guard 2,2025,,1,provider_id,1.0,846422,The Old Guard 2,2025,846422
+movie,10871,Brick (2025),English,Brick,2025,,1,provider_id,1.0,1425045,Brick,2025,1425045
+movie,11102,Harry Potter and the Prisoner of Azkaban (2004),English,Harry Potter and the Prisoner of Azkaban,2004,,1,provider_id,1.0,673,Harry Potter and the Prisoner of Azkaban,2004,673
+movie,11104,Harry Potter and the Order of the Phoenix (2007),English,Harry Potter and the Order of the Phoenix,2007,,1,provider_id,1.0,675,Harry Potter and the Order of the Phoenix,2007,675
+movie,11335,Dracula (2025),English,Dracula,2025,,1,provider_id,1.0,1246049,Dracula,2025,1246049
+movie,11433,The Rip (2026),English,The Rip,2026,,1,provider_id,1.0,1306368,The Rip,2026,1306368
+movie,11472,28 Years Later: The Bone Temple (2026),English,28 Years Later: The Bone Temple,2026,,1,provider_id,1.0,1272837,28 Years Later: The Bone Temple,2026,1272837
+movie,11671,Balls Up (2026),English,Balls Up,2026,,1,provider_id,1.0,1084577,Balls Up,2026,1084577
+movie,11752,Normal (2026),English,Normal,2026,,1,provider_id,1.0,1242332,Normal,2026,1242332
+movie,11908,The Gentleman Thief (2026),English,The Gentleman Thief,2026,,1,provider_id,1.0,1458215,The Gentleman Thief,2026,1458215
+movie,12030,Mutiny (2026),English,Mutiny,2026,,1,provider_id,1.0,1288445,Mutiny,2026,1288445
+movie,12113,Coyote vs. Acme (2026),English,Coyote vs. Acme,2026,,1,provider_id,1.0,1204680,Coyote vs. Acme,2026,1204680
+movie,12193,Surviving Hurricane Otis (2026),English,Surviving Hurricane Otis,2026,,1,provider_id,1.0,1780005,Surviving Hurricane Otis,2026,1780005
+movie,12222,Animals (2026),English,Animals,2026,,1,provider_id,1.0,1236045,Animals,2026,1236045
+movie,12280,You Can See Everything (2026),English,You Can See Everything,2026,,1,provider_id,1.0,1765072,You Can See Everything,2026,1765072
+movie,9039,Long Gone Heroes (2024),English,Long Gone Heroes,2024,,1,search,1.0,1276825,Long Gone Heroes,2024,1276825
+movie,8206,The Ministry of Ungentlemanly Warfare (2024),English,The Ministry of Ungentlemanly Warfare,2024,,1,search,1.0,799583,The Ministry of Ungentlemanly Warfare,2024,799583
+movie,5763,The Flash (2023),English,The Flash,2023,,1,search,1.0,298618,The Flash,2023,298618 1155289 1242745 1178489 1119040
+movie,540,World War Z (2013),English,World War Z,2013,,1,search,1.0,72190,World War Z,2013,72190 168676 232585 119471
+movie,6898,Frogman (2023),English,Frogman,2023,,1,search,1.0,1139937,Frogman,2024,1139937
+movie,1291,The Gods Must Be Crazy (1980),English,The Gods Must Be Crazy,1980,,1,search,1.0,8393,The Gods Must Be Crazy,1980,8393
+movie,5175,Pirates of the Caribbean: The Curse of the Black Pearl (2003) Hin Eng,English,Pirates of the Caribbean: The Curse of the Black Pearl,2003,hi+en,1,search,0.98,22,Pirates of the Caribbean: The Curse of the Black Pearl,2003,22 1687059
+movie,9752,Kraven the Hunter (2024),English,Kraven the Hunter,2024,,1,search,1.0,539972,Kraven the Hunter,2024,539972
+movie,7479,Sleeping Dogs (2024),English,Sleeping Dogs,2024,,1,search,1.0,978592,Sleeping Dogs,2024,978592
+movie,11592,Thrash (2026),English,Thrash,2026,,1,search,1.0,1290417,Thrash,2026,1290417 1695276
+movie,5199,Dolittle (2020),English,Dolittle,2020,,1,search,1.0,448119,Dolittle,2020,448119 505204
+movie,527,Blade (1998),English,Blade,1998,,1,search,1.0,36647,Blade,1998,36647 343992 1291914 28766 1291918
+movie,8942,Joker: Folie à Deux (2024),English,Joker: Folie à Deux,2024,,1,search,1.0,889737,Joker: Folie à Deux,2024,889737
+movie,8432,Arcadian (2024),English,Arcadian,2024,,1,search,1.0,1051896,Arcadian,2024,1051896
+movie,505,Geostorm (2017),English,Geostorm,2017,,1,search,1.0,274855,Geostorm,2017,274855
+movie,547,Doctor Strange (2016),English,Doctor Strange,2016,,1,search,1.0,284052,Doctor Strange,2016,284052
+movie,5765,Disquiet (2023),English,Disquiet,2023,,1,search,1.0,1072074,Disquiet,2023,1072074 1105972
+movie,5601,The Perfect Find (2023),English,The Perfect Find,2023,,1,search,1.0,561717,The Perfect Find,2023,561717
+movie,5317,The Pope's Exorcist (2023),English,The Pope's Exorcist,2023,,1,search,1.0,758323,The Pope's Exorcist,2023,758323
+movie,728,Blacklight (2022),English,Blacklight,2022,,1,search,1.0,823625,Blacklight,2022,823625 955950
+movie,7377,Island of the Dolls (2023),English,Island of the Dolls,2023,,1,search,1.0,981324,Island of the Dolls,2023,981324
+movie,3344,Thirteen Lives (2022),English,Thirteen Lives,2022,,1,search,1.0,698948,Thirteen Lives,2022,698948
+movie,11177,Caught Stealing (2025),English,Caught Stealing,2025,,1,search,1.0,1245993,Caught Stealing,2025,1245993
+movie,479,Frozen (2013),English,Frozen,2013,,1,search,1.0,109445,Frozen,2013,109445 904358 199373 382201 85434
+movie,5173,The Last Kingdom: Seven Kings Must Die (2023),English,The Last Kingdom: Seven Kings Must Die,2023,,1,search,1.0,948713,The Last Kingdom: Seven Kings Must Die,2023,948713
+movie,11211,Bone Lake (2025),English,Bone Lake,2025,,1,search,1.0,1330421,Bone Lake,2025,1330421
+movie,491,Venom: Let There Be Carnage (2021),English,Venom: Let There Be Carnage,2021,,1,search,1.0,580489,Venom: Let There Be Carnage,2021,580489
+movie,10767,Clown in a Cornfield (2025),English,Clown in a Cornfield,2025,,1,search,1.0,713364,Clown in a Cornfield,2025,713364
+movie,5077,The Magician's Elephant (2023),English,The Magician's Elephant,2023,,1,search,1.0,776835,The Magician's Elephant,2023,776835
+movie,4792,The Man from Toronto (2022),English,The Man from Toronto,2022,,1,search,1.0,667739,The Man from Toronto,2022,667739
+movie,1286,The Purge: Anarchy (2014),English,The Purge: Anarchy,2014,,1,search,1.0,238636,The Purge: Anarchy,2014,238636
+movie,3699,Grimcutty (2022),English,Grimcutty,2022,,1,search,1.0,1024530,Grimcutty,2022,1024530
+movie,8402,The Exorcism (2024),English,The Exorcism,2024,,1,search,1.0,646683,The Exorcism,2024,646683 1181568 1304681 1396192 1295166
+movie,531,Interstellar (2014),English,Interstellar,2014,,1,search,1.0,157336,Interstellar,2014,157336 301959 336592 287954
+movie,517,Spider-Man: Far From Home (2019),English,Spider-Man: Far From Home,2019,,1,search,1.0,429617,Spider-Man: Far From Home,2019,429617
+movie,11382,Five Nights at Freddy's (2023),English,Five Nights at Freddy's,2023,,1,search,1.0,507089,Five Nights at Freddy's,2023,507089
+movie,513,Spider-Man 3 (2007),English,Spider-Man 3,2007,,1,search,1.0,559,Spider-Man 3,2007,559 1760135 1751662 1751663 1751653
+movie,495,Jurassic World: Fallen Kingdom (2018),English,Jurassic World: Fallen Kingdom,2018,,1,search,1.0,351286,Jurassic World: Fallen Kingdom,2018,351286
+movie,11212,Dead of Winter (2025),English,Dead of Winter,2025,,1,search,1.0,1235746,Dead of Winter,2025,1235746
+movie,5148,Intrusion (2021),English,Intrusion,2021,,1,search,1.0,785752,Intrusion,2021,785752 1050613 734372 914913 795518
+movie,6619,Society of the Snow (2023),English,Society of the Snow,2023,,1,search,1.0,906126,Society of the Snow,2023,906126
+movie,4501,My Friend Dahmer (2017),English,My Friend Dahmer,2017,,1,search,1.0,445040,My Friend Dahmer,2017,445040
+movie,10958,Jurassic World Rebirth (2025),English,Jurassic World Rebirth,2025,,1,search,1.0,1234821,Jurassic World Rebirth,2025,1234821 1505898
+movie,5145,The Red Ghost (2020),English,The Red Ghost,2020,,1,search,1.0,575842,Red Ghost,2021,575842 333787 482259 491744
+movie,1289,Turning Red (2022),English,Turning Red,2022,,1,search,1.0,508947,Turning Red,2022,508947 940075
+movie,5138,Shazam! Fury of the Gods (2023),English,Shazam! Fury of the Gods,2023,,1,search,1.0,594767,Shazam! Fury of the Gods,2023,594767
+movie,10696,Until Dawn (2025),English,Until Dawn,2025,,1,search,1.0,1232546,Until Dawn,2025,1232546 1479196
+movie,1287,The Purge: Election Year (2016),English,The Purge: Election Year,2016,,1,search,1.0,316727,The Purge: Election Year,2016,316727
+movie,12044,The Invite (2026),English,The Invite,2026,,1,search,1.0,950028,The Invite,2026,950028 1113421 1796219
+movie,9384,Old (2021),English,Old,2021,,1,search,1.0,631843,Old,2021,631843 860897 997066 833061 874672
+movie,10501,Neighborhood Watch (2025),English,Neighborhood Watch,2025,,1,search,1.0,1208983,Neighborhood Watch,2025,1208983
+movie,3863,Detective Knight: Rogue (2022),English,Detective Knight: Rogue,2022,,1,search,1.0,1024546,Detective Knight: Rogue,2022,1024546
+movie,12163,Matchbox the Movie (2026),English,Matchbox the Movie,2026,,1,search,1.0,1148365,Matchbox the Movie,2026,1148365
+movie,9843,Nosferatu (2024),English,Nosferatu,2024,,1,search,1.0,426063,Nosferatu,2024,426063 1384566 1409675 394151 1388357
+movie,8476,Fly Me to the Moon (2024),English,Fly Me to the Moon,2024,,1,search,1.0,956842,Fly Me to the Moon,2024,956842 942074
+movie,5184,Mission: Impossible II (2000),English,Mission: Impossible II,2000,,1,search,1.0,955,Mission: Impossible II,2000,955
+movie,5142,Before We Go (2014),English,Before We Go,2014,,1,search,1.0,283350,Before We Go,2014,283350 345265 1333304 279573 1814712
+movie,1171,Yuddham Sharanam (2017)  [Bengali Dubbed],Others,Yuddham Sharanam,2017,bn,1,provider_id,1.0,474955,Yuddham Sharanam,2017,474955
+movie,1185,Maa Oori Polimera (2021) Bengali Dubbed,Others,Maa Oori Polimera,2021,bn,1,provider_id,1.0,913761,Maa Oori Polimera,2021,913761
+movie,1234,Oru Mexican Aparatha (2017) bengali dubbed,Others,Oru Mexican Aparatha,2017,bn,1,provider_id,1.0,440858,Oru Mexican Aparatha,2017,440858
+movie,3092,12th Man (2022),Others,12th Man,2022,,1,provider_id,1.0,847726,12th Man,2022,847726
+movie,3093,Hridayam (2022),Others,Hridayam,2022,,1,provider_id,1.0,653221,Hridayam,2022,653221
+movie,3435,Sita Ramam (2022) Hindi,Others,Sita Ramam,2022,hi,1,provider_id,1.0,894803,Sita Ramam,2022,894803
+movie,5010,Vaathi (2023),Others,Vaathi,2023,,1,provider_id,1.0,918864,Vaathi,2023,918864
+movie,5287,Dasara (2023) Hindi,Others,Dasara,2023,hi,1,provider_id,1.0,885184,Dasara,2023,885184
+movie,6158,RDX: Robert Dony Xavier (2023),Others,RDX: Robert Dony Xavier,2023,,1,provider_id,1.0,997391,RDX: Robert Dony Xavier,2023,997391
+movie,6615,Maama Mascheendra (2023),Others,Maama Mascheendra,2023,,1,provider_id,1.0,974433,Maama Mascheendra,2023,974433
+movie,6830,Calling Sahasra (2023),Others,Calling Sahasra,2023,,1,provider_id,1.0,961614,Calling Sahasra,2023,961614
+movie,6831,Anaganaga O Athidhi (2020),Others,Anaganaga O Athidhi,2020,,1,provider_id,1.0,766426,Anaganaga O Athidhi,2020,766426
+movie,7397,Atharva (2023),Others,Atharva,2023,,1,provider_id,1.0,1034882,Atharva,2023,1034882
+movie,7994,Antony (2023),Others,Antony,2023,,1,provider_id,1.0,1112202,Antony,2023,1112202
+movie,8000,Aadavaallu Meeku Johaarlu (2022),Others,Aadavaallu Meeku Johaarlu,2022,,1,provider_id,1.0,888299,Aadavaallu Meeku Johaarlu,2022,888299
+movie,8564,Conjuring Kannappan (2023),Others,Conjuring Kannappan,2023,,1,provider_id,1.0,1201126,Conjuring Kannappan,2023,1201126
+movie,8680,Bhimaa (2024),Others,Bhimaa,2024,,1,provider_id,1.0,1226886,Bhimaa,2024,1226886
+movie,8725,Saripodhaa Sanivaaram (2024),Others,Saripodhaa Sanivaaram,2024,,1,provider_id,1.0,1194915,Saripodhaa Sanivaaram,2024,1194915
+movie,9661,Bagheera (2024),Others,Bagheera,2024,,1,provider_id,1.0,777292,Bagheera,2024,777292
+movie,9765,Sookshmadarshini (2024),Others,Sookshmadarshini,2024,,1,provider_id,1.0,950075,Sookshmadarshini,2024,950075
+movie,9767,Qalb (2024),Others,Qalb,2024,,1,provider_id,1.0,967353,Qalb,2024,967353
+movie,9919,Devaki Nandana Vasudeva (2024),Others,Devaki Nandana Vasudeva,2024,,1,provider_id,1.0,1390695,Devaki Nandana Vasudeva,2024,1390695
+movie,11050,3BHK (2025),Others,3BHK,2025,,1,provider_id,1.0,1293849,3BHK,2025,1293849
+movie,11169,Odum Kuthira Chadum Kuthira (2025),Others,Odum Kuthira Chadum Kuthira,2025,,1,provider_id,1.0,945836,Odum Kuthira Chadum Kuthira,2025,945836
+movie,12052,Kraken (2026),Others,Kraken,2026,,1,provider_id,1.0,1110034,Kraken,2026,1110034
+movie,12135,Sardar 2 (2026),Others,Sardar 2,2026,,1,provider_id,1.0,1317872,Sardar 2,2026,1317872
+movie,12211,The Paradise (2026),Others,The Paradise,2026,,1,provider_id,1.0,1376856,The Paradise,2026,1376856
+movie,1085,Night in Paradise (2020),Others,Night in Paradise,2020,,1,provider_id,1.0,606523,Night in Paradise,2020,606523
+movie,1087,Bad Genius (2017),Others,Bad Genius,2017,,1,provider_id,1.0,455714,Bad Genius,2017,455714
+movie,5992,The Monkey King (2023) Hindi,Others,The Monkey King,2023,hi,1,provider_id,1.0,832502,The Monkey King,2023,832502
+movie,6409,A Haunting in Venice (2023),Others,A Haunting in Venice,2023,,1,provider_id,1.0,945729,A Haunting in Venice,2023,945729
+movie,9659,The Roundup: Punishment (2024),Others,The Roundup: Punishment,2024,,1,provider_id,1.0,1017163,The Roundup: Punishment,2024,1017163
+movie,5589,Suzume (2022),Others,Suzume,2022,,1,search,1.0,916224,Suzume,2022,916224
+movie,5461,IIFA Awards - 2023,Others,IIFA Awards,2023,,1,search,0.95,1147675,IIFA Awards,2023,1147675
+movie,9617,Alanaati Ramachandrudu (2024),Others,Alanaati Ramachandrudu,2024,,1,search,1.0,1325057,Alanaati Ramachandrudu,2024,1325057
+movie,5006,Run Baby Run (2023) Hindi Dub,Others,Run Baby Run,2023,hi,1,search,1.0,1061597,Run Baby Run,2023,1061597
+movie,10489,L2: Empuraan (2025),Others,L2: Empuraan,2025,,1,search,1.0,627336,L2: Empuraan,2025,627336
+movie,11381,The Great Flood (2025),Others,The Great Flood,2025,,1,search,1.0,982843,The Great Flood,2025,982843
+movie,4611,Macherla Niyojakavargam (2022) Hindi,Others,Macherla Niyojakavargam,2022,hi,1,search,1.0,891010,Macherla Niyojakavargam,2022,891010
+movie,11340,The Girlfriend (2025),Others,The Girlfriend,2025,,1,search,1.0,1196348,The Girlfriend,2025,1196348 1876314 1719790 1598653 341593
+movie,6636,Salaar (2023),Others,Salaar,2023,,1,search,0.871,770906,Salaar: Part 1 - Ceasefire,2023,770906 1212402 962640
+movie,10859,Kuberaa (2025),Others,Kuberaa,2025,,1,search,1.0,1171101,Kuberaa,2025,1171101
+movie,5380,ABCD: American-Born Confused Desi (2013) Hindi,Others,ABCD: American-Born Confused Desi,2013,hi,1,search,1.0,204261,ABCD: American-Born Confused Desi,2013,204261
+movie,8236,Pathu Thala (2023),Others,Pathu Thala,2023,,1,search,1.0,882392,Pathu Thala,2023,882392
+movie,10710,Thudarum (2025),Others,Thudarum,2025,,1,search,1.0,1261125,Thudarum,2025,1261125
+movie,10441,Sweetheart! (2025),Others,Sweetheart!,2025,,1,search,1.0,1291321,Sweetheart!,2025,1291321 1510325 1403480 1604149 1404863
+movie,1184,Sour Apples (2016) Bengali Dubbed,Others,Sour Apples,2016,bn,1,search,1.0,422991,Sour Apples,2016,422991
+movie,4259,Monster 2022,Others,Monster,2022,,1,search,0.961,896166,Monster,2022,896166 1050035 489932 943205 1032339
+movie,10394,Super Deluxe (2019),Others,Super Deluxe,2019,,1,search,1.0,432011,Super Deluxe,2019,432011 598132
+movie,3095,Ratsasan (2018) Hindi Dub,Others,Ratsasan,2018,hi,1,search,1.0,412862,Ratsasan,2018,412862
+movie,9686,Your Fault (Hin EN) (2024),Others,Your Fault,2024,hi+en,1,search,1.0,1156593,Your Fault,2024,1156593
+movie,3293,777 Charlie (2022) Hindi,Others,777 Charlie,2022,hi,1,search,1.0,634120,777 Charlie,2022,634120
+movie,12033,Pyaar Prema Kalyanam (2026),Others,Pyaar Prema Kalyanam,2026,,1,search,1.0,1538273,Pyaar Prema Kalyanam,2026,1538273
+movie,11902,Rao Bahadur (2026),Others,Rao Bahadur,2026,,1,search,1.0,1443961,Rao Bahadur,2026,1443961
+movie,9923,Kanguva (2024),Others,Kanguva,2024,,1,search,1.0,622792,Kanguva,2024,622792
+movie,1313,Son Of Satyamurthy (2015) Hindi Dubbed,Others,Son Of Satyamurthy,2015,hi,1,search,1.0,333876,Son of Satyamurthy,2015,333876
+movie,3097,Jana Gana Mana (2022),Others,Jana Gana Mana,2022,,1,search,1.0,792358,Jana Gana Mana,2022,792358
+movie,11762,Patriot (2026),Others,Patriot,2026,,1,search,1.0,1300501,Patriot,2026,1300501 1636298 1582770 1600775 1291608
+movie,6044,Jailer (2023),Others,Jailer,2023,,1,search,1.0,937020,Jailer,2023,937020 993982 1054559
+movie,10204,Rakshana (2024),Others,Rakshana,2024,,1,search,1.0,1302212,Rakshana,2024,1302212
+movie,5302,Kingdom: Ashin of the North (2021),Others,Kingdom: Ashin of the North,2021,,1,search,1.0,845222,Kingdom: Ashin of the North,2021,845222
+movie,10513,Good Bad Ugly (2025),Others,Good Bad Ugly,2025,,1,search,1.0,1259024,Good Bad Ugly,2025,1259024 1479753 429 1543401
+movie,6521,Skanda (2023),Others,Skanda,2023,,1,search,1.0,1031973,Skanda,2023,1031973 1184195 1152617 1226095 839369
+movie,11403,Akhanda 2: Thaandavam (2025),Others,Akhanda 2: Thaandavam,2025,,1,search,1.0,1372588,Akhanda 2: Thaandavam,2025,1372588
+movie,5356,2.0 (2018) Hindi,Others,2.0,2018,hi,1,search,1.0,373449,2.0,2018,373449 556982 515045 1366304 1437267
+movie,10309,Footage (2024),Others,Footage,2024,,1,search,1.0,1103593,Footage,2024,1103593 1727787 1300043 1374567 1401065
+movie,9882,Barroz: Guardian of Treasures (2024),Others,Barroz: Guardian of Treasures,2024,,1,search,1.0,627304,Barroz: Guardian of Treasures,2024,627304
+movie,8929,Dharmaveer 2 (2024),Others,Dharmaveer 2,2024,,1,search,1.0,1323046,Dharmaveer 2,2024,1323046
+movie,5526,Beast (2022) Hindi,Others,Beast,2022,hi,1,search,1.0,800383,Beast,2022,800383 760741 828751 1017178 1089163
+movie,7996,Yuva (2024),Others,Yuva,2024,,1,search,0.955,1094662,Yuva,2024,1094662 1770780 698304 538105 43410
+movie,8904,Kondal (2024),Others,Kondal,2024,,1,search,1.0,1179283,Kondal,2024,1179283
+movie,9434,Blink (2024),Others,Blink,2024,,1,search,1.0,1136463,Blink,2024,1136463 1340168 1502976 1220369 840705
+movie,7375,One Not Five Minuttess (Telugu) (2024),Others,One Not Five Minuttess,2024,te,1,search,1.0,922636,One Not Five Minuttess,2024,922636
+movie,11903,Gatta Kusthi 2 (2026),Others,Gatta Kusthi 2,2026,,1,search,1.0,1509599,Gatta Kusthi 2,2026,1509599
+movie,9894,Eagle (2024),Others,Eagle,2024,,1,search,1.0,1150478,Eagle,2024,1150478 1308734 1047988 1432335 1763331
+movie,12230,Jailer 2 (2026),Others,Jailer 2,2026,,1,search,1.0,1234139,Jailer 2,2026,1234139

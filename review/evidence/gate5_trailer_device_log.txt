@@ -1,0 +1,123 @@
+Trailer checks on emulator AkashTV_1080p (Android TV 11), debug build, tag AkashTrailer. Clock times are emulator UTC.
+
+12-18 00:36:49.257  9646  9646 I AkashTrailer: STEP 1 idle backdrop, cache cleared
+12-18 00:36:51.771  9653  9653 I AkashTrailer: debug: active=false at 3343337
+12-18 00:36:53.253  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3344819
+12-18 00:36:54.073  9697  9697 I AkashTrailer: STEP 2 cold preview with fade, recorded
+12-18 00:36:55.504  9653  9653 I AkashTrailer: debug: active=true at 3347070
+12-18 00:36:55.529  9653  9653 I AkashTrailer: debug: state A -> LOADING at 3347095
+12-18 00:36:56.687  9653  9677 I AkashTrailer: resolved zSWdZVtXT7E in 2428 ms: preview=VIDEO_ONLY mp4 avc1.4D401F 1280x720@25 919kbps PROGRESSIVE full=VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+12-18 00:36:57.010  9653  9653 I AkashTrailer: preview player created, live=1
+12-18 00:36:58.446  9653  9653 I AkashTrailer: preview first frame for zSWdZVtXT7E after 2923 ms (resolve 1221 ms, player 1702 ms)
+12-18 00:36:58.548  9653  9653 I AkashTrailer: debug: state A -> PLAYING at 3350114
+12-18 00:37:08.041 10250 10250 I AkashTrailer: STEP 3 key press stops it
+12-18 00:37:08.321  9653  9653 I AkashTrailer: debug: active=false at 3359887
+12-18 00:37:08.390  9653  9653 I AkashTrailer: preview player released, live=0
+12-18 00:37:08.413  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3359979
+12-18 00:37:12.052 10288 10288 I AkashTrailer: STEP 4 warm preview from cache
+12-18 00:37:12.269  9653  9653 I AkashTrailer: debug: active=true at 3363836
+12-18 00:37:12.308  9653  9653 I AkashTrailer: preview player created, live=1
+12-18 00:37:12.357  9653  9653 I AkashTrailer: debug: state A -> LOADING at 3363923
+12-18 00:37:12.926  9653  9653 I AkashTrailer: preview first frame for zSWdZVtXT7E after 630 ms (resolve 0 ms, player 630 ms)
+12-18 00:37:12.950  9653  9653 I AkashTrailer: debug: state A -> PLAYING at 3364517
+12-18 00:37:18.032  9653  9653 I AkashTrailer: debug: active=false at 3369598
+12-18 00:37:18.091  9653  9653 I AkashTrailer: preview player released, live=0
+12-18 00:37:18.122  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3369688
+12-18 00:37:20.591 10605 10605 I AkashTrailer: STEP 5 two backdrops at once, one player
+12-18 00:37:20.678  9653  9653 I AkashTrailer: debug: active=true at 3372244
+12-18 00:37:20.739  9653  9653 I AkashTrailer: debug: state A -> IDLE
+12-18 00:37:20.747  9653  9653 I AkashTrailer: preview player created, live=1
+12-18 00:37:20.752  9653  9653 I AkashTrailer: debug: state B -> IDLE
+12-18 00:37:20.758  9653  9653 I AkashTrailer: preview player replaced, live=0
+12-18 00:37:20.764  9653  9653 I AkashTrailer: preview player created, live=1
+12-18 00:37:20.804  9653  9653 I AkashTrailer: debug: state A -> LOADING
+12-18 00:37:20.804  9653  9653 I AkashTrailer: debug: state B -> LOADING
+12-18 00:37:20.830  9653  9653 I AkashTrailer: debug: state A -> IDLE
+12-18 00:37:21.224  9653  9653 I AkashTrailer: preview first frame for zSWdZVtXT7E after 471 ms (resolve 0 ms, player 471 ms)
+12-18 00:37:21.242  9653  9653 I AkashTrailer: debug: state B -> PLAYING
+12-18 00:37:29.398  9653  9653 I AkashTrailer: debug: active=false at 3380964
+12-18 00:37:29.566  9653  9653 I AkashTrailer: preview player released, live=0
+12-18 00:37:29.567  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3381133
+12-18 00:37:31.516 11069 11069 I AkashTrailer: STEP 6 stopPreviews while playing
+12-18 00:37:31.595  9653  9653 I AkashTrailer: debug: active=true at 3383161
+12-18 00:37:31.628  9653  9653 I AkashTrailer: preview player created, live=1
+12-18 00:37:31.659  9653  9653 I AkashTrailer: debug: state A -> LOADING at 3383225
+12-18 00:37:32.295  9653  9653 I AkashTrailer: preview first frame for zSWdZVtXT7E after 682 ms (resolve 0 ms, player 682 ms)
+12-18 00:37:32.308  9653  9653 I AkashTrailer: debug: state A -> PLAYING at 3383874
+12-18 00:37:37.761  9653  9653 I AkashTrailer: debug: stopPreviews at 3389327
+12-18 00:37:37.806  9653  9653 I AkashTrailer: preview player stopped, live=0
+12-18 00:37:37.823  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3389389
+12-18 00:37:39.897  9653  9653 I AkashTrailer: debug: active=false at 3391463
+12-18 00:37:41.027 11393 11393 I AkashTrailer: STEP 7 broken key falls back to pan and zoom
+12-18 00:37:41.119  9653  9653 I AkashTrailer: debug: active=true at 3392685
+12-18 00:37:41.142  9653  9653 I AkashTrailer: debug: state A -> LOADING at 3392708
+12-18 00:37:41.383  9653  9677 I AkashTrailer: resolve failed for xxxxxxxxxx0 after 237 ms: ContentNotAvailableException Got error ERROR: "This video is unavailable"
+12-18 00:37:41.388  9653  9653 I AkashTrailer: debug: state A -> FALLBACK at 3392954
+12-18 00:37:53.138  9653  9653 I AkashTrailer: debug: active=false at 3404704
+12-18 00:37:53.156  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3404722
+12-18 00:37:54.243 11414 11414 I AkashTrailer: STEP 8 forced extraction failure on a real key
+12-18 00:37:54.324  9653  9653 I AkashTrailer: debug: active=true at 3405890
+12-18 00:37:54.350  9653  9677 I AkashTrailer: resolve failed for zSWdZVtXT7E after 1 ms: IllegalStateException forced failure
+12-18 00:37:54.367  9653  9653 I AkashTrailer: debug: state A -> FALLBACK at 3405933
+12-18 00:38:02.887  9653  9653 I AkashTrailer: debug: active=false at 3414453
+12-18 00:38:02.906  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3414473
+12-18 00:38:04.028 11432 11432 I AkashTrailer: STEP 9 full screen with sound
+12-18 00:38:04.129  9653  9653 I AkashTrailer: debug: watch returned true
+12-18 00:38:04.913  9653  9677 I AkashTrailer: resolved zSWdZVtXT7E in 1011 ms: preview=VIDEO_ONLY mp4 avc1.4D401F 1280x720@25 919kbps PROGRESSIVE full=VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+12-18 00:38:05.824  9653  9653 I AkashTrailer: full trailer first frame for zSWdZVtXT7E after 1640 ms: VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+12-18 00:38:24.678 12636 12636 I AkashTrailer: STEP 10 back on debug screen
+
+Clip run:
+12-18 00:37:54.350  9653  9677 I AkashTrailer: resolve failed for zSWdZVtXT7E after 1 ms: IllegalStateException forced failure
+12-18 00:37:54.367  9653  9653 I AkashTrailer: debug: state A -> FALLBACK at 3405933
+12-18 00:38:02.887  9653  9653 I AkashTrailer: debug: active=false at 3414453
+12-18 00:38:02.906  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3414473
+12-18 00:38:04.028 11432 11432 I AkashTrailer: STEP 9 full screen with sound
+12-18 00:38:04.129  9653  9653 I AkashTrailer: debug: watch returned true
+12-18 00:38:04.913  9653  9677 I AkashTrailer: resolved zSWdZVtXT7E in 1011 ms: preview=VIDEO_ONLY mp4 avc1.4D401F 1280x720@25 919kbps PROGRESSIVE full=VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+12-18 00:38:05.824  9653  9653 I AkashTrailer: full trailer first frame for zSWdZVtXT7E after 1640 ms: VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+12-18 00:38:24.678 12636 12636 I AkashTrailer: STEP 10 back on debug screen
+12-18 00:39:04.039  9653  9653 I AkashTrailer: debug: active=false at 3475605
+12-18 00:39:07.433  9653  9653 I AkashTrailer: debug: active=true at 3478999
+12-18 00:39:07.451  9653  9653 I AkashTrailer: preview player created, live=1
+12-18 00:39:07.484  9653  9653 I AkashTrailer: debug: state A -> LOADING at 3479051
+12-18 00:39:07.743  9653  9653 I AkashTrailer: preview first frame for zSWdZVtXT7E after 298 ms (resolve 0 ms, player 298 ms)
+12-18 00:39:07.757  9653  9653 I AkashTrailer: debug: state A -> PLAYING at 3479323
+12-18 00:39:15.477  9653  9653 I AkashTrailer: debug: active=false at 3487043
+12-18 00:39:15.570  9653  9653 I AkashTrailer: preview player released, live=0
+12-18 00:39:15.588  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3487154
+12-18 00:39:20.304  9653  9653 I AkashTrailer: debug: active=true at 3491871
+12-18 00:39:20.340  9653  9653 I AkashTrailer: debug: state A -> LOADING at 3491906
+12-18 00:39:20.523  9653  9676 I AkashTrailer: resolve failed for xxxxxxxxxx0 after 186 ms: ContentNotAvailableException Got error ERROR: "This video is unavailable"
+12-18 00:39:20.540  9653  9653 I AkashTrailer: debug: state A -> FALLBACK at 3492106
+12-18 00:39:30.064  9653  9653 I AkashTrailer: debug: active=false at 3501630
+12-18 00:39:30.090  9653  9653 I AkashTrailer: debug: state A -> IDLE at 3501656
+
+dumpsys audio during the muted preview (app uid 10076): no audio player at all.
+dumpsys audio during the full screen trailer:
+  AudioPlaybackConfiguration piid:399 type:android.media.AudioTrack u/pid:10076/9653 state:started attr:AudioAttributes: usage=USAGE_MEDIA content=CONTENT_TYPE_MOVIE flags=0xA00 tags= bundle=null
+
+Bar check after the change to brightest value per row, same emulator, debug screen with the Interstellar trailer (a wide film inside a 16:9 frame).
+12-18 01:48:53.728 31823 31823 I AkashTrailer: debug: active=false at 7665294
+12-18 01:48:54.117 31823 31823 I AkashTrailer: debug: state A -> IDLE at 7665683
+12-18 01:48:55.471 31823 31823 I AkashTrailer: debug: active=true at 7667037
+12-18 01:48:55.508 31823 31823 I AkashTrailer: debug: state A -> LOADING at 7667074
+12-18 01:48:57.557 31823 31860 I AkashTrailer: resolved zSWdZVtXT7E in 2437 ms: preview=VIDEO_ONLY mp4 avc1.4D401F 1280x720@25 919kbps PROGRESSIVE full=VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+12-18 01:48:57.565 31823 31823 I AkashTrailer: preview player created, live=1
+12-18 01:48:58.355 31823 31823 I AkashTrailer: preview first frame for zSWdZVtXT7E after 2849 ms (resolve 2054 ms, player 795 ms)
+12-18 01:48:58.407 31823 31823 I AkashTrailer: debug: state A -> PLAYING at 7669973
+12-18 01:48:59.262 31823 31823 I AkashTrailer: preview for zSWdZVtXT7E has bars, picture is 72 percent of the frame height
+12-18 01:49:03.796 31823 31823 I AkashTrailer: debug: active=false at 7675362
+12-18 01:49:03.916 31823 31823 I AkashTrailer: preview player released, live=0
+12-18 01:49:03.930 31823 31823 I AkashTrailer: debug: state A -> IDLE at 7675496
+12-18 01:49:04.438 31823 31823 I AkashTrailer: debug: active=true at 7676004
+12-18 01:49:04.488 31823 31823 I AkashTrailer: debug: state A -> LOADING at 7676054
+12-18 01:49:04.737 31823 31860 I AkashTrailer: resolve failed for xxxxxxxxxx0 after 273 ms: ContentNotAvailableException Got error ERROR: "This video is unavailable"
+12-18 01:49:04.755 31823 31823 I AkashTrailer: debug: state A -> FALLBACK at 7676321
+12-18 01:49:15.281 31823 31823 I AkashTrailer: debug: active=false at 7686848
+12-18 01:49:15.315 31823 31823 I AkashTrailer: debug: state A -> IDLE at 7686881
+
+Screenshot check (rows at the top of the video area with no pixel brighter than 30):
+  before the change: 139 rows of black bar on the debug screen, 48 rows on the Home hero (04_home_rows.png)
+  after the change: 0 rows on the debug screen (67_trailer_bars_cut.png)
+Pan and zoom fallback for a missing video: mean picture change of 13.7 (0 to 255) between two shots 3 s apart.

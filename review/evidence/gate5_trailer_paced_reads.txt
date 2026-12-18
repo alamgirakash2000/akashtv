@@ -1,0 +1,6 @@
+Playback paced reads (2 MB ranges, never more than the player buffer ahead of real time: 15 s for the preview, 50 s for full screen).
+Four streams at once, from a JVM test on the laptop, 2026-12-17.
+preview uYPbbksJxIg 720p: complete 16385 of 16385 KB in 172 s (trailer 187 s), new urls 0.
+full uYPbbksJxIg 1080p: complete 40367 of 40367 KB in 130 s (trailer 187 s), new urls 0.
+preview TcMBFSGVi1c 720p: complete 10956 of 10956 KB in 122 s (trailer 146 s), new urls 0.
+full TcMBFSGVi1c 1080p: complete 29981 of 29981 KB in 95 s (trailer 146 s), new urls 0.

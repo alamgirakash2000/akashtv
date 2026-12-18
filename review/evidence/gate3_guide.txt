@@ -1,0 +1,35 @@
+guide: 35 of 111 channels mapped, 1023 programmes kept, 20647 ms
+  provider: 52 channels
+  epg_ripper_UK1: 8 channels
+  epg_ripper_IE1: 18 channels
+  epg_ripper_IN1: 11 channels
+  epg_ripper_AU1: 7 channels
+  epg_ripper_ZA1: 4 channels
+  epg_ripper_PT1: 7 channels
+  epg_ripper_BEIN1: 0 channels
+  epg_GB: 8 channels
+  epg_IN: 19 channels
+  Bangla: 5 of 45 with a guide
+  Sports: 12 of 30 with a guide
+  Sports Football: 18 of 36 with a guide
+Football Live row: 66 channels, 28 with guide text, 4 showing a match now
+  Sport TV 1: Live now: Benfica vs Tondela 78%
+  Sport TV 2: Live now: Benfica vs Tondela 78%
+  Sport TV 3: Live now: Benfica vs Tondela 78%
+  Sport TV 4: Live now: Benfica vs Tondela 78%
+  Star Sports Select 1 HD: Now: Liverpool vs. Manchester City; Premier League Highlights 0%
+  Sky PremierLeague: Now: Carabao 26/27 QF4: Fleetwood v Everton 68%
+  Star Sports Select 2 HD: Now: 2nd ODI: India v Sri Lanka; One-Day International Cricket 0%
+  Sony Ten 2 HD: Now: UFC 321: Aspinall vs. Gane 37%
+  beIN SPORTS: Now: Mini Match - Serie A 74%
+  Premier Sports 1: Now: Champions Cup 91%
+  Premier Sports 2: Now: Live NHL Ice Hockey 29%
+  ESPN: Now: NFL Blitz 49%
+  TNT Sport 1 HD: Now: Live: Snooker Home Nations Series Scottish Open 93%
+  TNT Sport 2 HD: Now: UEFA Conference League 24%
+  TNT Sport 3 HD: Now: Live: Cyclocross 69%
+  TNT Sport 4 HD: Now: Men's Cycling Pro Series 24%
+  Sky Sports Football: Now: Retro League One 18%
+  DAZN: Now: Geração NFL (Direto) 74%
+  Sky Sports Cricket: Now: Test Cricket 87%
+  Star Sports 1 HD: Now: TATA IPL 2027 Player Auction Review 1%

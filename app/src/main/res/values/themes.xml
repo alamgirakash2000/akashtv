@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#FF0B1026</color>
+    <color name="accent">#FF38BDF8</color>
+    <color name="black">#FF000000</color>
+
+    <style name="Theme.AkashTV" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/navy</item>
+        <item name="android:colorBackground">@color/navy</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+
+    <style name="Theme.AkashTV.Splash">
+        <item name="android:windowBackground">@drawable/splash_window</item>
+    </style>
+
+    <style name="Theme.AkashTV.Player">
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+{
+    "firstSyncMs": 15786,
+    "secondSyncMs": 6024,
+    "dbKb": 7120,
+    "titles": 3965,
+    "channels": 111,
+    "movies": 3115,
+    "series": 872,
+    "droppedChannels": 206,
+    "droppedMovies": 19,
+    "droppedCategories": 10,
+    "deletedOldRows": 2,
+    "secondUnchanged": 4098,
+    "secondInserted": 0,
+    "movieTitlesWithCopies": 17
+}

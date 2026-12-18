@@ -1,0 +1,49 @@
+Trailer tests, ./gradlew :app:testDebugUnitTest --tests com.akashtv.trailer.* -Plive=true, 2026-12-17
+com.akashtv.trailer.ChunkedDataSourceTest: 5 tests, 0 failures, 0 errors, 4.458 s
+    seekInsideFileStartsThereAndStaysBounded
+    oneRefusedRangeIsAskedAgain
+    otherHostsPassStraightThrough
+    unknownLengthEndsOn416
+    youtubeFileIsReadInBoundedRanges
+com.akashtv.trailer.LetterboxTest: 14 tests, 0 failures, 0 errors, 0.022 s (run again after the bar check change)
+    measuresBurnedInBars
+    frameWithoutBarsIsFull
+    barsAreZoomedPastInASixteenByNineView
+    cropOfSixteenByNineIntoSixteenByNineIsNothing
+    blackFramesAndFadesAreSkipped
+    darkSkyOnlyAtTheTopIsNotABar
+    barsDoNotMatterWhenTheHeroIsAlreadyWide
+    darkSceneAloneDoesNotZoomFarIn
+    scenesThatDisagreeStillGiveAnAnswer
+    oneFrameIsNotEnough
+    barsShrinkToTheTrueSizeAsThePictureLightsUp
+    narrowViewCropsTheSides
+    captionInOneBarKeepsTheSmallerCut
+    wideHeroCropsTopAndBottom
+com.akashtv.trailer.StreamPickerTest: 17 tests, 0 failures, 0 errors, 0.012 s
+    previewIsAvc720VideoOnly
+    fullMergesAvc1080WithBestM4a
+    previewFallsBackToMuxedFile
+    hlsIsKeptAsLastResort
+    fullAudioUsesOpusWhenNoM4a
+    previewNeverAbove720
+    av1IsNeverPicked
+    fullAudioPrefersOriginalTrackOverDub
+    previewPrefers30FpsAtSameHeight
+    nothingUsableGivesEmptyPick
+    fullFallsBackToMuxedWhenNoAudioOnly
+    previewPrefersAvcOverVp9EvenWhenVp9IsTaller
+    dashAndHlsEntriesAreSkipped
+    heightAndFpsFromLabels
+    previewUsesVp9WhenNoAvc
+    missingCodecFallsBackOnContainer
+    fullNeverAbove1080
+com.akashtv.trailer.TrailerLiveTest: 1 tests, 0 failures, 0 errors, 35.774 s
+    resolvesRealTrailers
+com.akashtv.trailer.TrailerReadLiveTest: 1 tests, 0 failures, 0 errors, 83.937 s
+    wholeFilesReadFast
+com.akashtv.trailer.TrailerResolverTest: 4 tests, 0 failures, 0 errors, 0.018 s
+    manyCallersForOneKeyShareOneAnswer
+    unknownKeyIsNotMarkedFailed
+    invalidateForgetsTheKey
+    failureIsRememberedSoTheScreenFallsBackAtOnce

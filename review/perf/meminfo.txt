@@ -1,0 +1,61 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 16036090 Realtime: 16036090
+
+** MEMINFO in pid 12509 [com.akashtv] **
+                   Pss  Private  Private     Swap      Rss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty    Total     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------   ------
+  Native Heap    90901    90848        0        0    92652   126392    85757    32034
+  Dalvik Heap   145302   145184        0        0   149212    60564    35988    24576
+ Dalvik Other     7481     3880        0        0    11664                           
+        Stack     1200     1200        0        0     1204                           
+       Ashmem     5516        0        0        0    11044                           
+    Other dev       16        0       16        0      184                           
+     .so mmap     3807      248      128        0    45988                           
+    .jar mmap     1458        0        8        0    25404                           
+    .apk mmap     7170        0     6192        0    30896                           
+    .ttf mmap      452        0      292        0      612                           
+    .dex mmap      170        8      160        0      264                           
+    .oat mmap      787        0        0        0    14564                           
+    .art mmap     1426      968        0        0    14612                           
+   Other mmap      163       36       64        0     1584                           
+      Unknown      352      344        0        0      660                           
+        TOTAL   266201   242716     6860        0   266201   186956   121745    56610
+ 
+ App Summary
+                       Pss(KB)                        Rss(KB)
+                        ------                         ------
+           Java Heap:   146152                         163824
+         Native Heap:    90848                          92652
+                Code:     7040                         124976
+               Stack:     1200                           1204
+            Graphics:        0                              0
+       Private Other:     4336
+              System:    16625
+             Unknown:                                   17888
+ 
+           TOTAL PSS:   266201            TOTAL RSS:   400544      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:       10         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:        8        AssetManagers:        0
+       Local Binders:       15        Proxy Binders:       33
+       Parcel memory:       11         Parcel count:       43
+    Death Recipients:        0      OpenSSL Sockets:        4
+            WebViews:        0
+ 
+ SQL
+         MEMORY_USED:     8173
+  PAGECACHE_OVERFLOW:     7105          MALLOC_SIZE:      117
+ 
+ DATABASES
+      pgsz     dbsz   Lookaside(b)          cache  Dbname
+         4    34204             74         5/54/6  /data/user/0/com.akashtv/databases/akashtv.db
+         4        8                         0/0/0    (attached) temp
+         4    34204            100       57/64/12  /data/user/0/com.akashtv/databases/akashtv.db (2)
+         4    34204             77        16/89/5  /data/user/0/com.akashtv/databases/akashtv.db (3)
+         4    34204            100       87/73/14  /data/user/0/com.akashtv/databases/akashtv.db (1)
+         4      104            100       35/67/16  /data/user/0/com.akashtv/no_backup/androidx.work.workdb
+         4        8                         0/0/0    (attached) temp
+         4      104             57         7/25/6  /data/user/0/com.akashtv/no_backup/androidx.work.workdb (1)

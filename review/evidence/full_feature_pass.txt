@@ -1,0 +1,97 @@
+Full feature pass on the release build, 18 December 2026 (emulator clock), real catalog, profile Akash
+Screenshots are in review/screens/pass/. Log lines are from logcat, tags AkashPlayer and AkashTrailer. No line holds a URL.
+
+1. Seek forward and back (Prey for the Devil)
+   Three Right presses in one go stacked to +30 and made one seek. Two Left presses stacked to -20.
+     04:45:16.820 seek 1:51 -> 2:21        ready after 3298 ms
+     04:45:22.428 seek 2:22 -> 2:02        ready after 3167 ms
+   A long press starts the scrub and jumps on release:
+     04:45:36.082 scrub start at 2:08
+     04:45:36.260 scrub release after 179 ms at 2x
+     04:45:36.260 seek 2:08 -> 2:10 (scrub)  ready after 861 ms
+   The emulator cannot hold a key down on a release build, so the long hold at higher speeds is shown in clip 42.
+   Screenshots p01_tap_seek_plus30, p02_tap_seek_minus20.
+   Result: pass.
+
+2. Pause and resume
+   Play/Pause pauses. After 10 s the dim "You are watching" screen shows. Play/Pause again resumes from the same spot.
+   Screenshots p03_paused, p04_paused_10s_dim_screen, p05_resumed.
+   Result: pass.
+
+3. Subtitles (Prey for the Devil)
+   The panel lists English audio and Off, English and Japanese subtitles. English subtitles show on the picture.
+     04:46:24.656 track choice saved: audio=English sub=English
+   Screenshots p06_audio_subtitles_panel, p07_english_chosen, p08_english_subtitles_on.
+   Result: pass.
+
+4. Audio change (CAT, series)
+   The panel lists Hindi [Original] and Punjabi, and three English subtitle tracks. Switching to Punjabi changes the sound at once.
+     04:49:57.356 tracks: 2 audio, 3 subtitles, start audio=Hindi [Original] sub=English
+     04:50:19.517 track choice saved: audio=Punjabi sub=English
+   Screenshots s01_series_details, s02_series_tracks_panel, s03_audio_switched_to_punjabi.
+   Result: pass. One subtitle row read "English (India (SDH))". Fixed in this round, see 13.
+
+5. Next episode (CAT S1 E1 to E2)
+   Seeking to the credits at 48:03 brings up the next episode card with "Play now" and a 10 s countdown. Episode 2 starts on its own with the same audio and subtitles.
+     04:52:11.839 seek 26:23 -> 48:03
+     04:52:40.053 start EPISODE ep:3761:1:2
+     04:52:42.857 tracks: 2 audio, 3 subtitles, start audio=Punjabi sub=English
+   Screenshots s04_next_episode_card_countdown, s05_series_controls_with_subtitles.
+   Result: pass.
+
+6. Continue Watching
+   After stopping E2 at 0:43, Home shows Continue Watching first with CAT S1 E2 and Prey for the Devil, and Football Live second.
+     04:54:00.122 stop at 0:43 (43323 ms)
+   Opening the CAT card resumes E2 3 s before the stop point, with Punjabi audio and English subtitles.
+     04:56:29.815 start EPISODE ep:3761:1:2
+     04:56:30.563 start at 40323 ms
+   Back from the player lands on Home with the same card focused, and the hero reads "Resume S1 E2, The Invasion, 46 min left".
+   Screenshots s06_continue_watching_series_and_movie, s07_continue_watching_resumed_e2, s08_back_from_player.
+   Result: pass.
+
+7. Live TV
+   A Football Live card plays the channel. Down switches to the next channel and shows the banner with number, Now, Next and the clock. OK opens the mini guide, the playing channel has a red dot, and picking another row switches to it.
+     04:58:32.690 start LIVE live:3583      first frame after 4391 ms
+     05:00:36.636 start LIVE live:95        first frame after 3344 ms
+     05:01:17.843 start LIVE live:160       first frame after 3066 ms
+   Screenshots l01 to l07.
+   Result: pass.
+
+8. Picture quality and smoothness on the emulator
+   Stats for nerds on the 1080p live channel: H.264 1920x1080, Dolby Digital 5.1, network 5.2 Mbps, 50.6 s in the buffer, 0.0 frames shown per second, decoder OMX.google.h264.decoder.
+   The emulator has only this software decoder. The buffer is full, so the network is fine, but the decoder cannot keep up with 1080p and the player keeps waiting on it. The film in screenshot 48 (1280x530) got 9.6 fps from the same decoder.
+   A Fire TV decodes H.264 in hardware, so this has to be judged on the stick.
+   Screenshot l08_live_stats_software_decoder_stall.
+   Result: blocked on the emulator, needs the stick.
+
+9. Home animation and trailer preview
+   Moving focus crossfades the hero. Screenshot h02 is taken in the middle of the fade, h03 after it.
+   Resting on a card starts the muted trailer in the hero.
+     05:03:49.028 preview player created     first frame after 794 ms
+   Clip review/clips/pass_home_focus_and_preview.mp4, screenshots h01_trailer_preview_in_hero, h02_hero_crossfade_midway, h03_hero_crossfade_settled.
+   Result: pass.
+
+10. Trailer button (Clayface)
+   Opens the full trailer in 1080p with sound.
+     05:04:58.712 full trailer first frame for OGO4Mqvo3jI after 1804 ms: 1920x1080@24 + AAC audio
+   Screenshots d01_movie_details, d02_full_trailer_playing.
+   Result: pass.
+
+11. My List
+   The add button turns into a check, Clayface shows in My List, and removing it leaves "Your list is empty".
+   Screenshots m01_added_to_my_list, m02_my_list_screen, m03_removed_button, m04_my_list_after_remove.
+   Result: pass.
+
+12. Search with a typo
+   "intersteller" typed with the on-screen keyboard finds Interstellar and offers it as a suggestion.
+   Screenshot q01_search_typo_intersteller.
+   Result: pass.
+
+13. Fixes made after this pass
+   Subtitle rows with brackets in the file label now read "English (India, SDH)" instead of "English (India (SDH))". Test: TrackNamesTest.fileLabelsWithBracketsStayInOnePair.
+   The pause screen says "You are watching".
+   Checked on the rebuilt 1.0.0 release, installed over the old one: the login, Continue Watching and the CAT progress stayed, the CAT panel reads "English (India, SDH)", and the pause screen reads "You are watching".
+     05:12:53.537 start at 96110 ms
+     05:12:57.428 tracks: 2 audio, 3 subtitles, start audio=Punjabi sub=English
+   Screenshots u01_after_update_home, u02_subtitle_label_fixed, u03_pause_screen_text.
+   Unit tests after the fix: 66 core and 151 app tests, 0 failures, 11 app tests skipped as before.

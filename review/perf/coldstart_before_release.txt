@@ -1,0 +1,14 @@
+Cold starts, before_release. Each run: force stop, am start -W, the picker auto-picks the last profile after 3 s.
+run | am start TotalTime ms | picker shown ms after process start | Home shown ms after the pick | PSS MB 10 s after Home
+1 | 2395 | 2314 | 2819 | 169
+2 | None | 16396 | 2493 | 138
+3 | 1979 | 1783 | 2930 | 223
+4 | 1737 | 1844 | 3059 | 143
+5 | 1792 | 1760 | 2804 | 230
+Home after the pick is home rows shown minus picker shown minus the 3 s countdown.
+run 1 marks: {'profiles shown': 2314, 'home rows shown': 8133}
+run 2 marks: {'profiles shown': 16396, 'home rows shown': 21889}
+run 3 marks: {'profiles shown': 1783, 'home rows shown': 7713}
+run 4 marks: {'profiles shown': 1844, 'home rows shown': 7903}
+run 5 marks: {'profiles shown': 1760, 'home rows shown': 7564}
+median: am start 1979 ms, picker 1844 ms, Home after pick 2819 ms, PSS 169 MB

@@ -1,0 +1,873 @@
+kind,id,name,category,clean_title,year,lang,accepted,source,confidence,tmdb_id,tmdb_title,tmdb_year,candidates
+tv,893,Chaalchitro: The Ekchala Murders (2026),Kolkata,Chaalchitro: The Ekchala Murders,2026,,1,search,1.0,328925,Chaalchitro: The Ekchala Murders,2026,328925
+tv,419,Koffee with Karan (2004),Hindi,Koffee with Karan,2004,,1,search,0.984,14544,Koffee with Karan,2004,14544
+tv,892,O Saathi Re (2026),Hindi,O Saathi Re,2026,,1,search,1.0,281722,O Saathi Re,2026,281722
+tv,75,Panchayat (2020),Hindi,Panchayat,2020,,1,search,1.0,101352,Panchayat,2020,101352
+tv,891,Bhedh: Sach Ki Keemat (2026),Hindi,Bhedh: Sach Ki Keemat,2026,,1,search,1.0,343711,Bhedh: Sach Ki Keemat,2026,343711
+tv,775,Bachelor Point 5 (2025),Bangla,Bachelor Point 5,2025,,1,people,1.0,292994,Bachelor Point,2025,292994 158036
+tv,890,Student of the Year: After Dark (2026),Hindi,Student of the Year: After Dark,2026,,1,search,1.0,334412,Student of the Year: After Dark,2026,334412
+tv,889,Blade Runner 2099 (2026),English,Blade Runner 2099,2026,,1,search,1.0,171802,Blade Runner 2099,2026,171802
+tv,762,MobLand (2025),English,MobLand,2025,,1,search,1.0,247718,MobLand,2025,247718
+tv,888,Dhindora (2021),Hindi,Dhindora,2021,,1,search,1.0,275204,Dhindora,2021,275204
+tv,887,VisionQuest (2026),English,VisionQuest,2026,,1,search,1.0,213375,VisionQuest,2026,213375 345658
+tv,886,Akka (2026),Hindi,Akka,2026,,1,search,0.98,243555,Akka,2026,243555
+tv,885,The Terminal List (2022),English,The Terminal List,2022,,1,search,1.0,120911,The Terminal List,2022,120911
+tv,884,The Trap (2026),English,The Trap,2026,,1,search,1.0,283371,The Trap,2026,283371 320754 342583 326991 306197
+tv,883,Fauda (2015),English,Fauda,2015,,1,search,1.0,69557,Fauda,2015,69557
+tv,882,Below (2026),English,Below,2026,,1,search,1.0,285322,Below,2026,285322 321207 314085 330656 311463
+tv,881,Lanterns (2026),English,Lanterns,2026,,1,search,1.0,95350,Lanterns,2026,95350 331555
+tv,880,Prisoner (2026),English,Prisoner,2026,,1,search,1.0,311858,Prisoner,2026,311858 308741
+tv,879,East of Eden (2026),English,East of Eden,2026,,1,search,1.0,258165,East of Eden,2026,258165
+tv,745,Dupahiya (2025),Hindi,Dupahiya,2025,,1,search,1.0,249755,Dupahiya,2025,249755
+tv,878,Hunkkaar: The Roar (2026),Hindi,Hunkkaar: The Roar,2026,,1,search,1.0,333483,Hunkkaar: The Roar,2026,333483
+tv,877,Shaque: Trust No One (2026),Hindi,Shaque: Trust No One,2026,,1,search,1.0,285147,Shaque: Trust No One,2026,285147
+tv,876,Waiting Hai (2026),Hindi,Waiting Hai,2026,,1,search,1.0,335332,Waiting Hai,2026,335332
+tv,874,Ali Baba aur 40 Bhoot (2026),Hindi,Ali Baba aur 40 Bhoot,2026,,1,search,1.0,331932,Ali Baba Aur 40 Bhoot,2026,331932
+tv,875,The Revolutionaries (2026),Hindi,The Revolutionaries,2026,,1,search,1.0,249863,The Revolutionaries,2026,249863
+tv,873,Off Campus (2026),English,Off Campus,2026,,1,search,1.0,273240,Off Campus,2026,273240
+tv,182,House of the Dragon,English,House of the Dragon,2022,,1,search,1.0,94997,House of the Dragon,2022,94997 236847
+tv,871,Hawkeye (2021),English,Hawkeye,2021,,1,search,1.0,88329,Hawkeye,2021,88329
+tv,869,The Falcon and the Winter Soldier (2021),English,The Falcon and the Winter Soldier,2021,,1,search,1.0,88396,The Falcon and the Winter Soldier,2021,88396 118924
+tv,868,WandaVision (2021),English,WandaVision,2021,,1,search,1.0,85271,WandaVision,2021,85271 118924
+tv,870,What If...? (2021),English,What If...?,2021,,1,search,1.0,91363,What If...?,2021,91363 224311 332530 220614 128540
+tv,872,Moon Knight (2022),English,Moon Knight,2022,,1,search,1.0,92749,Moon Knight,2022,92749
+tv,867,Operation Safed Sagar: The Highest Air Force Mission (2026),Hindi,Operation Safed Sagar: The Highest Air Force Mission,2026,,1,people,1.0,284753,Operation Safed Sagar: The Untold Story of the Kargil War,2026,284753
+tv,866,Star Trek: Starfleet Academy (2026),English,Star Trek: Starfleet Academy,2026,,1,search,1.0,223530,Star Trek: Starfleet Academy,2026,223530
+tv,378,From,English,From,2022,,1,search,1.0,124364,FROM,2022,124364 207717 215874 129192 146173
+tv,865,Cape Fear (2026),English,Cape Fear,2026,,1,search,1.0,277439,Cape Fear,2026,277439
+tv,228,The Boys,English,The Boys,2019,,1,search,1.0,76479,The Boys,2019,76479 158605 88071 130622 85642
+tv,864,Behind Her Eyes (2021),English,Behind Her Eyes,2021,,1,search,1.0,97173,Behind Her Eyes,2021,97173
+tv,863,Musafir Cafe (2026),Hindi,Musafir Cafe,2026,,1,search,1.0,313101,Musafir Cafe,2026,313101
+tv,862,Queens (2026),Hindi,Queens,2026,,1,search,1.0,325311,Queens,2026,325311 269160 320226 320849 341172
+tv,861,Hathras 16 Days (2026),Hindi,Hathras 16 Days,2026,,1,search,1.0,322565,Hathras 16 Days,2026,322565
+tv,860,Choddobeshi (2026),Kolkata,Choddobeshi,2026,,1,search,1.0,328064,Choddobeshi,2026,328064
+tv,859,Pritam and Pedro (2026),Hindi,Pritam and Pedro,2026,,1,search,1.0,243206,Pritam and Pedro,2026,243206
+tv,858,I Will Find You (2026),English,I Will Find You,2026,,1,search,1.0,278178,I Will Find You,2026,278178
+tv,857,Headline (2026),Bangla,Headline,2026,,1,search,1.0,325968,Headline,2026,325968 327732 323850
+tv,765,Gram Chikitsalay (2025),Hindi,Gram Chikitsalay,2025,,1,search,1.0,290138,Gram Chikitsalay,2025,290138
+tv,856,Glory (2026),Hindi,Glory,2026,,1,search,1.0,283657,Glory,2026,283657 316113 319956 325816 317895
+tv,855,Ab Hoga Hisaab (2026),Hindi,Ab Hoga Hisaab,2026,,1,search,1.0,325526,Ab Hoga Hisaab,2026,325526
+tv,853,Satrangi: Badle Ka Khel (2026),Hindi,Satrangi: Badle Ka Khel,2026,,1,search,1.0,323210,Satrangi: Badle Ka Khel,2026,323210
+tv,854,Raakh (2026),Hindi,Raakh,2026,,1,search,1.0,284631,Raakh,2026,284631
+tv,349,Inspector Avinash,Hindi,Inspector Avinash,2023,,1,search,1.0,226707,Inspector Avinash,2023,226707
+tv,851,Good Omens (2019),English,Good Omens,2019,,1,search,1.0,71915,Good Omens,2019,71915
+tv,852,Lukkhe (2026),Hindi,Lukkhe,2026,,1,search,1.0,316958,Lukkhe,2026,316958
+tv,405,Citadel,English,Citadel,2023,,1,search,1.0,114922,Citadel,2023,114922
+tv,850,The Day of the Jackal (2024),English,The Day of the Jackal,2024,,1,search,1.0,222766,The Day of the Jackal,2024,222766
+tv,849,If Wishes Could Kill (2026),Others,If Wishes Could Kill,2026,,1,search,1.0,285838,If Wishes Could Kill,2026,285838
+tv,848,Unchosen (2026),English,Unchosen,2026,,1,search,1.0,262848,Unchosen,2026,262848
+tv,846,Bandwaale (2026),Hindi,Bandwaale,2026,,1,search,1.0,249760,Bandwaale,2026,249760
+tv,845,Sangamarmar (2026),Hindi,Sangamarmar,2026,,1,search,1.0,315036,Sangamarmar,2026,315036
+tv,844,56 Days (2026),English,56 Days,2026,,1,search,1.0,241372,56 Days,2026,241372
+tv,843,Matka King (2026),Hindi,Matka King,2026,,1,search,1.0,249765,Matka King,2026,249765 321091
+tv,842,Muthu Alias Kaattaan (2026),Hindi,Muthu Alias Kaattaan,2026,,1,search,0.975,301734,Muthu Alias Kaattaan,2026,301734
+tv,841,Hello Bachhon (2026),Hindi,Hello Bachhon,2026,,1,search,1.0,313100,Hello Bachhon,2026,313100
+tv,840,Jazz City (2026),Hindi,Jazz City,2026,,1,search,0.97,316893,Jazz City,2026,316893
+tv,839,Secret Stories: Roslin (2026),Others,Secret Stories: Roslin,2026,,1,search,1.0,307900,Secret Stories: Roslin,2026,307900
+tv,838,Kaptaan (2026),Hindi,Kaptaan,2026,,1,search,1.0,318254,Kaptaan,2026,318254
+tv,837,Maa Ka Sum (2026),Hindi,Maa Ka Sum,2026,,1,search,1.0,249771,Maa Ka Sum,2026,249771
+tv,420,Hijack,English,Hijack,2023,,1,search,1.0,198102,Hijack,2023,198102 247829 249548 118951 288795
+tv,536,Maamla Legal Hai (2024),Hindi,Maamla Legal Hai,2024,,1,search,1.0,246483,Maamla Legal Hai,2024,246483
+tv,836,Bait (2026),English,Bait,2026,,1,search,1.0,257519,Bait,2026,257519 314185 314830 311766 305163
+tv,651,Chokro (2024),Bangla,Chokro,2024,,1,search,1.0,275926,Chokro,2024,275926
+tv,431,ONE PIECE,English,ONE PIECE,2023,,1,search,1.0,111110,ONE PIECE,2023,111110
+tv,835,Thakumar Jhuli (2026),Kolkata,Thakumar Jhuli,2026,,1,search,1.0,317123,Thakumar Jhuli,2026,317123
+tv,834,Chiraiya (2026),Hindi,Chiraiya,2026,,1,search,1.0,316879,Chiraiya,2026,316879
+tv,833,Cactus (2026),Bangla,Cactus,2026,,1,search,1.0,317397,Cactus,2026,317397
+tv,832,Sankalp (2026),Hindi,Sankalp,2026,,1,search,1.0,316272,Sankalp,2026,316272
+tv,57,Montu Pilot,Kolkata,Montu Pilot,2019,,1,search,1.0,96419,Montu Pilot,2019,96419
+tv,831,House of David (2025),English,House of David,2025,,1,search,1.0,243881,House of David,2025,243881
+tv,830,Happy Face (2025),English,Happy Face,2025,,1,search,1.0,243217,Happy Face,2025,243217
+tv,829,PONIES (2026),English,PONIES,2026,,1,search,1.0,262793,PONIES,2026,262793
+tv,823,A Knight of the Seven Kingdoms (2026),English,A Knight of the Seven Kingdoms,2026,,1,search,1.0,224372,A Knight of the Seven Kingdoms,2026,224372 312017 318472
+tv,408,Abar Proloy (2023),Kolkata,Abar Proloy,2023,,1,search,1.0,232136,Abar Proloy,2023,232136
+tv,828,Jeffrey Epstein: Filthy Rich (2020),English,Jeffrey Epstein: Filthy Rich,2020,,1,search,1.0,103506,Jeffrey Epstein: Filthy Rich,2020,103506
+tv,388,Kohrra,Hindi,Kohrra,2023,,1,search,1.0,230034,Kohrra,2023,230034
+tv,827,Daldal (2026),Hindi,Daldal,2026,,1,search,1.0,249766,Daldal,2026,249766
+tv,826,Space Gen: Chandrayaan (2026),Hindi,Space Gen: Chandrayaan,2026,,1,search,1.0,311632,Space Gen: Chandrayaan,2026,311632
+tv,825,Steal (2026),English,Steal,2026,,1,search,1.0,254071,Steal,2026,254071 343712
+tv,824,Aatka (2026),Bangla,Aatka,2026,,1,search,1.0,311084,Aatka,2026,311084
+tv,822,Taskaree: The Smuggler's Web (2026),Hindi,Taskaree: The Smuggler's Web,2026,,1,search,1.0,308482,Taskaree: The Smuggler's Web,2026,308482
+tv,821,Agatha Christie's Seven Dials (2026),English,Agatha Christie's Seven Dials,2026,,1,search,1.0,250505,Agatha Christie's Seven Dials,2026,250505
+tv,820,HIS & HERS (2026),English,HIS & HERS,2026,,1,search,1.0,259731,HIS & HERS,2026,259731
+tv,819,Girl Taken (2026),English,Girl Taken,2026,,1,search,1.0,296523,Girl Taken,2026,296523
+tv,76,Stranger Things,English,Stranger Things,2016,,1,search,1.0,66732,Stranger Things,2016,66732
+tv,818,Mrs. Deshpande (2025),Hindi,Mrs. Deshpande,2025,,1,search,1.0,260846,Mrs. Deshpande,2025,260846
+tv,817,Man vs Baby (2025),English,Man vs Baby,2025,,1,search,1.0,279601,Man vs Baby,2025,279601
+tv,810,IT: Welcome to Derry (2025),English,IT: Welcome to Derry,2025,,1,search,1.0,200875,IT: Welcome to Derry,2025,200875
+tv,816,Single Papa (2025),Hindi,Single Papa,2025,,1,search,1.0,292625,Single Papa,2025,292625
+tv,815,The Abandons (2025),English,The Abandons,2025,,1,search,1.0,223300,The Abandons,2025,223300
+tv,183,Delhi Crime,Hindi,Delhi Crime,2019,,1,search,1.0,87508,Delhi Crime,2019,87508
+tv,814,Absentia (2017),English,Absentia,2017,,1,search,1.0,72755,Absentia,2017,72755 250041
+tv,813,Ziddi Ishq (2025),Hindi,Ziddi Ishq,2025,,1,search,1.0,306142,Ziddi Ishq,2025,306142
+tv,149,The Family Man,Hindi,The Family Man,2019,,1,search,1.0,93352,The Family Man,2019,93352
+tv,812,The Beast in Me (2025),English,The Beast in Me,2025,,1,search,1.0,250504,The Beast in Me,2025,250504
+tv,113,The Witcher,English,The Witcher,2019,,1,search,1.0,71912,The Witcher,2019,71912
+tv,529,Maharani (2021),Hindi,Maharani,2021,,1,search,1.0,126098,Maharani,2021,126098
+tv,811,Ganoshotru (2025),Kolkata,Ganoshotru,2025,,1,search,1.0,304488,Ganoshotru,2025,304488
+tv,809,The Asset (2025),English,The Asset,2025,,1,search,1.0,262920,The Asset,2025,262920
+tv,808,Nobody Wants This (2024),English,Nobody Wants This,2024,,1,search,1.0,250923,Nobody Wants This,2024,250923
+tv,807,Harlan Coben's Lazarus (2025),English,Harlan Coben's Lazarus,2025,,1,search,1.0,245827,Harlan Coben's Lazarus,2025,245827
+tv,806,Nishir Daak (2025),Kolkata,Nishir Daak,2025,,1,search,0.95,303179,Nishir Daak,2025,303179
+tv,805,Search: The Naina Murder Case (2025),Hindi,Search: The Naina Murder Case,2025,,1,search,1.0,301586,Search: The Naina Murder Case,2025,301586
+tv,804,Janaawar - The Beast Within (2025),Hindi,Janaawar - The Beast Within,2025,,1,search,1.0,301547,Janaawar - The Beast Within,2025,301547
+tv,796,The Summer I Turned Pretty (2022),English,The Summer I Turned Pretty,2022,,1,search,1.0,194766,The Summer I Turned Pretty,2022,194766
+tv,803,The Ba***ds of Bollywood (2025),Hindi,The Ba***ds of Bollywood,2025,,1,search,1.0,247043,The Ba***ds of Bollywood,2025,247043
+tv,387,The Trial,Hindi,The Trial,2023,,1,search,1.0,228718,The Trial,2023,228718 200701 338323 225320
+tv,100,The Office,English,The Office,2005,,1,search,1.0,2316,The Office,2005,2316
+tv,802,The Girlfriend (2025),English,The Girlfriend,2025,,1,search,1.0,253376,The Girlfriend,2025,253376 258357 307162 292424
+tv,801,Do You Wanna Partner (2025),Hindi,Do You Wanna Partner,2025,,1,search,1.0,249767,Do You Wanna Partner,2025,249767
+tv,800,The Paper (2025),English,The Paper,2025,,1,search,1.0,253941,The Paper,2025,253941
+tv,251,Wednesday,English,Wednesday,2022,,1,search,1.0,119051,Wednesday,2022,119051
+tv,799,AKA (2025),Bangla,AKA,2025,,1,search,1.0,299852,AKA,2025,299852 298234 242907 300091 283426
+tv,798,Mildred Pierce (2011),English,Mildred Pierce,2011,,1,search,1.0,39468,Mildred Pierce,2011,39468
+tv,797,Dexter: Resurrection (2025),English,Dexter: Resurrection,2025,,1,search,1.0,259909,Dexter: Resurrection,2025,259909
+tv,549,The Great Indian Kapil Show (2024),Hindi,The Great Indian Kapil Show,2024,,1,search,1.0,247769,The Great Indian Kapil Show,2024,247769 258650
+tv,561,Adv. Achinta Aich (2024),Hindi,Adv. Achinta Aich,2024,,1,search,1.0,251711,Adv. Achinta Aich,2024,251711
+tv,795,Andhera (2025),Hindi,Andhera,2025,,1,search,1.0,249748,Andhera,2025,249748
+tv,794,Saare Jahan Se Accha: The Silent Guardians (2025),Hindi,Saare Jahan Se Accha: The Silent Guardians,2025,,1,search,1.0,283610,Saare Jahan Se Accha: The Silent Guardians,2025,283610
+tv,793,Bindiya Ke Bahubali (2025),Hindi,Bindiya Ke Bahubali,2025,,1,search,1.0,297594,Bindiya Ke Bahubali,2025,297594
+tv,792,Salakaar (2025),Hindi,Salakaar,2025,,1,search,1.0,294194,Salakaar,2025,294194
+tv,791,UNTAMED (2025),English,UNTAMED,2025,,1,search,1.0,248852,UNTAMED,2025,248852 288611
+tv,790,Hush Hush (2022),Hindi,Hush Hush,2022,,1,search,1.0,201063,Hush Hush,2022,201063 204869
+tv,629,Special OPS (2020),Hindi,Special OPS,2020,,1,search,1.0,100612,Special Ops,2020,100612
+tv,789,Bakaiti (2025),Hindi,Bakaiti,2025,,1,search,1.0,297206,Bakaiti,2025,297206
+tv,788,Mandala Murders (2025),Hindi,Mandala Murders,2025,,1,search,1.0,247831,Mandala Murders,2025,247831
+tv,787,Rangeen (2025),Hindi,Rangeen,2025,,1,search,1.0,249764,Rangeen,2025,249764
+tv,324,"Hunter - Tootega Nahi, Todega",Hindi,"Hunter - Tootega Nahi, Todega",2023,,1,search,1.0,222667,"Hunter - Tootega Nahi, Todega",2023,222667
+tv,786,Kanagoli (2025),Bangla,Kanagoli,2025,,1,search,1.0,295281,Kanagoli,2025,295281
+tv,784,Murderbot (2025),English,Murderbot,2025,,1,search,1.0,241554,Murderbot,2025,241554
+tv,785,Ironheart (2025),English,Ironheart,2025,,1,search,1.0,114471,Ironheart,2025,114471
+tv,783,Good Wife (2025),Hindi,Good Wife,2025,,1,search,1.0,294178,Good Wife,2025,294178
+tv,293,The Sandman,English,The Sandman,2022,,1,search,1.0,90802,The Sandman,2022,90802
+tv,782,Qubool Hai 2.0 (2021),Hindi,Qubool Hai 2.0,2021,,1,search,1.0,120607,Qubool Hai 2.0,2021,120607
+tv,781,Criminal Justice: Adhura Sach (2022),Hindi,Criminal Justice: Adhura Sach,2022,,1,search,1.0,208939,Criminal Justice: Adhura Sach,2022,208939
+tv,780,Criminal Justice: Behind Closed Doors (2020),Hindi,Criminal Justice: Behind Closed Doors,2020,,1,search,1.0,115161,Criminal Justice: Behind Closed Doors,2020,115161
+tv,769,Criminal Justice - A Family Matter (2025),Hindi,Criminal Justice - A Family Matter,2025,,1,search,1.0,290214,Criminal Justice: A Family Matter,2025,290214
+tv,164,Squid Game (Hn+En+Kr) (2021),Others,Squid Game,2021,hi+en+ko,1,search,1.0,93405,Squid Game,2021,93405
+tv,314,Rana Naidu,Hindi,Rana Naidu,2023,,1,search,1.0,203202,Rana Naidu,2023,203202
+tv,779,Carême (2025),English,Carême,2025,,1,search,1.0,231001,Carême,2025,231001
+tv,778,Tehran (2020),English,Tehran,2020,,1,search,1.0,103913,Tehran,2020,103913
+tv,777,The Survivors (2025),English,The Survivors,2025,,1,search,1.0,284605,The Survivors,2025,284605 290682
+tv,776,Devika & Danny (2025),Others,Devika & Danny,2025,,1,search,1.0,293160,Devika & Danny,2025,293160
+tv,301,The Last of Us,English,The Last of Us,2023,,1,search,1.0,100088,The Last of Us,2023,100088
+tv,774,Chhal Kapat The Deception (2025),Hindi,Chhal Kapat The Deception,2025,,1,search,1.0,293254,Chhal Kapat - The Deception,2025,293254
+tv,773,Bohemian Ghora (2025),Bangla,Bohemian Ghora,2025,,1,search,1.0,252091,Bohemian Ghora,2025,252091
+tv,771,Sirens (2025),English,Sirens,2025,,1,search,1.0,246992,Sirens,2025,246992
+tv,772,Motorheads (2025),English,Motorheads,2025,,1,search,1.0,243954,Motorheads,2025,243954
+tv,770,Kankhajura (2025),Hindi,Kankhajura,2025,,1,search,1.0,292392,Kankhajura,2025,292392
+tv,768,Gulmohor (2025),Bangla,Gulmohor,2025,,1,search,1.0,291488,Gulmohor,2025,291488
+tv,767,Fyakra (2025),Bangla,Fyakra,2025,,1,search,1.0,290967,Fyakra,2025,290967
+tv,665,Modern Family (2009),English,Modern Family,2009,,1,search,1.0,1421,Modern Family,2009,1421
+tv,766,The Royals (2025),Hindi,The Royals,2025,,1,search,1.0,261545,The Royals,2025,261545 306375
+tv,764,Kull: The Legacy of the Raisingghs (2025),Hindi,Kull: The Legacy of the Raisingghs,2025,,1,search,1.0,289222,Kull: The Legacy of the Raisingghs,2025,289222
+tv,763,Lojja (s02) (2025),Kolkata,Lojja,2025,,1,search,1.0,248812,Lojja,2024,248812
+tv,105,You,English,You,2018,,1,search,1.0,78191,You,2018,78191 82514 81650 79864 72548
+tv,761,Nonsense (2025),Bangla,Nonsense,2025,,1,search,0.75,289262,Nonsense,2025,289262 21044 56910 28326 68460
+tv,760,Khauf (2025),Hindi,Khauf,2025,,1,search,1.0,249749,Khauf,2025,249749
+tv,759,The Glass Dome (2025),English,The Glass Dome,2025,,1,search,1.0,275388,The Glass Dome,2025,275388
+tv,758,The Gardener (2025),English,The Gardener,2025,,1,search,1.0,241883,The Gardener,2025,241883
+tv,757,Touch Me Not (2025),Hindi,Touch Me Not,2025,,1,search,1.0,288150,Touch Me Not,2025,288150
+tv,756,When Life Gives You Tangerines (2025),English,When Life Gives You Tangerines,2025,,1,search,1.0,219246,When Life Gives You Tangerines,2025,219246
+tv,755,Adolescence (2025),English,Adolescence,2025,,1,search,1.0,249042,Adolescence,2025,249042
+tv,754,Kill Dill - The Heartbreak Club (2025),Hindi,Kill Dill - The Heartbreak Club,2025,,1,search,1.0,287568,Kill Dill - The Heartbreak Club,2025,287568
+tv,753,Morichika (2021),Bangla,Morichika,2021,,1,search,1.0,129317,Morichika,2021,129317
+tv,752,Myself Allen Swapan-S2 (2025),Bangla,Myself Allen Swapan,2025,,1,search,0.999,219324,Myself Allen Swapan,2023,219324
+tv,751,Jimmi (2025),Bangla,Jimmi,2025,,1,search,0.95,252090,Jimmi,2025,252090
+tv,750,Kanneda (2025),Hindi,Kanneda,2025,,1,search,1.0,285754,Kanneda,2025,285754
+tv,749,Khakee: The Bengal Chapter (2025),Hindi,Khakee: The Bengal Chapter,2025,,1,search,1.0,282394,Khakee: The Bengal Chapter,2025,282394
+tv,748,The Wheel of Time (2021),English,The Wheel of Time,2021,,1,search,1.0,71914,The Wheel of Time,2021,71914 307623
+tv,747,Loot Kaand (2025),Hindi,Loot Kaand,2025,,1,search,1.0,286787,Loot Kaand,2025,286787
+tv,746,Dainee (2025),Kolkata,Dainee,2025,,1,search,1.0,286349,Dainee,2025,286349
+tv,204,Reacher,English,Reacher,2022,,1,search,1.0,108978,Reacher,2022,108978
+tv,743,Chicago Med (2015),English,Chicago Med,2015,,1,search,1.0,62650,Chicago Med,2015,62650
+tv,744,Guilty Minds (2022),Hindi,Guilty Minds,2022,,1,search,1.0,196847,Guilty Minds,2022,196847
+tv,742,Alice in Borderland (2020),English,Alice in Borderland,2020,,1,search,1.0,110316,Alice in Borderland,2020,110316
+tv,741,Running Point (2025),English,Running Point,2025,,1,search,1.0,244623,Running Point,2025,244623
+tv,740,Zero Day (2025),English,Zero Day,2025,,1,search,1.0,216082,Zero Day,2025,216082 259823
+tv,207,Aashram,Hindi,Aashram,2020,,1,search,1.0,107588,Aashram,2020,107588
+tv,739,Dabba Cartel (2025),Hindi,Dabba Cartel,2025,,1,search,1.0,247830,Dabba Cartel,2025,247830
+tv,81,Game of Thrones,English,Game of Thrones,2011,,1,search,1.0,1399,Game of Thrones,2011,1399
+tv,738,Jeet Ki Zid (2021),Hindi,Jeet Ki Zid,2021,,1,search,1.0,117211,Jeet Ki Zid,2021,117211
+tv,737,Thukra Ke Mera Pyaar (2024),Hindi,Thukra Ke Mera Pyaar,2024,,1,search,1.0,276609,Thukra Ke Mera Pyaar,2024,276609
+tv,735,Evil (2019),English,Evil,2019,,1,search,1.0,86848,Evil,2019,86848 274067 96573 90406 101510
+tv,736,Paradise (2025),English,Paradise,2025,,1,search,1.0,245927,Paradise,2025,245927 273813 278895 287731 283296
+tv,734,Oops Ab Kya (2025),Hindi,Oops Ab Kya,2025,,1,search,1.0,284794,Oops Ab Kya,2025,284794
+tv,733,Crime Beat (2025),Hindi,Crime Beat,2025,,1,search,1.0,284731,Crime Beat,2025,284731
+tv,512,Fargo (2014),English,Fargo,2014,,1,search,1.0,60622,Fargo,2014,60622
+tv,732,True Detective (2014),English,True Detective,2014,,1,search,1.0,46648,True Detective,2014,46648
+tv,731,Feu (2025),Bangla,Feu,2025,,1,search,1.0,282310,Feu,2025,282310 252320 288935 303965 335795
+tv,730,Severance (2022),English,Severance,2022,,1,search,1.0,95396,Severance,2022,95396
+tv,729,Ghosts (2021),Hindi,Ghosts,2021,,1,search,1.0,126027,Ghosts,2021,126027 119831
+tv,728,Bishohori (2025),Bangla,Bishohori,2025,,1,search,1.0,284216,Bishohori,2025,284216
+tv,727,Pyar Ka Professor (2025),Hindi,Pyar Ka Professor,2025,,1,search,1.0,284354,Pyar Ka Professor,2025,284354
+tv,725,The Secret Of The Shiledars (2025),Hindi,The Secret Of The Shiledars,2025,,1,search,1.0,280689,The Secret Of The Shiledars,2025,280689
+tv,724,Griha Laxmi (2025),Hindi,Griha Laxmi,2025,,1,search,1.0,282171,Griha Laxmi,2025,282171
+tv,723,Chidiya Udd (2025),Hindi,Chidiya Udd,2025,,1,search,1.0,281309,Chidiya Udd,2025,281309
+tv,367,Ted Lasso,English,Ted Lasso,2020,,1,search,1.0,97546,Ted Lasso,2020,97546
+tv,722,The Roshans (2025),Hindi,The Roshans,2025,,1,search,1.0,271406,The Roshans,2025,271406
+tv,721,The Regime (2024),English,The Regime,2024,,1,search,1.0,206829,The Regime,2024,206829 277023
+tv,720,Rivals (2024),English,Rivals,2024,,1,search,1.0,208921,Rivals,2024,208921 263059
+tv,87,Paatal Lok (2020),Hindi,Paatal Lok,2020,,1,search,1.0,103051,Paatal Lok,2020,103051
+tv,719,Turning Point: 9/11 and the War on Terror (2021),English,Turning Point: 9/11 and the War on Terror,2021,,1,search,1.0,131651,Turning Point: 9/11 and the War on Terror,2021,131651
+tv,718,Doctors (2024),Hindi,Doctors,2024,,1,people,1.0,279444,Doctors,2024,279444 255340 239479 213675 271359
+tv,717,Agra Affair (2025),Hindi,Agra Affair,2025,,1,search,1.0,281408,Agra Affair,2025,281408
+tv,259,Emily in Paris,English,Emily in Paris,2020,,1,search,1.0,82596,Emily in Paris,2020,82596
+tv,716,Black Warrant (2025),Hindi,Black Warrant,2025,,1,search,1.0,279339,Black Warrant,2025,279339
+tv,407,Nikhoj,Kolkata,Nikhoj,2023,,1,search,1.0,231415,Nikhoj,2023,231415
+tv,706,Pett Kata Shaw (2022),Bangla,Pett Kata Shaw,2022,,1,search,1.0,197610,Pett Kata Shaw,2022,197610
+tv,641,Honeymoon Photographer (2024),Hindi,Honeymoon Photographer,2024,,1,search,1.0,272311,Honeymoon Photographer,2024,272311
+tv,714,Missing You (2025),English,Missing You,2025,,1,search,1.0,244243,Missing You,2025,244243
+tv,713,No Good Deed (2024),English,No Good Deed,2024,,1,search,1.0,241112,No Good Deed,2024,241112
+tv,712,Virgin River (2019),English,Virgin River,2019,,1,search,1.0,88324,Virgin River,2019,88324
+tv,711,Mayfair Witches (2023),English,Mayfair Witches,2023,,1,search,1.0,207863,Mayfair Witches,2023,207863
+tv,710,Black Money (2025),Bangla,Black Money,2025,,1,search,0.953,281164,Black Money,2025,281164
+tv,709,The Walking Dead: Daryl Dixon (2023),English,The Walking Dead: Daryl Dixon,2023,,1,search,1.0,211684,The Walking Dead: Daryl Dixon,2023,211684 247652
+tv,708,Paris Has Fallen (2024),English,Paris Has Fallen,2024,,1,search,1.0,232018,Has Fallen,2024,232018
+tv,532,Cubicles (2019),Hindi,Cubicles,2019,,1,search,1.0,96312,Cubicles,2019,96312
+tv,543,Mismatched (2020),Hindi,Mismatched,2020,,1,search,1.0,113457,Mismatched,2020,113457 97617
+tv,707,Moonwalk (2024),Hindi,Moonwalk,2024,,1,search,1.0,279397,Moonwalk,2024,279397
+tv,705,Mohrey (2024),Hindi,Mohrey,2024,,1,search,1.0,278587,Mohrey,2024,278587
+tv,704,The Offer (2022),English,The Offer,2022,,1,search,1.0,114068,The Offer,2022,114068
+tv,703,Arcane (2021),English,Arcane,2021,,1,search,1.0,94605,Arcane,2021,94605
+tv,702,Wolf Pack (2023),English,Wolf Pack,2023,,1,search,1.0,134865,Wolf Pack,2023,134865 226180
+tv,701,Churchill at War (2024),English,Churchill at War,2024,,1,search,1.0,275571,Churchill at War,2024,275571
+tv,700,Kaalratri (2024),Kolkata,Kaalratri,2024,,1,search,1.0,277920,Kaalratri,2024,277920
+tv,699,Black Doves (2024),English,Black Doves,2024,,1,search,1.0,225385,Black Doves,2024,225385
+tv,698,Cross (2024),English,Cross,2024,,1,search,1.0,213306,Cross,2024,213306 272645 221392 257833 279985
+tv,697,Secret Level (2024),English,Secret Level,2024,,1,search,1.0,261579,Secret Level,2024,261579
+tv,696,Cyber Vaar (2022),Hindi,Cyber Vaar,2022,,1,search,1.0,203766,Cyber Vaar,2022,203766
+tv,695,Tracker (2024),English,Tracker,2024,,1,search,1.0,211288,Tracker,2024,211288 325455
+tv,237,Tanaav,Hindi,Tanaav,2022,,1,search,1.0,204074,Tanaav,2022,204074
+tv,693,Divorce Ke Liye Kuch Bhi Karega (2024),Hindi,Divorce Ke Liye Kuch Bhi Karega,2024,,1,search,1.0,277617,Divorce Ke Liye Kuch Bhi Karega,2024,277617
+tv,694,Parachute (2024),Hindi,Parachute,2024,,1,search,1.0,277367,Parachute,2024,277367
+tv,692,Wakaalat From Home (2020),Hindi,Wakaalat From Home,2020,,1,search,1.0,109436,Wakaalat From Home,2020,109436
+tv,691,The Madness (2024),English,The Madness,2024,,1,search,1.0,220056,The Madness,2024,220056 302189 296053
+tv,5,Yeh Kaali Kaali Ankhein,Hindi,Yeh Kaali Kaali Ankhein,2022,,1,search,1.0,153950,Yeh Kaali Kaali Ankhein,2022,153950
+tv,690,Rasbhari (2020),Hindi,Rasbhari,2020,,1,search,1.0,105218,Rasbhari,2020,105218
+tv,689,Frenzy (2024),Bangla,Frenzy,2024,,1,search,0.9,277652,Frenzy,2024,277652 258435 281197 18159 26511
+tv,688,The Magic of Shiri (2024),Hindi,The Magic of Shiri,2024,,1,search,1.0,276115,The Magic of Shiri,2024,276115
+tv,687,Freedom at Midnight (2024),Hindi,Freedom at Midnight,2024,,1,search,1.0,258427,Freedom at Midnight,2024,258427
+tv,686,Paithani (2024),Hindi,Paithani,2024,,1,search,1.0,276562,Paithani,2024,276562
+tv,685,Out of Love (2019),Hindi,Out of Love,2019,,1,search,1.0,98000,Out of Love,2019,98000
+tv,681,London Files (2022),Hindi,London Files,2022,,1,search,1.0,197989,London Files,2022,197989
+tv,682,Unpaused: Naya Safar (2022),Hindi,Unpaused: Naya Safar,2022,,1,search,1.0,155098,Unpaused: Naya Safar,2022,155098
+tv,684,November Story (2021),Hindi,November Story,2021,,1,search,1.0,125938,November Story,2021,125938
+tv,683,OK Computer (2021),Hindi,OK Computer,2021,,1,search,1.0,120353,OK Computer,2021,120353
+tv,680,Bestseller (2022),Hindi,Bestseller,2022,,1,search,1.0,157232,Bestseller,2022,157232 214934
+tv,679,The Great Weddings of Munnes (2022),Hindi,The Great Weddings of Munnes,2022,,1,search,1.0,207391,The Great Weddings of Munnes,2022,207391
+tv,678,The Gone Game (2020),Hindi,The Gone Game,2020,,1,search,1.0,107694,The Gone Game,2020,107694
+tv,677,Crackdown (2020),Hindi,Crackdown,2020,,1,search,1.0,110249,Crackdown,2020,110249
+tv,676,Bandish Bandits (2020),Hindi,Bandish Bandits,2020,,1,search,1.0,106872,Bandish Bandits,2020,106872
+tv,675,Vadhandhi (2022),Hindi,Vadhandhi,2022,,1,search,0.982,200881,Vadhandhi,2022,200881
+tv,674,The Forgotten Army (2020),Hindi,The Forgotten Army,2020,,1,search,1.0,96853,The Forgotten Army,2020,96853
+tv,673,Laakhon Mein Ek (2017),Hindi,Laakhon Mein Ek,2017,,1,search,1.0,74538,Laakhon Mein Ek,2017,74538
+tv,672,Chacha Vidhayak Hain Humare (2018),Hindi,Chacha Vidhayak Hain Humare,2018,,1,search,1.0,99889,Chacha Vidhayak Hain Humare,2018,99889
+tv,671,Afsos (2020),Hindi,Afsos,2020,,1,search,1.0,99109,Afsos,2020,99109
+tv,670,Churails (2020),Hindi,Churails,2020,,1,search,1.0,107324,Churails,2020,107324
+tv,669,Follow Kar Lo Yaar (2024),Hindi,Follow Kar Lo Yaar,2024,,1,search,1.0,249857,Follow Kar Lo Yaar,2024,249857
+tv,667,Date with saie (2018),Hindi,Date with saie,2018,,1,search,1.0,88445,Date With Saie,2018,88445
+tv,666,Mr. Plankton (2024),English,Mr. Plankton,2024,,1,search,1.0,230448,Mr. Plankton,2024,230448
+tv,652,Adhunik Bangla Hotel (2024),Bangla,Adhunik Bangla Hotel,2024,,1,search,1.0,275433,Adhunik Bangla Hotel,2024,275433
+tv,664,Insomnia (2024),English,Insomnia,2024,,1,search,1.0,242102,Insomnia,2024,242102
+tv,663,Emerald City (2017),English,Emerald City,2017,,1,search,1.0,62417,Emerald City,2017,62417
+tv,662,Dark Matter (2024),English,Dark Matter,2024,,1,search,1.0,196322,Dark Matter,2024,196322
+tv,661,Don't Come Home (2024),Others,Don't Come Home,2024,,1,search,1.0,273081,Don't Come Home,2024,273081
+tv,660,Rongila Kitab (2024),Bangla,Rongila Kitab,2024,,1,search,1.0,251874,Rongila Kitab,2024,251874
+tv,659,Citadel: Honey Bunny (2024),Hindi,Citadel: Honey Bunny,2024,,1,search,1.0,154084,Citadel Honey Bunny,2024,154084
+tv,658,Fleabag (2016),English,Fleabag,2016,,1,search,1.0,67070,Fleabag,2016,67070
+tv,657,Lady in the Lake (2024),English,Lady in the Lake,2024,,1,search,1.0,120549,Lady in the Lake,2024,120549
+tv,656,Those About to Die (2024),English,Those About to Die,2024,,1,search,1.0,218589,Those About to Die,2024,218589
+tv,655,The Penguin (2024),English,The Penguin,2024,,1,search,1.0,194764,The Penguin,2024,194764 271953 252747
+tv,63,Mithya (Zee5),Hindi,Mithya,2022,,1,search,1.0,156903,Mithya,2022,156903
+tv,654,Nikosh Chhaya,Kolkata,Nikosh Chhaya,,,1,search,1.0,275663,Nikosh Chhaya,2024,275663
+tv,653,Kaberi (2024),Kolkata,Kaberi,2024,,1,search,1.0,272747,Kaberi,2024,272747
+tv,614,The Lord of the Rings: The Rings of Power (2022),English,The Lord of the Rings: The Rings of Power,2022,,1,search,1.0,84773,The Lord of the Rings: The Rings of Power,2022,84773
+tv,650,Agatha All Along (2024),English,Agatha All Along,2024,,1,search,1.0,138501,Agatha All Along,2024,138501
+tv,649,The Diplomat (2023),English,The Diplomat,2023,,1,search,1.0,203857,The Diplomat,2023,203857 203762
+tv,648,Sweetpea (2024),English,Sweetpea,2024,,1,search,1.0,218347,Sweetpea,2024,218347
+tv,647,The Devil's Hour (2022),English,The Devil's Hour,2022,,1,search,1.0,157061,The Devil's Hour,2022,157061
+tv,646,Snakes & Ladders (2024),Hindi,Snakes & Ladders,2024,,1,search,1.0,249750,Snakes & Ladders,2024,249750
+tv,645,1000 Babies (2024),Hindi,1000 Babies,2024,,1,search,1.0,261576,1000 Babies,2024,261576
+tv,644,Gutar Gu (2023),Hindi,Gutar Gu,2023,,1,search,1.0,223952,Gutar Gu,2023,223952
+tv,642,Manvat Murders (2024),Others,Manvat Murders,2024,,1,search,1.0,270667,Manvat Murders,2024,270667
+tv,643,Rong Beronger Korhi (2024),Kolkata,Rong Beronger Korhi,2024,,0,,0.563,,,,251874 259786 243327 252635 307027
+tv,640,School Friends (2023),Hindi,School Friends,2023,,1,search,1.0,233362,School Friends,2023,233362
+tv,639,Miss Perfect (2024),Hindi,Miss Perfect,2024,,1,search,1.0,243416,Miss Perfect,2024,243416 234202
+tv,638,Nightflyers (2018),English,Nightflyers,2018,,1,search,1.0,78183,Nightflyers,2018,78183
+tv,277,Taaza Khabar,Others,Taaza Khabar,2023,,1,search,1.0,203832,Taaza Khabar,2023,203832
+tv,637,Outlast (2023),English,Outlast,2023,,1,search,1.0,220115,Outlast,2023,220115
+tv,636,What's Next? The Future with Bill Gates (2024),English,What's Next? The Future with Bill Gates,2024,,1,search,1.0,261646,What's Next? The Future with Bill Gates,2024,261646
+tv,635,Gyeongseong Creature (2023),Others,Gyeongseong Creature,2023,,1,search,1.0,135238,Gyeongseong Creature,2023,135238
+tv,243,Doom 2022,Bangla,Doom,2022,,0,,0.429,,,,156313 245821 212262 155361 205343
+tv,634,Dil Dosti Dilemma (2024),Hindi,Dil Dosti Dilemma,2024,,1,search,1.0,249747,Dil Dosti Dilemma,2024,249747
+tv,633,The Mystery of Moksha Island (2024),Hindi,The Mystery of Moksha Island,2024,,1,search,0.976,270823,The Mystery of Moksha Island,2024,270823
+tv,632,Ishq in the Air (2024),Hindi,Ishq in the Air,2024,,1,search,1.0,271839,Ishq in the Air,2024,271839
+tv,631,Jamtara – Sabka Number Ayega (2020),Hindi,Jamtara - Sabka Number Ayega,2020,,1,search,1.0,96870,Jamtara – Sabka Number Ayega,2020,96870
+tv,630,Dus June Kii Raat (2024),Hindi,Dus June Kii Raat,2024,,1,search,1.0,260497,Dus June Kii Raat,2024,260497
+tv,628,9 Hours (2022),Hindi,9 Hours,2022,,1,search,1.0,202748,9 Hours,2022,202748
+tv,626,Call Me Bae (2024),Hindi,Call Me Bae,2024,,1,search,1.0,238108,Call Me Bae,2024,238108
+tv,627,The Perfect Couple (2024),English,The Perfect Couple,2024,,1,search,1.0,220564,The Perfect Couple,2024,220564
+tv,625,My Perfectt Husband (2024),Hindi,My Perfectt Husband,2024,,1,search,1.0,261374,My Perfectt Husband,2024,261374
+tv,624,Gyaarah Gyaarah (2024),Hindi,Gyaarah Gyaarah,2024,,1,search,1.0,259688,Gyaarah Gyaarah,2024,259688
+tv,623,Betaal (2020),Hindi,Betaal,2020,,1,search,1.0,103759,Betaal,2020,103759
+tv,622,Smoke (2018),Hindi,Smoke,2018,,1,search,1.0,83485,Smoke,2018,83485 83134
+tv,621,Bad Cop (2024),Hindi,Bad Cop,2024,,1,search,1.0,256522,Bad Cop,2024,256522 248132
+tv,620,IC 814: The Kandahar Hijack (2024),Hindi,IC 814: The Kandahar Hijack,2024,,1,search,1.0,247829,IC 814: The Kandahar Hijack,2024,247829
+tv,619,Murshid (2024),Hindi,Murshid,2024,,1,search,1.0,262154,Murshid,2024,262154
+tv,618,Commander Karan Saxena (2024),Hindi,Commander Karan Saxena,2024,,1,search,1.0,256537,Commander Karan Saxena,2024,256537
+tv,616,Cadets (2024),Hindi,Cadets,2024,,1,search,1.0,262589,Cadets,2024,262589
+tv,615,KAOS (2024),English,KAOS,2024,,1,search,1.0,102621,KAOS,2024,102621 260232 249018 237512 232988
+tv,613,Shekhar Home (2024),Hindi,Shekhar Home,2024,,1,search,1.0,260203,Shekhar Home,2024,260203
+tv,611,Life Hill Gayi (2024),Hindi,Life Hill Gayi,2024,,1,search,1.0,259481,Life Hill Gayi,2024,259481
+tv,610,Bluetick (2018),Hindi,Bluetick,2018,,0,,0.62,,,,87695 282845
+tv,609,Parineeta (2024),Kolkata,Parineeta,2024,,1,search,1.0,260266,Parineeta,2024,260266
+tv,608,Kaantaye Kaantaye (2024),Kolkata,Kaantaye Kaantaye,2024,,1,search,1.0,260629,Kaantaye Kaantaye,2024,260629
+tv,607,Tribhuvan Mishra CA Topper (2024),Hindi,Tribhuvan Mishra CA Topper,2024,,1,search,1.0,258035,Tribhuvan Mishra CA Topper,2024,258035
+tv,606,A Good Girl's Guide to Murder (2024),English,A Good Girl's Guide to Murder,2024,,1,search,1.0,218342,A Good Girl's Guide to Murder,2024,218342
+tv,605,Brinda (2024),Hindi,Brinda,2024,,1,search,0.977,259546,Brinda,2024,259546
+tv,604,The Night of Crime (2024),Kolkata,The Night of Crime,2024,,1,search,0.9,260655,The Night of Crime,2024,260655
+tv,603,Unishe April (2024),Kolkata,Unishe April,2024,,1,search,0.7,260996,Unishe April,2024,260996
+tv,602,Ami Nandini (2024),Kolkata,Ami Nandini,2024,,1,search,1.0,260640,Ami Nandini,2024,260640
+tv,354,Noshtoneer,Kolkata,Noshtoneer,2023,,1,search,1.0,227644,Noshtoneer,2023,227644
+tv,600,Presumed Innocent (2024),English,Presumed Innocent,2024,,1,search,1.0,156933,Presumed Innocent,2024,156933
+tv,599,Pill (2024),Hindi,Pill,2024,,1,search,1.0,257669,Pill,2024,257669 253259 301774 340946 262257
+tv,598,36 Days (2024),Hindi,36 Days,2024,,1,search,1.0,255565,36 Days,2024,255565
+tv,597,Supacell (2024),English,Supacell,2024,,1,search,1.0,158141,Supacell,2024,158141
+tv,595,Bijoya (2024),Kolkata,Bijoya,2024,,1,search,1.0,257931,Bijoya,2024,257931
+tv,596,Industry (2024),Hindi,Industry,2024,,1,search,1.0,257081,Industry,2024,257081 246698
+tv,12,Mirzapur,Hindi,Mirzapur,2018,,1,search,1.0,84105,Mirzapur,2018,84105
+tv,594,RIPLEY (2024),English,RIPLEY,2024,,1,search,1.0,94028,RIPLEY,2024,94028
+tv,593,Roilo Baki 10 (2024),Bangla,Roilo Baki 10,2024,,1,search,0.9,258473,Roilo Baki 10,2024,258473
+tv,592,Boka Bakshote Bondi (2024),Kolkata,Boka Bakshote Bondi,2024,,1,search,1.0,256534,Boka Bakshote Bondi,2024,256534
+tv,590,WondLa (2024),English,WondLa,2024,,1,search,1.0,237853,WondLa,2024,237853
+tv,589,Yakshini (2024),Hindi,Yakshini,2024,,1,search,1.0,255470,Yakshini,2024,255470 281693
+tv,588,Eric (2024),English,Eric,2024,,1,search,1.0,217667,Eric,2024,217667 250443
+tv,587,Baaji (2024),Bangla,Baaji,2024,,1,search,1.0,257077,Baaji,2024,257077
+tv,586,Golam Mamun (2024),Bangla,Golam Mamun,2024,,1,search,1.0,252093,Golam Mamun,2024,252093
+tv,585,Sisterhood (2024),Hindi,Sisterhood,2024,,1,search,1.0,256538,Sisterhood,2024,256538 271331 90228
+tv,581,Man vs. Wild (2006),English,Man vs. Wild,2006,,1,search,1.0,4709,Man vs. Wild,2006,4709
+tv,153,Gullak,Hindi,Gullak,2019,,1,search,1.0,90966,Gullak,2019,90966
+tv,583,Gaanth (2024),Hindi,Gaanth,2024,,1,search,1.0,256057,Gaanth,2024,256057
+tv,582,Hitler and the Nazis: Evil on Trial (2024),English,Hitler and the Nazis: Evil on Trial,2024,,1,search,1.0,253990,Hitler and the Nazis: Evil on Trial,2024,253990
+tv,305,Gobhir Joler Maach,Kolkata,Gobhir Joler Maach,2023,,1,search,1.0,219976,Gobhir Joler Maach,2023,219976
+tv,580,Adrishyam – The Invisible Heroes (2024),Hindi,Adrishyam - The Invisible Heroes,2024,,1,search,1.0,249381,Adrishyam – The Invisible Heroes,2024,249381
+tv,579,Bard of Blood (2019),Hindi,Bard of Blood,2019,,1,search,1.0,91016,Bard of Blood,2019,91016
+tv,217,Young Sheldon,English,Young Sheldon,2017,,1,search,1.0,71728,Young Sheldon,2017,71728
+tv,578,Kaalpurush (2024),Bangla,Kaalpurush,2024,,1,search,1.0,253354,Kaalpurush,2024,253354
+tv,350,Rajneeti,Kolkata,Rajneeti,2023,,1,search,1.0,226784,Rajneeti,2023,226784
+tv,577,Jamnapaar (2024),Hindi,Jamnapaar,2024,,1,search,1.0,254671,Jamnapaar,2024,254671
+tv,89,Breathe: Into the Shadows,Hindi,Breathe: Into the Shadows,2020,,1,search,1.0,105521,Breathe: Into the Shadows,2020,105521
+tv,457,The Broken News (2022),Hindi,The Broken News,2022,,1,search,1.0,203736,The Broken News,2022,203736
+tv,576,Namacool (2024),Hindi,Namacool,2024,,1,search,1.0,254393,Namacool,2024,254393
+tv,93,Undekhi,Hindi,Undekhi,2020,,1,search,1.0,105759,Undekhi,2020,105759
+tv,575,Beacon 23 (2023),English,Beacon 23,2023,,1,search,1.0,112388,Beacon 23,2023,112388
+tv,574,"Ashley Madison: Sex, Lies & Scandal (2024)",English,"Ashley Madison: Sex, Lies & Scandal",2024,,1,search,1.0,253249,"Ashley Madison: Sex, Lies & Scandal",2024,253249
+tv,573,Fiasco (2024),English,Fiasco,2024,,1,search,1.0,221120,Fiasco,2024,221120
+tv,572,Outer Range (2022),English,Outer Range,2022,,1,search,1.0,113985,Outer Range,2022,113985
+tv,571,How I Met Your Mother (2005),English,How I Met Your Mother,2005,,1,search,1.0,1100,How I Met Your Mother,2005,1100
+tv,520,The Tourist (2022),English,The Tourist,2022,,1,search,1.0,120909,The Tourist,2022,120909
+tv,82,Friends,English,Friends,1994,,1,search,1.0,1668,Friends,1994,1668 271 4887 34160 71384
+tv,570,Shōgun (2024),English,Shōgun,2024,,1,search,1.0,126308,Shōgun,2024,126308
+tv,569,Lampan (2024),Hindi,Lampan,2024,,1,search,1.0,253501,Lampan,2024,253501
+tv,568,Tujhpe Main Fida (2024),Hindi,Tujhpe Main Fida,2024,,1,search,1.0,254035,Tujhpe Main Fida,2024,254035
+tv,567,Baahubali: Crown of Blood (2024),Hindi,Baahubali: Crown of Blood,2024,,1,search,0.975,253371,Baahubali: Crown of Blood,2024,253371
+tv,566,Paashbalish (2024),Kolkata,Paashbalish,2024,,1,search,1.0,253997,Paashbalish,2024,253997
+tv,565,Murder in Mahim (2024),Hindi,Murder in Mahim,2024,,1,search,1.0,253777,Murder in Mahim,2024,253777
+tv,564,Baby Reindeer (2024),English,Baby Reindeer,2024,,1,search,1.0,241259,Baby Reindeer,2024,241259
+tv,563,Heeramandi: The Diamond Bazaar (2024),Hindi,Heeramandi: The Diamond Bazaar,2024,,1,search,1.0,156716,Heeramandi: The Diamond Bazaar,2024,156716
+tv,562,Ranneeti: Balakot & Beyond (2024),Hindi,Ranneeti: Balakot & Beyond,2024,,1,search,1.0,252134,Ranneeti: Balakot & Beyond,2024,252134
+tv,559,Fallout (2024),English,Fallout,2024,,1,search,1.0,106379,Fallout,2024,106379
+tv,557,White Lies (2024),English,White Lies,2024,,1,search,1.0,221619,White Lies,2024,221619
+tv,558,Loot (2022),English,Loot,2022,,1,search,1.0,197449,Loot,2022,197449 204039
+tv,556,Chhabi Biswas (2024),Kolkata,Chhabi Biswas,2024,,1,search,1.0,311436,The Killer Frame,2024,311436
+tv,555,Rumi (2024),Bangla,Rumi,2024,,1,search,0.956,250390,Rumi,2024,250390
+tv,554,Shobdo Jobdo (2020),Kolkata,Shobdo Jobdo,2020,,1,search,1.0,99637,Once Upon a Crime,2020,99637
+tv,553,Japani Toy (2018),Kolkata,Japani Toy,2018,,1,search,1.0,84830,Japani Toy,2018,84830 84878
+tv,552,Parasyte: The Grey (2024),English,Parasyte: The Grey,2024,,1,search,1.0,208825,Parasyte: The Grey,2024,208825
+tv,545,Lootere (2024),Hindi,Lootere,2024,,1,search,1.0,248259,Lootere,2024,248259 271038
+tv,551,Family Aaj Kal (2024),Hindi,Family Aaj Kal,2024,,1,search,1.0,250863,Family Aaj Kal,2024,250863
+tv,550,Kota Factory (2019),Hindi,Kota Factory,2019,,1,search,1.0,89113,Kota Factory,2019,89113
+tv,151,Yeh Meri Family,Hindi,Yeh Meri Family,2018,,1,search,1.0,81166,Yeh Meri Family,2018,81166
+tv,548,Dadur Kirti (2024),Kolkata,Dadur Kirti,2024,,1,search,0.903,250552,Dadur Kirti,2024,250552
+tv,547,Inspector Rishi (2024),Hindi,Inspector Rishi,2024,,1,search,0.981,249543,Inspector Rishi,2024,249543
+tv,546,Big Girls Don't Cry (2024),Hindi,Big Girls Don't Cry,2024,,1,search,1.0,248065,Big Girls Don't Cry,2024,248065
+tv,544,Typewriter (2019),Hindi,Typewriter,2019,,1,search,1.0,91290,Typewriter,2019,91290
+tv,542,3 Body Problem (2024),English,3 Body Problem,2024,,1,search,1.0,108545,3 Body Problem,2024,108545
+tv,541,Bandidos (2024),Others,Bandidos,2024,,1,search,1.0,241269,Bandidos,2024,241269 114924 235779
+tv,540,The Haunting of Bly Manor (2020),English,The Haunting of Bly Manor,2020,,1,search,1.0,109958,The Haunting of Bly Manor,2020,109958
+tv,539,Lojja (2024),Kolkata,Lojja,2024,,1,search,1.0,248812,Lojja,2024,248812
+tv,538,Robinson Street Horror Story: Myth VS Reality (2024),Kolkata,Robinson Street Horror Story: Myth VS Reality,2024,,1,search,1.0,249012,Robinson Street Horror Story: Myth VS Reality,2024,249012
+tv,537,Tikit (2024),Bangla,Tikit,2024,,1,search,1.0,244411,Tikit,2024,244411
+tv,505,The Big Bang Theory (2007),English,The Big Bang Theory,2007,,1,search,1.0,1418,The Big Bang Theory,2007,1418
+tv,535,The Signal (2024),English,The Signal,2024,,1,search,1.0,241473,The Signal,2024,241473
+tv,534,The Gentlemen (2024),English,The Gentlemen,2024,,1,search,1.0,236235,The Gentlemen,2024,236235
+tv,533,Monarch: Legacy of Monsters (2023),English,Monarch: Legacy of Monsters,2023,,1,search,1.0,202411,Monarch: Legacy of Monsters,2023,202411
+tv,516,Raisinghani vs Raisinghani (2024),Hindi,Raisinghani vs Raisinghani,2024,,1,search,1.0,245467,Raisinghani VS. Raisinghani,2024,245467
+tv,528,Showtime (2024),Hindi,Showtime,2024,,1,search,1.0,241926,Showtime,2024,241926
+tv,527,Madness Machayenge,Hindi,Madness Machayenge,,,1,search,0.92,250820,Madness Machayenge - India Ko Hasayenge,2024,250820
+tv,526,The Gentlemen (2024),English,The Gentlemen,2024,,1,search,1.0,236235,The Gentlemen,2024,236235
+tv,525,Supersex (2024),English,Supersex,2024,,1,search,1.0,211079,Supersex,2024,211079
+tv,524,The Indrani Mukerjea Story: Buried Truth (2024),Hindi,The Indrani Mukerjea Story: Buried Truth,2024,,1,search,1.0,246178,The Indrani Mukerjea Story: Buried Truth,2024,246178
+tv,454,Sunflower (2021),Hindi,Sunflower,2021,,1,search,1.0,127332,Sunflower,2021,127332 131778
+tv,522,Fool Me Once (2024),English,Fool Me Once,2024,,1,search,1.0,220801,Fool Me Once,2024,220801
+tv,521,Resident Alien (2021),English,Resident Alien,2021,,1,search,1.0,96580,Resident Alien,2021,96580
+tv,523,Avatar: The Last Airbender (2024),English,Avatar: The Last Airbender,2024,,1,search,1.0,82452,Avatar: The Last Airbender,2024,82452
+tv,519,Poacher (2024),Hindi,Poacher,2024,,1,search,1.0,216636,Poacher,2024,216636 251781
+tv,518,Rakshak India's Braves (2024),Hindi,Rakshak India's Braves,2024,,1,search,1.0,247044,Rakshak India's Braves,2024,247044
+tv,517,Chemistry Mashi (2024),English,Chemistry Mashi,2024,,1,search,1.0,246293,Chemistry Mashi,2024,246293
+tv,515,A Killer Paradox (2024),English,A Killer Paradox,2024,,1,search,1.0,202783,A Killer Paradox,2024,202783
+tv,514,Mr. Bean (1990),English,Mr. Bean,1990,,1,search,1.0,4327,Mr. Bean,1990,4327
+tv,513,Percy Jackson and the Olympians (2023),English,Percy Jackson and the Olympians,2023,,1,search,1.0,103540,Percy Jackson and the Olympians,2023,103540
+tv,511,Found (2023),English,Found,2023,,1,search,1.0,214160,Found,2023,214160 232382 279084 279997 216571
+tv,510,Breathtaking (2024),English,Breathtaking,2024,,1,search,1.0,241098,Breathtaking,2024,241098
+tv,509,House of Ninjas (2024),English,House of Ninjas,2024,,1,search,1.0,210098,House of Ninjas,2024,210098
+tv,508,The Way (2024),English,The Way,2024,,1,search,1.0,233285,The Way,2024,233285 271537 278449 271249 258931
+tv,507,Ararat (2024),Bangla,Ararat,2024,,1,search,1.0,245906,Ararat,2024,245906
+tv,506,Bodies (2023),English,Bodies,2023,,1,search,1.0,233629,Bodies,2023,233629
+tv,504,Griselda (2024),English,Griselda,2024,,1,search,1.0,137893,Griselda,2024,137893
+tv,503,Hrid Majhare (2024),Bangla,Hrid Majhare,2024,,1,search,1.0,242811,Hrid Majhare,2024,242811
+tv,502,Kolonko (2024),Kolkata,Kolonko,2024,,1,search,1.0,242346,Kolonko,2024,242346
+tv,501,Indian Police Force (2024),Hindi,Indian Police Force,2024,,1,search,1.0,201009,Indian Police Force,2024,201009
+tv,421,The Freelancer,Hindi,The Freelancer,2023,,1,search,1.0,232282,The Freelancer,2023,232282
+tv,500,Sinpaat (2024),Bangla,Sinpaat,2024,,1,search,1.0,242517,Sinpaat,2024,242517
+tv,499,Fool Me Once (2024),English,Fool Me Once,2024,,1,search,1.0,220801,Fool Me Once,2024,220801
+tv,498,Video Cam Scam (2024),Hindi,Video Cam Scam,2024,,1,search,1.0,243466,Video Cam Scam,2024,243466
+tv,497,Killer Soup (2024),Hindi,Killer Soup,2024,,1,search,1.0,238419,Killer Soup,2024,238419
+tv,496,Jaha Bolibo Shotto Bolibo (2024),Kolkata,Jaha Bolibo Shotto Bolibo,2024,,1,search,1.0,241740,Jaha Bolibo Shotto Bolibo,2024,241740
+tv,495,Wedding.con (2023),Hindi,Wedding.con,2023,,1,search,1.0,242250,Wedding.con,2023,242250
+tv,494,Berlin (2023),English,Berlin,2023,,1,search,1.0,146176,Berlin,2023,146176 225543 218979 236581 210787
+tv,493,Mobaroknama (2023),Bangla,Mobaroknama,2023,,1,search,0.953,241223,Mobaroknama,2023,241223
+tv,492,Picasso (2023),Kolkata,Picasso,2023,,1,search,1.0,240696,Picasso,2023,240696 234306
+tv,491,Chamak (2023),Hindi,Chamak,2023,,1,search,1.0,240518,Chamak,2023,240518
+tv,490,Antormahal (2023),Kolkata,Antormahal,2023,,1,search,1.0,239436,Antormahal,2023,239436
+tv,489,Dhootha (2023),Hindi,Dhootha,2023,,1,search,1.0,200946,Dhootha,2023,200946
+tv,488,Shehar Lakhot (2023),Hindi,Shehar Lakhot,2023,,1,search,1.0,240322,Shehar Lakhot,2023,240322
+tv,487,Tatlubaaz (2023),Hindi,Tatlubaaz,2023,,1,search,1.0,240291,Tatlubaaz,2023,240291
+tv,486,Slum Golf (2023),Hindi,Slum Golf,2023,,1,search,1.0,239778,Slum Golf,2023,239778
+tv,485,The Village (2023),Hindi,The Village,2023,,1,search,1.0,200879,The Village,2023,200879 224889 232446 278204 217756
+tv,484,Gen V (2023),English,Gen V,2023,,1,search,1.0,205715,Gen V,2023,205715
+tv,469,Loki (2021),English,Loki,2021,,1,search,1.0,84958,Loki,2021,84958 118924 333425
+tv,423,Scam 2003: The Telgi Story,Hindi,Scam 2003: The Telgi Story,2023,,1,search,1.0,229403,Scam 2003: The Telgi Story,2023,229403
+tv,91,Aarya,Hindi,Aarya,2020,,1,search,1.0,104913,Aarya,2020,104913
+tv,483,The Railway Men - The Untold Story of Bhopal 1984 (2023),Hindi,The Railway Men - The Untold Story of Bhopal 1984,2023,,1,search,1.0,213895,The Railway Men - The Untold Story of Bhopal 1984,2023,213895
+tv,482,All the Light We Cannot See (2023),Hindi,All the Light We Cannot See,2023,,1,search,1.0,155421,All the Light We Cannot See,2023,155421
+tv,481,Petni 2023,Kolkata,Petni,2023,,1,search,1.0,239769,Petni,2023,239769
+tv,465,Procholito (2023),Bangla,Procholito,2023,,1,search,1.0,236779,Procholito,2023,236779
+tv,480,HACK Crimes Online (2023),Hindi,HACK Crimes Online,2023,,1,search,1.0,239176,HACK Crimes Online,2023,239176
+tv,479,Turu Love (2021),Kolkata,Turu Love,2021,,1,search,1.0,118928,Turu Love,2021,118928
+tv,478,Parnashavarir Shaap,Kolkata,Parnashavarir Shaap,,,0,,0.435,,,,239201
+tv,477,His Storyy (2021),Hindi,His Storyy,2021,,1,search,1.0,124155,His Storyy,2021,124155
+tv,476,Encounters (2023),English,Encounters,2023,,1,search,1.0,232811,Encounters,2023,232811 219148 231051 232093
+tv,474,Save Our Squad with David Beckham (2022),English,Save Our Squad with David Beckham,2022,,1,search,1.0,204667,Save Our Squad with David Beckham,2022,204667
+tv,473,Wrestlers (2023),English,Wrestlers,2023,,1,search,1.0,233051,Wrestlers,2023,233051 212423
+tv,472,Who Killed Jill Dando? (2023),English,Who Killed Jill Dando?,2023,,1,search,1.0,233722,Who Killed Jill Dando?,2023,233722
+tv,471,The Adventures of LLeo (2023),Hindi,The Adventures of LLeo,2023,,1,search,1.0,238779,The Adventures of LLeo,2023,238779
+tv,470,Chhotolok (2023),Kolkata,Chhotolok,2023,,1,search,1.0,238748,Chhotolok,2023,238748
+tv,468,P.I. Meena (2023),Hindi,P.I. Meena,2023,,1,search,1.0,201089,P.I. Meena,2023,201089
+tv,466,Masterpeace (2023),Hindi,Masterpeace,2023,,1,search,0.926,236058,Masterpeace,2023,236058
+tv,456,Duranga (2022),Hindi,Duranga,2022,,1,search,1.0,208199,Duranga,2022,208199
+tv,464,Never Kiss Your Best Friend (2020),Hindi,Never Kiss Your Best Friend,2020,,1,search,1.0,98575,Never Kiss Your Best Friend,2020,98575 201347
+tv,463,Do Gubbare (2023),Hindi,Do Gubbare,2023,,1,search,1.0,230965,Do Gubbare,2023,230965
+tv,462,The Married Woman (2021),Hindi,The Married Woman,2021,,1,search,1.0,120333,The Married Woman,2021,120333
+tv,461,Bloody Brothers (2022),Hindi,Bloody Brothers,2022,,1,search,1.0,194499,Bloody Brothers,2022,194499
+tv,460,Ishq Next Door (2023),Hindi,Ishq Next Door,2023,,1,search,1.0,229884,Ishq Next Door,2023,229884
+tv,459,Half CA (2023),Hindi,Half CA,2023,,1,search,1.0,230020,Half CA,2023,230020
+tv,458,Jaanbaaz Hindustan Ke (2023),Hindi,Jaanbaaz Hindustan Ke,2023,,1,search,1.0,218978,Jaanbaaz Hindustan Ke,2023,218978
+tv,455,Mumbai Diaries (2021),Hindi,Mumbai Diaries,2021,,1,search,1.0,115466,Mumbai Diaries,2021,115466
+tv,453,United Kacche (2023),Hindi,United Kacche,2023,,1,search,1.0,223253,United Kacche,2023,223253
+tv,452,Happy Valley (2014),English,Happy Valley,2014,,1,search,1.0,61244,Happy Valley,2014,61244
+tv,451,Bodies (2023),English,Bodies,2023,,1,search,1.0,233629,Bodies,2023,233629
+tv,450,Everything Now (2023),English,Everything Now,2023,,1,search,1.0,234239,Everything Now,2023,234239
+tv,449,Break Point (2023),English,Break Point,2023,,1,search,1.0,216386,Break Point,2023,216386
+tv,448,Deadloch (2023),English,Deadloch,2023,,1,search,1.0,225780,Deadloch,2023,225780
+tv,447,Cunk on... (2018),English,Cunk on...,2018,,1,search,1.0,79063,Cunk on...,2018,79063 345895
+tv,446,Kaala Paani (2023),Hindi,Kaala Paani,2023,,1,search,1.0,235356,Kaala Paani,2023,235356
+tv,445,Durgo Rawhoshyo (2023),Kolkata,Durgo Rawhoshyo,2023,,1,search,1.0,229929,Durgo Rawhoshyo,2023,229929
+tv,444,Mansion 24 (2023),Hindi,Mansion 24,2023,,1,search,1.0,236438,Mansion 24,2023,236438
+tv,443,Sultan Of Delhi,Hindi,Sultan Of Delhi,2023,,1,search,1.0,235612,Sultan Of Delhi,2023,235612
+tv,441,Ahsoka,English,Ahsoka,2023,,1,search,1.0,114461,Ahsoka,2023,114461
+tv,438,Mask Girl,English,Mask Girl,2023,,1,search,1.0,156888,Mask Girl,2023,156888
+tv,442,Special Ops: Lioness,English,Special Ops: Lioness,2023,,1,search,1.0,113962,Lioness,2023,113962
+tv,440,The Fall of the House of Usher,English,The Fall of the House of Usher,2023,,1,search,1.0,157065,The Fall of the House of Usher,2023,157065
+tv,439,Wilderness,English,Wilderness,2023,,1,search,1.0,204276,Wilderness,2023,204276 309934
+tv,437,Odrisshyo (2023),Bangla,Odrisshyo,2023,,1,search,1.0,234871,Odrisshyo,2023,234871
+tv,436,Surviving Summer,English,Surviving Summer,2022,,1,search,1.0,129141,Surviving Summer,2022,129141
+tv,435,Harlan Coben's Shelter,English,Harlan Coben's Shelter,2023,,1,search,1.0,210787,Harlan Coben's Shelter,2023,210787
+tv,434,Choona,Hindi,Choona,2023,,1,search,1.0,230418,Choona,2023,230418
+tv,433,Charlie Chopra & The Mystery Of Solang Valley,Hindi,Charlie Chopra & The Mystery Of Solang Valley,2023,,1,search,1.0,228782,Charlie Chopra & the Mystery of Solang Valley,2023,228782
+tv,430,Dear Child,English,Dear Child,2023,,1,search,1.0,229221,Dear Child,2023,229221
+tv,432,Yellowstone,English,Yellowstone,2018,,1,search,1.0,73586,Yellowstone,2018,73586 90650 194672
+tv,176,Sampurna,Kolkata,Sampurna,2022,,1,search,1.0,206976,Sampurna,2022,206976
+tv,428,Aakhri Sach,Hindi,Aakhri Sach,2023,,1,search,1.0,232442,Aakhri Sach,2023,232442
+tv,429,Lady Queen Gents Parlour (2023),Kolkata,Lady Queen Gents Parlour,2023,,1,search,1.0,235164,Lady Queen Gents Parlour,2023,235164
+tv,427,MY3,Hindi,MY3,2023,,1,search,0.975,197495,MY3,2023,197495
+tv,426,Kaala,Hindi,Kaala,2023,,1,search,1.0,233717,Kaala,2023,233717 235356 204541
+tv,425,Bambai Meri Jaan,Hindi,Bambai Meri Jaan,2023,,1,search,1.0,202237,Bambai Meri Jaan,2023,202237
+tv,424,Mr. Kolketa,Kolkata,Mr. Kolketa,2023,,1,search,1.0,234334,Mr. Kolketa,2023,234334
+tv,422,Leaked!,Hindi,Leaked!,2023,,1,search,1.0,233991,Leaked!,2023,233991
+tv,418,The Nandini Murder Case,Kolkata,The Nandini Murder Case,2023,,1,search,1.0,233320,The Nandini Murder Case,2023,233320
+tv,417,Kumudini Bhavan,Kolkata,Kumudini Bhavan,2023,,1,search,1.0,233024,Kumudini Bhavan,2023,233024
+tv,416,Guns & Gulaabs,Hindi,Guns & Gulaabs,2023,,1,search,1.0,156714,Guns & Gulaabs,2023,156714
+tv,415,The Kashmir Files: Unreported,Hindi,The Kashmir Files: Unreported,2023,,1,search,1.0,232137,The Kashmir Files: Unreported,2023,232137
+tv,414,Mathagam,Others,Mathagam,2023,,1,search,1.0,225824,Mathagam,2023,225824
+tv,413,Punorjonmo Directors Cut (2023),Bangla,Punorjonmo Directors Cut,2023,,1,search,0.95,325525,Punorjonmo (Director's Cut),2023,325525
+tv,412,Depp V Heard,English,Depp V Heard,2023,,1,search,1.0,227381,Depp V Heard,2023,227381
+tv,411,The Silent Sea,Others,The Silent Sea,2021,,1,search,1.0,96777,The Silent Sea,2021,96777
+tv,410,Sharey Showlo,Bangla,Sharey Showlo,2023,,1,search,1.0,231310,Sharey Showlo,2023,231310
+tv,409,Agochora,Bangla,Agochora,2023,,1,search,1.0,232386,Agochora,2023,232386
+tv,406,Ghosh Babu Retirement Plan,Kolkata,Ghosh Babu Retirement Plan,,,0,,0.0,,,,
+tv,404,Dayaa,Hindi,Dayaa,2023,,1,search,1.0,230930,Dayaa,2023,230930
+tv,403,Taali,Hindi,Taali,2023,,1,search,1.0,232281,Taali,2023,232281
+tv,402,The Jengaburu Curse,Hindi,The Jengaburu Curse,2023,,1,search,1.0,232133,The Jengaburu Curse,2023,232133
+tv,401,Commando,Hindi,Commando,2023,,1,search,1.0,231779,Commando,2023,231779 220351 338323
+tv,400,Kalo Sada Abchha,Kolkata,Kalo Sada Abchha,2023,,1,search,1.0,227691,Kalo Sada Abchha,2023,227691
+tv,399,Dhimaner Dinkaal,Kolkata,Dhimaner Dinkaal,2017,,1,search,1.0,85527,Dhimaner Dinkaal,2017,85527
+tv,398,Virus,Bangla,Virus,2023,,1,search,1.0,232216,Virus,2023,232216
+tv,396,The Hunt for Veerappan,Others,The Hunt for Veerappan,2023,,1,search,1.0,230716,The Hunt for Veerappan,2023,230716
+tv,397,Kingdom,Others,Kingdom,2019,,1,search,1.0,70593,Kingdom,2019,70593 114771 95133 197162 89108
+tv,395,Kaalkoot,Hindi,Kaalkoot,2023,,1,search,1.0,230483,Kaalkoot,2023,230483
+tv,394,Secret Invasion,English,Secret Invasion,2023,,1,search,1.0,114472,Secret Invasion,2023,114472
+tv,393,Sweet Home,Others,Sweet Home,2020,,1,search,1.0,96648,Sweet Home,2020,96648
+tv,392,The Walking Dead: Dead City,English,The Walking Dead: Dead City,2023,,1,search,1.0,194583,The Walking Dead: Dead City,2023,194583 257679
+tv,391,Fatal Seduction,English,Fatal Seduction,2023,,1,search,1.0,227975,Fatal Seduction,2023,227975
+tv,390,Ami Ki Tumi? (2023),Bangla,Ami Ki Tumi?,2023,,1,search,1.0,231424,Ami Ki Tumi?,2023,231424
+tv,389,Dugdugi,Kolkata,Dugdugi,2023,,1,search,1.0,231405,Dugdugi,2023,231405
+tv,386,"Kerala Crime Files: Shiju, Parayil Veedu, Neendakara",Hindi,"Kerala Crime Files: Shiju, Parayil Veedu, Neendakara",2023,,1,search,1.0,228658,Kerala Crime Files,2023,228658
+tv,385,Dead Pixels,Hindi,Dead Pixels,2023,,1,search,0.973,226542,Dead Pixels (IN),2023,226542
+tv,384,Adhura,Hindi,Adhura,2023,,1,search,1.0,201085,Adhura,2023,201085
+tv,383,The Night Manager,Hindi,The Night Manager,2023,,1,search,1.0,218953,The Night Manager,2023,218953
+tv,382,Infinity (Web Series - Binge),Bangla,Infinity,,,1,search,1.0,235261,Infinity,2020,235261 261214 207859 253537 301308
+tv,381,Pret Boys,Hindi,Pret Boys,2023,,1,search,1.0,229883,Pret Boys,2023,229883
+tv,380,Hulusthul (2023),Bangla,Hulusthul,2023,,0,,0.0,,,,
+tv,24,Gora,Kolkata,Gora,2022,,1,search,1.0,153871,Gora,2022,153871 139792 195916 212818
+tv,375,The Forest,English,The Forest,2017,,1,search,1.0,71967,The Forest,2017,71967 278597 80612
+tv,376,Little America,English,Little America,2020,,1,search,1.0,80336,Little America,2020,80336
+tv,374,Glamorous,English,Glamorous,2023,,1,search,1.0,205166,Glamorous,2023,205166
+tv,379,Catching Killers,English,Catching Killers,2021,,1,search,1.0,137003,Catching Killers,2021,137003
+tv,373,Delete,English,Delete,2023,,1,search,1.0,218994,Delete,2023,218994
+tv,372,Foundation,English,Foundation,2021,,1,search,1.0,93740,Foundation,2021,93740
+tv,377,Silo,English,Silo,2023,,1,search,1.0,125988,Silo,2023,125988 228726
+tv,371,The Essex Serpent,English,The Essex Serpent,2022,,1,search,1.0,108171,The Essex Serpent,2022,108171
+tv,370,High Desert,English,High Desert,2023,,1,search,1.0,116793,High Desert,2023,116793
+tv,369,Drops of God,English,Drops of God,2023,,1,search,1.0,218961,Drops of God,2023,218961
+tv,368,The Last Thing He Told Me,English,The Last Thing He Told Me,2023,,1,search,1.0,201289,The Last Thing He Told Me,2023,201289
+tv,366,Liaison,English,Liaison,2023,,1,search,1.0,128066,Liaison,2023,128066 215494 138455 229373 219476
+tv,365,Servant,English,Servant,2019,,1,search,1.0,88055,Servant,2019,88055 88240 95076 85935
+tv,364,Mercules,Bangla,Mercules,2023,,1,search,1.0,228872,Mercules,2023,228872
+tv,363,Mission Huntdown,Bangla,Mission Huntdown,2023,,1,search,1.0,229113,Mission Huntdown,2023,229113
+tv,362,BEEF,Others,BEEF,2023,,0,,0.68,,,,154385 320255 10679 210788 207503
+tv,361,FUBAR,English,FUBAR,2023,,1,search,1.0,221300,FUBAR,2023,221300
+tv,360,The Gryphon,English,The Gryphon,2023,,1,search,1.0,221871,The Gryphon,2023,221871
+tv,359,Kafas,Hindi,Kafas,2023,,1,search,1.0,229257,Kafas,2023,229257 222891
+tv,358,Abhishapto,Kolkata,Abhishapto,,,1,search,1.0,241085,Abhishapto,2023,241085
+tv,357,School of Lies,Hindi,School of Lies,2023,,1,search,1.0,227374,School of Lies,2023,227374
+tv,355,Highway Love,Hindi,Highway Love,2023,,1,search,1.0,228824,Highway Love,2023,228824
+tv,356,Jee Karda,Hindi,Jee Karda,2023,,1,search,1.0,227807,Jee Karda,2023,227807
+tv,316,Taj: Divided by Blood,Hindi,Taj: Divided by Blood,2023,,1,search,1.0,220977,Taj: Divided by Blood,2023,220977
+tv,353,Scoop,Hindi,Scoop,2023,,1,search,1.0,226531,Scoop,2023,226531
+tv,352,Badtameez Dil,Hindi,Badtameez Dil,2023,,1,search,1.0,228293,Badtameez Dil,2023,228293
+tv,351,The Kardashians,English,The Kardashians,2022,,1,search,1.0,154521,The Kardashians,2022,154521
+tv,86,Asur: Welcome to Your Dark Side [s2 Added],Hindi,Asur: Welcome to Your Dark Side,2020,,1,people,1.0,100911,Asur,2020,100911 308789
+tv,348,Dahaad,Hindi,Dahaad,2023,,1,search,1.0,201050,Dahaad,2023,201050
+tv,347,Shabash Feluda,Kolkata,Shabash Feluda,2023,,1,search,1.0,225882,Shabash Feluda,2023,225882
+tv,346,"Saas, Bahu Aur Flamingo (Multi Language)",Kolkata,"Saas, Bahu Aur Flamingo",2023,mul,1,search,1.0,224654,"Saas, Bahu Aur Flamingo",2023,224654
+tv,345,The Romantics,Hindi,The Romantics,2023,,1,search,1.0,219819,The Romantics,2023,219819
+tv,344,Indian Predator: The Diary of a Serial Killer,English,Indian Predator: The Diary of a Serial Killer,2022,,1,search,1.0,208130,Indian Predator: The Diary of a Serial Killer,2022,208130
+tv,343,DOM (Multi Language),Others,DOM,2021,mul,1,search,1.0,123377,DOM,2021,123377 106734 223368 310493 133195
+tv,342,Seven,Kolkata,Seven,2023,,1,search,1.0,222717,Seven,2023,222717 239486 169593 218843 200707
+tv,341,Jubilee,Hindi,Jubilee,2023,,1,search,1.0,222922,Jubilee,2023,222922
+tv,340,Tooth Pari: When Love Bites,Hindi,Tooth Pari: When Love Bites,2023,,1,search,1.0,224333,Tooth Pari: When Love Bites,2023,224333
+tv,338,Star Wars: Young Jedi Adventures (Shorts),English,Star Wars: Young Jedi Adventures,2023,,1,search,1.0,202998,Star Wars: Young Jedi Adventures,2023,202998
+tv,337,Class of '07,English,Class of '07,2023,,1,search,1.0,207374,Class of '07,2023,207374
+tv,339,The Nurse,English,The Nurse,2023,,1,search,1.0,221802,The Nurse,2023,221802 273087
+tv,336,Hotel Relax (2023),Bangla,Hotel Relax,2023,,1,search,1.0,225195,Hotel Relax,2023,225195
+tv,335,Jaatishawr,Kolkata,Jaatishawr,2023,,1,search,1.0,224963,Jaatishawr,2023,224963
+tv,334,Myself Allen Swapan (2023),Bangla,Myself Allen Swapan,2023,,1,search,1.0,219324,Myself Allen Swapan,2023,219324
+tv,10,Mohanagar [S2 added],Bangla,Mohanagar,2021,,1,search,1.0,128073,Mohanagar,2021,128073
+tv,333,Byomkesh O Pinjrapol,Kolkata,Byomkesh O Pinjrapol,,,0,,0.646,,,,309696 75964 215349 301477 62707
+tv,332,United Kacche,Hindi,United Kacche,2023,,1,search,1.0,223253,United Kacche,2023,223253
+tv,331,The Night Agent,English,The Night Agent,2023,,1,search,1.0,129552,The Night Agent,2023,129552
+tv,330,Emergency: NYC,English,Emergency: NYC,2023,,1,search,1.0,221522,Emergency: NYC,2023,221522
+tv,329,Unseen,English,Unseen,2023,,1,search,1.0,220932,Unseen,2023,220932
+tv,328,Wellmania,English,Wellmania,2023,,1,search,1.0,195841,Wellmania,2023,195841
+tv,327,Unstable,English,Unstable,2023,,1,search,1.0,219788,Unstable,2023,219788
+tv,326,Dupur Thakurpo,Kolkata,Dupur Thakurpo,2017,,1,search,1.0,74564,Dupur Thakurpo,2017,74564
+tv,323,Pop Kaun,Hindi,Pop Kaun,2023,,1,search,1.0,222231,Pop Kaun?,2023,222231
+tv,322,Jehanabad - Of Love & War,Hindi,Jehanabad - Of Love & War,2023,,1,search,1.0,219541,Jehanabad Of Love & War,2023,219541
+tv,321,Class,Hindi,Class,2023,,1,search,1.0,211116,Class,2023,211116 220842 198090 240828 127948
+tv,297,Jhansi,Hindi,Jhansi,2022,,1,search,1.0,212259,Jhansi,2022,212259
+tv,320,Over Trump (2023),Bangla,Over Trump,2023,,1,people,1.0,222399,Overtrump,2023,222399
+tv,319,Kamini,Kolkata,Kamini,2019,,1,search,1.0,94485,Kamini,2019,94485
+tv,317,Anger Tales,Hindi,Anger Tales,2023,,1,search,1.0,218025,Anger Tales,2023,218025
+tv,318,"Happy Family, Conditions Apply",Hindi,"Happy Family, Conditions Apply",2023,,1,search,1.0,221566,"Happy Family, Conditions Apply",2023,221566
+tv,315,Indubala Bhaater Hotel,Kolkata,Indubala Bhaater Hotel,2023,,1,search,1.0,221837,Indubala Bhaater Hotel,2023,221837
+tv,312,MH370: The Plane That Disappeared,English,MH370: The Plane That Disappeared,2023,,1,search,1.0,220499,MH370: The Plane That Disappeared,2023,220499
+tv,313,The Glory,Others,The Glory,2022,,1,search,1.0,136283,The Glory,2022,136283 310857 93879 229123
+tv,311,Buker Moddhye Agun,Bangla,Buker Moddhye Agun,2023,,1,search,1.0,218763,Buker Moddhye Agun,2023,218763
+tv,310,Internsheep,Bangla,Internsheep,2023,,1,search,1.0,221047,Internsheep,2023,221047
+tv,309,Dakghor,Kolkata,Dakghor,2023,,1,search,1.0,220772,Dakghor,2023,220772
+tv,308,Shwetkali,Kolkata,Shwetkali,2023,,1,search,1.0,221107,Shwetkali,2023,221107
+tv,307,Ragnarok,English,Ragnarok,2020,,1,search,1.0,91557,Ragnarok,2020,91557
+tv,304,Farzi (2023),Hindi,Farzi,2023,,1,search,1.0,132117,Farzi,2023,132117
+tv,303,La Brea,English,La Brea,2021,,1,search,1.0,128839,La Brea,2021,128839 132158
+tv,302,Roktokorobi,Kolkata,Roktokorobi,2023,,1,search,1.0,219700,Roktokorobi,2023,219700
+tv,300,The Silence,Bangla,The Silence,,,1,search,1.0,218807,The Silence,2023,218807 33267 153459 59857 65966
+tv,299,Musibot Reloaded (2023),Bangla,Musibot Reloaded,2023,,0,,0.0,,,,
+tv,298,Olokkhis In Goa,Kolkata,Olokkhis In Goa,2023,,1,search,0.95,218834,Olokkhis In Goa,2023,218834
+tv,296,Bridgerton,English,Bridgerton,2020,,1,search,1.0,91239,Bridgerton,2020,91239
+tv,295,Harry & Meghan,English,Harry & Meghan,2022,,1,search,1.0,215492,Harry & Meghan,2022,215492 254387
+tv,294,That '90s Show,English,That '90s Show,2023,,1,search,1.0,135959,That '90s Show,2023,135959
+tv,292,Inventing Anna,English,Inventing Anna,2022,,1,search,1.0,95665,Inventing Anna,2022,95665
+tv,122,Indu,Kolkata,Indu,2021,,1,search,0.953,135152,Indu,2021,135152 136601 118754 135832 119914
+tv,291,Trial By Fire,Hindi,Trial By Fire,2023,,1,search,1.0,217699,Trial by Fire,2023,217699
+tv,290,Mayor of Kingstown,English,Mayor of Kingstown,2021,,1,search,1.0,97951,Mayor of Kingstown,2021,97951
+tv,289,The Rig,English,The Rig,2023,,1,search,1.0,112581,The Rig,2023,112581 235592 222541 218977 238091
+tv,288,The Test,English,The Test,2020,,1,search,1.0,95837,The Test,2020,95837 103495 118082
+tv,287,Tulsa King,English,Tulsa King,2022,,1,search,1.0,153312,Tulsa King,2022,153312
+tv,286,Willow,English,Willow,2022,,1,search,1.0,111837,Willow,2022,111837
+tv,285,Ginny & Georgia,English,Ginny & Georgia,2021,,1,search,1.0,117581,Ginny & Georgia,2021,117581
+tv,223,Hunters,English,Hunters,2020,,1,search,1.0,79622,Hunters,2020,79622 105881 123435 137071 134378
+tv,284,Kabadi,Bangla,Kabadi,,,1,search,1.0,218046,Kabadi,2023,218046
+tv,283,Kathmandu Connection,Hindi,Kathmandu Connection,2021,,1,search,1.0,123999,Kathmandu Connection,2021,123999
+tv,282,Country Mafia,Hindi,Country Mafia,2022,,1,search,1.0,214654,Country Mafia,2022,214654
+tv,281,Physics Wallah,Hindi,Physics Wallah,2022,,1,search,1.0,216268,Physics Wallah,2022,216268
+tv,280,Guti,Bangla,Guti,2023,,1,search,1.0,217103,Guti,2023,217103
+tv,279,Shikarpur,Kolkata,Shikarpur,,,1,search,1.0,217731,Shikarpur,2023,217731
+tv,278,Aar Ya Paar (bangla-hindi),Others,Aar Ya Paar,2022,bn+hi,1,search,1.0,217271,Aar Ya Paar,2022,217271
+tv,276,Story of Things (Hindi),Others,Story of Things,2023,hi,1,search,1.0,217736,Story of Things,2023,217736
+tv,275,Criminal Justice (2019),Hindi,Criminal Justice,2019,,1,search,1.0,88177,Criminal Justice,2019,88177
+tv,274,Mukhbir: The Story of a Spy,Hindi,Mukhbir: The Story of a Spy,2022,,1,search,1.0,213636,Mukhbir: The Story of a Spy,2022,213636
+tv,273,The Witcher: Blood Origin,English,The Witcher: Blood Origin,2022,,1,search,1.0,106541,The Witcher: Blood Origin,2022,106541
+tv,272,Treason,English,Treason,2022,,1,search,1.0,157080,Treason,2022,157080 117880
+tv,271,The Teacher,English,The Teacher,2022,,1,search,1.0,156085,The Teacher,2022,156085 247824 228921 11493 92675
+tv,270,Reginald the Vampire,English,Reginald the Vampire,2022,,1,search,1.0,155437,Reginald the Vampire,2022,155437
+tv,269,Pitchers,Hindi,Pitchers,2015,,1,search,0.981,63180,TVF Pitchers,2015,63180
+tv,268,The Bad Guy,English,The Bad Guy,2022,,1,search,1.0,158050,The Bad Guy,2022,158050
+tv,265,Dahan: Raakan Ka Rahasya,Hindi,Dahan: Raakan Ka Rahasya,2022,,1,search,1.0,210067,Dahan: Raakan Ka Rahasya,2022,210067 307267
+tv,267,Dharavi Bank,Hindi,Dharavi Bank,2022,,1,search,1.0,214530,Dharavi Bank,2022,214530
+tv,264,The Recruit,English,The Recruit,2022,,1,search,1.0,210916,The Recruit,2022,210916 209482
+tv,263,Chucky,English,Chucky,2021,,1,search,1.0,90462,Chucky,2021,90462
+tv,262,Young Rock,English,Young Rock,2021,,1,search,1.0,97754,Young Rock,2021,97754
+tv,261,Sonic Prime,English,Sonic Prime,2022,,1,search,1.0,115577,Sonic Prime,2022,115577
+tv,260,I Hate Suzie,English,I Hate Suzie,2020,,1,search,1.0,92628,I Hate Suzie,2020,92628
+tv,258,Dragon Age: Absolution,English,Dragon Age: Absolution,2022,,1,search,1.0,203805,Dragon Age: Absolution,2022,203805
+tv,257,The Sex Lives of College Girls,English,The Sex Lives of College Girls,2021,,1,search,1.0,134373,The Sex Lives of College Girls,2021,134373
+tv,256,His Dark Materials,English,His Dark Materials,2019,,1,search,1.0,68507,His Dark Materials,2019,68507
+tv,255,Ke? (2022),Bangla,Ke?,2022,,1,search,1.0,216776,Ke?,2022,216776 135655 216405 214088 210232
+tv,181,Karagar (s1-s2),Bangla,Karagar,2022,,1,search,1.0,207305,Karagar,2022,207305
+tv,254,Bouma Detective,Kolkata,Bouma Detective,2017,,1,search,1.0,87375,Bouma Detective,2017,87375
+tv,253,Faadu,Hindi,Faadu,2022,,1,search,1.0,216030,Faadu,2022,216030
+tv,252,The Holiday,Hindi,The Holiday,2019,,1,search,1.0,102623,The Holiday,2019,102623 96409
+tv,250,Star Wars: Andor,English,Star Wars: Andor,2022,,1,search,1.0,83867,Andor,2022,83867
+tv,206,Gangs of London,English,Gangs of London,2020,,1,search,1.0,85021,Gangs of London,2020,85021
+tv,249,Money Heist: Korea - Joint Economic Area,Others,Money Heist: Korea - Joint Economic Area,2022,,1,search,1.0,112836,Money Heist: Korea - Joint Economic Area,2022,112836
+tv,248,Campus Diaries,Hindi,Campus Diaries,2022,,1,search,1.0,155056,Campus Diaries,2022,155056
+tv,247,Black Widows,Hindi,Black Widows,2020,,1,search,1.0,114766,Black Widows,2020,114766
+tv,246,CAT,Hindi,CAT,2022,,1,search,1.0,158345,CAT,2022,158345 219503 211758 320543 315019
+tv,245,The Longest Night,English,The Longest Night,2022,,1,search,1.0,201331,The Longest Night,2022,201331
+tv,244,Manifest,English,Manifest,2018,,1,search,1.0,79696,Manifest,2018,79696
+tv,242,The Bengal Scam: Bima Kando,Kolkata,The Bengal Scam: Bima Kando,2022,,1,search,1.0,214233,The Bengal Scam: Bima Kando,2022,214233
+tv,241,Do Not Disturb,Kolkata,Do Not Disturb,2018,,1,search,1.0,85057,Do Not Disturb,2018,85057
+tv,240,Inspector Nalinikanta,Kolkata,Inspector Nalinikanta,,,1,search,0.95,216558,Inspector Nalinikanta,2022,216558
+tv,239,Hostel Days,Kolkata,Hostel Days,,,1,search,1.0,215048,Hostel Days,2022,215048 230505
+tv,238,Khakee: The Bihar Chapter,Hindi,Khakee: The Bihar Chapter,2022,,1,search,1.0,213635,Khakee: The Bihar Chapter,2022,213635
+tv,236,1899,English,1899,2022,,1,search,1.0,90669,1899,2022,90669
+tv,235,I Am Not a Robot,Others,I Am Not a Robot,2017,,1,search,1.0,74682,I Am Not a Robot,2017,74682
+tv,234,Grand Hotel,English,Grand Hotel,2019,,1,search,1.0,82092,Grand Hotel,2019,82092 96283
+tv,233,Bodh,Bangla,Bodh,2022,,1,search,1.0,210669,Bodh,2022,210669 211136 278813
+tv,232,Four More Shots Please!,Hindi,Four More Shots Please!,2019,,1,search,1.0,86165,Four More Shots Please!,2019,86165
+tv,231,Bed Stories,Hindi,Bed Stories,,,0,,0.0,,,,
+tv,230,Under the Banner of Heaven,English,Under the Banner of Heaven,2022,,1,search,1.0,128095,Under the Banner of Heaven,2022,128095
+tv,229,The Outsider,English,The Outsider,2020,,1,search,1.0,84661,The Outsider,2020,84661 105646 238115
+tv,227,Space Force,English,Space Force,2020,,1,search,1.0,85922,Space Force,2020,85922
+tv,226,Reservation Dogs,English,Reservation Dogs,2021,,1,search,1.0,95215,Reservation Dogs,2021,95215
+tv,225,Ramy,Others,Ramy,2019,,1,search,1.0,87382,Ramy,2019,87382 96034
+tv,224,Pretty Little Liars: Original Sin,English,Pretty Little Liars: Original Sin,2022,,1,search,1.0,110531,Pretty Little Liars: Original Sin,2022,110531
+tv,222,Conversations with Friends,English,Conversations with Friends,2022,,1,search,1.0,99747,Conversations with Friends,2022,99747
+tv,221,Brave New World,English,Brave New World,2020,,1,search,1.0,93289,Brave New World,2020,93289
+tv,220,Big Little Lies,English,Big Little Lies,2017,,1,search,1.0,66292,Big Little Lies,2017,66292
+tv,219,Under the Banner of Heaven,English,Under the Banner of Heaven,2022,,1,search,1.0,128095,Under the Banner of Heaven,2022,128095
+tv,218,War of the Worlds,English,War of the Worlds,2019,,1,search,1.0,86374,War of the Worlds,2019,86374 83981 95224
+tv,216,Yellowjackets,English,Yellowjackets,2021,,1,search,1.0,117488,Yellowjackets,2021,117488
+tv,215,How I Met Your Father,English,How I Met Your Father,2022,,1,search,1.0,124010,How I Met Your Father,2022,124010
+tv,214,Most Dangerous Game,English,Most Dangerous Game,2020,,1,search,1.0,90795,Most Dangerous Game,2020,90795
+tv,213,Bad Sisters,English,Bad Sisters,2022,,1,search,1.0,199318,Bad Sisters,2022,199318
+tv,212,Perry Mason,English,Perry Mason,2020,,1,search,1.0,85853,Perry Mason,2020,85853
+tv,211,Dan Brown's The Lost Symbol,English,Dan Brown's The Lost Symbol,2021,,1,search,1.0,120452,Dan Brown's The Lost Symbol,2021,120452
+tv,210,Good Bad Girl,Hindi,Good Bad Girl,2022,,1,search,1.0,209730,Good Bad Girl,2022,209730
+tv,209,The Watcher,English,The Watcher,2022,,1,search,1.0,210232,The Watcher,2022,210232 228398 221893
+tv,208,Bad Boy Billionaires: India,Others,Bad Boy Billionaires: India,2020,,1,search,1.0,111086,Bad Boy Billionaires: India,2020,111086
+tv,205,Abominable and the Invisible City,English,Abominable and the Invisible City,2022,,1,search,1.0,157433,Abominable and the Invisible City,2022,157433
+tv,203,Dahmer – Monster: The Jeffrey Dahmer Story,English,Dahmer - Monster: The Jeffrey Dahmer Story,2022,,1,search,1.0,113988,DAHMER - Monster: The Jeffrey Dahmer Story,2022,113988
+tv,202,Jupiter's Legacy,English,Jupiter's Legacy,2021,,1,search,1.0,93484,Jupiter's Legacy,2021,93484
+tv,201,FBI: International,English,FBI: International,2021,,1,search,1.0,121658,FBI: International,2021,121658
+tv,200,Gandii Baat,Others,Gandii Baat,2018,,1,search,1.0,79273,Gandii Baat,2018,79273
+tv,199,Jodi Ami Beche Firi,Bangla,Jodi Ami Beche Firi,,,1,search,1.0,211321,Jodi Ami Beche Firi,2022,211321
+tv,198,Dark Web,Kolkata,Dark Web,2018,,1,search,1.0,87325,Dark Web,2018,87325
+tv,197,Bodhon,Kolkata,Bodhon,2022,,1,search,1.0,211136,Bodhon,2022,211136
+tv,196,The Nightwatchman,Kolkata,The Nightwatchman,2019,,1,search,1.0,96132,The Nightwatchman,2019,96132
+tv,195,Mahalaya: Singhabahini Trinayani (zee5),Kolkata,Mahalaya: Singhabahini Trinayani,2022,,0,,0.0,,,,
+tv,194,Bou Keno Psycho,Kolkata,Bou Keno Psycho,2029,,1,search,0.85,87021,Bou Keno Psycho,2019,87021
+tv,193,She-Hulk: Attorney at Law,English,She-Hulk: Attorney at Law,2022,,1,search,1.0,92783,She-Hulk: Attorney at Law,2022,92783
+tv,192,Rise of Empires: Ottoman,English,Rise of Empires: Ottoman,2020,,1,search,1.0,96481,Rise of Empires: Ottoman,2020,96481
+tv,191,Murder By The Sea,Kolkata,Murder By The Sea,2022,,1,search,1.0,207909,Murder By The Sea,2022,207909
+tv,190,Makal 2022,Bangla,Makal,2022,,0,,0.37,,,,277806 286255
+tv,189,Bhagar,Kolkata,Bhagar,,,1,search,0.853,209329,Bhagar,2022,209329
+tv,188,Yakamoz S-245 (TURKISH),Others,Yakamoz S-245,2022,tr,1,search,1.0,195930,Yakamoz S-245,2022,195930
+tv,187,The.Old.Man,English,The Old Man,2022,,1,search,1.0,111800,The Old Man,2022,111800
+tv,186,Better Call Saul,English,Better Call Saul,2015,,1,search,1.0,60059,Better Call Saul,2015,60059
+tv,185,Fate: The Winx Saga,English,Fate: The Winx Saga,2021,,1,search,1.0,97175,Fate: The Winx Saga,2021,97175
+tv,184,Six (2022),Bangla,Six,2022,,1,search,1.0,209344,Six,2022,209344 210200 214332 217199 209383
+tv,180,I Am Groot,English,I Am Groot,2022,,1,search,0.928,232125,I Am Groot,2022,232125
+tv,179,Locke & Key,English,Locke & Key,2020,,1,search,1.0,86423,Locke & Key,2020,86423
+tv,178,Ashare Golpo,Bangla,Ashare Golpo,,,1,search,1.0,204286,Ashare Golpo,2022,204286
+tv,177,Garden Game,Bangla,Garden Game,,,1,search,1.0,132377,Garden Game,2019,132377
+tv,175,Feludar Goyendagiri,Kolkata,Feludar Goyendagiri,2022,,1,search,0.955,203531,Feludar Goyendagiri,2022,203531
+tv,174,Ms. Marvel,English,Ms. Marvel,2022,,1,search,1.0,92782,Ms. Marvel,2022,92782
+tv,173,Kung Fu Panda: The Dragon Knight,English,Kung Fu Panda: The Dragon Knight,2022,,1,search,1.0,129959,Kung Fu Panda: The Dragon Knight,2022,129959
+tv,172,Syndicate (2022),Bangla,Syndicate,2022,,1,search,1.0,205845,Syndicate,2022,205845 194744
+tv,171,Kaiser,Bangla,Kaiser,2022,,1,search,1.0,204740,Kaiser,2022,204740 131488 205426
+tv,170,Encrypted (2022),Kolkata,Encrypted,2022,,1,search,0.955,210204,Encrypted,2022,210204
+tv,169,Miya Biwi Aur Murder,Hindi,Miya Biwi Aur Murder,2022,,1,search,1.0,205147,Miya Biwi Aur Murder,2022,205147
+tv,84,Escaype Live,Hindi,Escaype Live,2022,,1,search,1.0,200822,Escaype Live,2022,200822
+tv,168,Man Vs Bee,English,Man Vs Bee,2022,,1,search,1.0,197588,Man vs Bee,2022,197588
+tv,118,Hello!,Kolkata,Hello!,2017,,1,search,1.0,79799,Hello!,2017,79799 311455 259894 129004 72218
+tv,167,Johnny vs Amber,English,Johnny vs Amber,2021,,1,search,1.0,153170,Johnny vs Amber,2021,153170
+tv,166,Obi-Wan Kenobi,English,Obi-Wan Kenobi,2022,,1,search,1.0,92830,Obi-Wan Kenobi,2022,92830
+tv,145,She,Hindi,She,2020,,1,search,1.0,100729,She,2020,100729 221778 272084 100901 113751
+tv,165,Code M,Hindi,Code M,2020,,1,search,1.0,97944,Code M,2020,97944 104148
+tv,163,Leonardo,English,Leonardo,2021,,1,search,1.0,96230,Leonardo,2021,96230
+tv,162,Chapelwaite,English,Chapelwaite,2021,,1,search,1.0,126118,Chapelwaite,2021,126118
+tv,161,Refugee,Bangla,Refugee,2022,,1,search,1.0,203530,Refugee,2022,203530 158279
+tv,160,Break Up Story,Kolkata,Break Up Story,,,1,search,1.0,106578,Break Up Story,2020,106578
+tv,159,Karenjit Kaur: The Untold Story of Sunny Leone,Hindi,Karenjit Kaur: The Untold Story of Sunny Leone,2018,,1,search,1.0,80579,Karenjit Kaur: The Untold Story of Sunny Leone,2018,80579
+tv,158,Baarish,Hindi,Baarish,2019,,1,search,1.0,88959,Baarish,2019,88959
+tv,157,Kaafir,Hindi,Kaafir,2019,,1,search,1.0,90312,Kaafir,2019,90312
+tv,156,A Simple Murder,Hindi,A Simple Murder,2020,,1,search,1.0,113423,A Simple Murder,2020,113423
+tv,155,JL50,Hindi,JL50,2020,,1,search,1.0,108681,JL50,2020,108681
+tv,154,Ray,Hindi,Ray,2021,,1,search,1.0,126829,Ray,2021,126829 201693 118610 147047 156539
+tv,152,Avrodh: The Siege Within,Hindi,Avrodh: The Siege Within,2020,,1,search,1.0,106581,Avrodh: The Siege Within,2020,106581
+tv,150,Nirmal Pathak Ki Ghar Wapsi,Hindi,Nirmal Pathak Ki Ghar Wapsi,2022,,1,search,1.0,202870,Nirmal Pathak Ki Ghar Wapsi,2022,202870
+tv,148,Little Things,Hindi,Little Things,2016,,1,search,1.0,82862,Little Things,2016,82862
+tv,147,Mumbai Diaries 26/11,Hindi,Mumbai Diaries 26/11,2021,,1,search,1.0,115466,Mumbai Diaries,2021,115466
+tv,146,Pushpavalli,Hindi,Pushpavalli,2017,,1,search,0.98,76167,Pushpavalli,2017,76167
+tv,144,A Suitable Boy,Hindi,A Suitable Boy,2020,,1,search,1.0,105883,A Suitable Boy,2020,105883
+tv,143,Candy (2021),Hindi,Candy,2021,,1,search,1.0,133028,Candy,2021,133028 131140 116317 154124
+tv,142,Apharan,Hindi,Apharan,2018,,1,search,1.0,84962,Apharan,2018,84962
+tv,141,Aadha Ishq (2022),Hindi,Aadha Ishq,2022,,1,search,1.0,201786,Aadha Ishq,2022,201786
+tv,140,See,English,See,2019,,1,search,1.0,80752,See,2019,80752 88547 93057 81355 123761
+tv,139,The Handmaid's Tale,English,The Handmaid's Tale,2017,,1,search,1.0,69478,The Handmaid's Tale,2017,69478
+tv,138,The Mandalorian,English,The Mandalorian,2019,,1,search,1.0,82856,The Mandalorian,2019,82856
+tv,137,Westworld,English,Westworld,2016,,1,search,1.0,63247,Westworld,2016,63247
+tv,136,The X-Files,English,The X-Files,1993,,1,search,1.0,4087,The X-Files,1993,4087
+tv,135,Bhalobashar Shohor (2019),Kolkata,Bhalobashar Shohor,2019,,0,,0.0,,,,
+tv,134,Sharate Aaj,Kolkata,Sharate Aaj,2019,,1,search,1.0,87244,Sharate Aaj,2019,87244
+tv,133,Charitraheen,Kolkata,Charitraheen,2018,,1,search,1.0,83617,Charitraheen,2018,83617
+tv,132,Lalbazaar,Kolkata,Lalbazaar,2020,,1,search,1.0,105022,Lalbazaar,2020,105022
+tv,130,Case Jaundice,Kolkata,Case Jaundice,2020,,1,search,1.0,103538,Case Jaundice,2020,103538
+tv,131,Kaali,Kolkata,Kaali,2018,,1,search,1.0,84831,Kaali,2018,84831 33936 312097 212253 131687
+tv,129,Chupkotha 2,Kolkata,Chupkotha 2,2019,,1,people,1.0,89476,Hushhh,2019,89476
+tv,128,Mindhunter,English,Mindhunter,2017,,1,search,1.0,67744,MINDHUNTER,2017,67744
+tv,127,Mismatch,Kolkata,Mismatch,2018,,1,search,1.0,84832,Mismatch,2018,84832
+tv,126,Rahasya Romancha Series,Kolkata,Rahasya Romancha Series,2019,,1,search,1.0,92658,Rahasya Romancha Series,2019,92658
+tv,125,Murder in the Hills,Kolkata,Murder in the Hills,2021,,1,search,1.0,129766,Murder in the Hills,2021,129766
+tv,124,Holy Faak,Kolkata,Holy Faak,2017,,1,search,1.0,84828,Holy Faak,2017,84828
+tv,123,Six,Kolkata,Six,2018,,1,search,1.0,84847,Six,2018,84847 27540 81582 224895 225136
+tv,121,Next 2021,Kolkata,Next,2021,,1,search,1.0,227541,Next,2021,227541 89571 195203 126826 127571
+tv,120,Byadh,Kolkata,Byadh,2022,,1,search,1.0,156886,Byadh,2022,156886
+tv,96,Byomkesh,Kolkata,Byomkesh,2017,,1,search,1.0,75964,Byomkesh,2017,75964
+tv,119,Japani Toy,Kolkata,Japani Toy,2018,,1,search,1.0,84830,Japani Toy,2018,84830 84878
+tv,117,13 Reasons Why,English,13 Reasons Why,2017,,1,search,1.0,66788,13 Reasons Why,2017,66788 80865
+tv,116,Dark,English,Dark,2017,,1,search,1.0,70523,Dark,2017,70523 80078 71342 74570 75140
+tv,115,Ozark,English,Ozark,2017,,1,search,1.0,69740,Ozark,2017,69740
+tv,114,Sex Education,English,Sex Education,2019,,1,search,1.0,81356,Sex Education,2019,81356 216042
+tv,112,Sundarbaner Vidyasagar,Kolkata,Sundarbaner Vidyasagar,2022,,1,search,1.0,194549,Sundarbaner Vidyasagar,2022,194549
+tv,111,Sacred Games,Hindi,Sacred Games,2018,,1,search,1.0,79352,Sacred Games,2018,79352
+tv,110,Tandav,Hindi,Tandav,2021,,1,search,1.0,114796,Tandav,2021,114796
+tv,109,Halo,English,Halo,2022,,1,search,1.0,52814,Halo,2022,52814 213551 99966 212633 203741
+tv,108,Marvel's The Punisher,English,Marvel's The Punisher,2017,,1,search,1.0,67178,Marvel's The Punisher,2017,67178
+tv,106,Marvel's Daredevil,English,Marvel's Daredevil,2015,,1,search,1.0,61889,Marvel's Daredevil,2015,61889
+tv,107,Lucifer,English,Lucifer,2016,,1,search,1.0,63174,Lucifer,2016,63174
+tv,104,Band of Brothers,English,Band of Brothers,2001,,1,search,1.0,4613,Band of Brothers,2001,4613
+tv,103,Wisting,English,Wisting,2019,,1,search,1.0,88358,Wisting,2019,88358
+tv,102,The Vampire Diaries,English,The Vampire Diaries,2009,,1,search,1.0,18165,The Vampire Diaries,2009,18165 312258
+tv,101,The Walking Dead,English,The Walking Dead,2010,,1,search,1.0,1402,The Walking Dead,2010,1402
+tv,99,The Last Ship,English,The Last Ship,2014,,1,search,1.0,60802,The Last Ship,2014,60802
+tv,98,Feluda Pherot,Kolkata,Feluda Pherot,2020,,1,search,1.0,115260,Feluda Pherot - Chhinnomostar Obhishap,2020,115260
+tv,97,Tansener Tanpura,Kolkata,Tansener Tanpura,2020,,1,search,1.0,105271,Tansener Tanpura,2020,105271
+tv,95,House of Secrets: The Burari Deaths,Hindi,House of Secrets: The Burari Deaths,2021,,1,search,1.0,133359,House of Secrets: The Burari Deaths,2021,133359
+tv,94,Hostages,Hindi,Hostages,2019,,1,search,1.0,89865,Hostages,2019,89865
+tv,92,Scam 1992 - The Harshad Mehta Story,Hindi,Scam 1992 - The Harshad Mehta Story,2020,,1,search,1.0,111188,Scam 1992: The Harshad Mehta Story,2020,111188
+tv,90,Hostel Daze,Hindi,Hostel Daze,2019,,1,search,1.0,96421,Hostel Daze,2019,96421
+tv,88,Aranyak,Hindi,Aranyak,2021,,1,search,1.0,128217,Aranyak,2021,128217
+tv,83,Sherlock,English,Sherlock,2010,,1,search,1.0,19885,Sherlock,2010,19885
+tv,80,Prison Break,English,Prison Break,2005,,1,search,1.0,2288,Prison Break,2005,2288
+tv,79,Breaking Bad,English,Breaking Bad,2008,,1,search,1.0,1396,Breaking Bad,2008,1396
+tv,78,Dexter,English,Dexter,2006,,1,search,1.0,1405,Dexter,2006,1405
+tv,74,Unoloukik,Bangla,Unoloukik,2021,,1,search,1.0,129012,Unoloukik,2021,129012
+tv,73,Mahabharat Murders,Kolkata,Mahabharat Murders,,,1,search,1.0,201865,Mahabharat Murders,2022,201865
+tv,72,Pochish (2021),Bangla,Pochish,2021,,1,search,1.0,130836,Pochish,2021,130836
+tv,71,Shodor Ghater Tiger (2020),Bangla,Shodor Ghater Tiger,2020,,1,search,0.953,203778,Shodor Ghater Tiger,2020,203778
+tv,70,Mukhyamantri,Kolkata,Mukhyamantri,2022,,1,search,1.0,158223,Mukhyamantri,2022,158223
+tv,69,Katakuti (2022),Kolkata,Katakuti,2022,,1,search,0.853,216577,Katakuti,2022,216577
+tv,68,Ekattor 2020 Hoichoi,Bangla,Ekattor,2020,,1,search,1.0,101020,Ekattor,2020,101020
+tv,67,Isaac Liton (2022) Binge,Bangla,Isaac Liton,2022,,1,search,1.0,203732,Isaac Liton,2022,203732
+tv,66,Ghur Ghur Ghurni With Shehwar & Maria (2022),Bangla,Ghur Ghur Ghurni With Shehwar & Maria,2022,,0,,0.0,,,,
+tv,65,Dour 2022 (Hoichoi),Bangla,Dour,2022,,1,search,0.95,201135,Dour,2022,201135 213324 123249 157383 200990
+tv,64,Dial 100 (Zee5),Hindi,Dial 100,,,0,,0.52,,,,39579 281153 7312 58444 12771
+tv,62,Abhay (Zee5),Hindi,Abhay,2019,,1,search,1.0,87324,Abhay,2019,87324
+tv,61,Srikanto,Kolkata,Srikanto,,,1,search,1.0,196996,Srikanto,2022,196996
+tv,60,Mai: A Mother's Rage,Hindi,Mai: A Mother's Rage,2022,,1,search,1.0,195900,Mai: A Mother's Rage,2022,195900
+tv,59,Bonyo Premer Golpo,Kolkata,Bonyo Premer Golpo,,,1,search,1.0,98452,Bonyo Premer Golpo,2020,98452
+tv,58,Bagh Bondi Shingho Bondi (2022),Bangla,Bagh Bondi Shingho Bondi,2022,,0,,0.216,,,,196115
+tv,42,Bachelor Point,Bangla,Bachelor Point,2018,,1,search,1.0,158036,Bachelor Point,2018,158036
+tv,55,Sabrina,Bangla,Sabrina,,,1,search,1.0,195746,Sabrina,2022,195746 16561 733 46432 92616
+tv,54,Teerondaj,Bangla,Teerondaj,,,1,search,1.0,195857,Teerondaj,2022,195857
+tv,53,Shikol,Bangla,Shikol,,,1,search,1.0,130758,Shikol,2020,130758
+tv,51,Tiktiki,Kolkata,Tiktiki,2022,,1,search,1.0,194863,Tiktiki,2022,194863
+tv,52,Nikhoj,Bangla,Nikhoj,2022,,1,search,1.0,195447,Nikhoj,2022,195447
+tv,50,Uttoron,Kolkata,Uttoron,2022,,1,search,1.0,155774,Uttoron,2022,155774
+tv,48,Bou Diaries 2021,Bangla,Bou Diaries,2021,,0,,0.0,,,,249078
+tv,47,Borof Koler Golpo,Bangla,Borof Koler Golpo,2021,,1,search,1.0,125721,Borof Koler Golpo,2021,125721
+tv,46,Money Honey,Bangla,Money Honey,2019,,1,search,1.0,91653,Money Honey,2019,91653
+tv,45,2 Mad Men,Bangla,2 Mad Men,,,1,search,0.85,130684,2 Mad Men,2021,130684
+tv,44,Sultan Suleiman (Bangla Dubbing),Others,Sultan Suleiman,2011,bn,1,search,1.0,34899,Magnificent Century,2011,34899
+tv,43,Chernobyl (2019),English,Chernobyl,2019,,1,search,1.0,87108,Chernobyl,2019,87108
+tv,41,Indubala,Bangla,Indubala,,,1,search,1.0,116158,Indubala,2019,116158 221837
+tv,40,Money Heist (Hindi+En),English,Money Heist,2017,hi+en,1,search,1.0,71446,Money Heist,2017,71446
+tv,39,Love Is Blind,English,Love Is Blind,2020,,1,search,1.0,99353,Love Is Blind,2020,99353 213981
+tv,38,Sexify,English,Sexify,2021,,1,search,1.0,100226,Sexify,2021,100226
+tv,37,Pieces of Her,English,Pieces of Her,2022,,1,search,1.0,99002,PIECES OF HER,2022,99002
+tv,36,Midnight at the Pera Palace,English,Midnight at the Pera Palace,2022,,1,search,1.0,157219,Midnight at the Pera Palace,2022,157219
+tv,35,Shadow and Bone,English,Shadow and Bone,2021,,1,search,1.0,85720,Shadow and Bone,2021,85720
+tv,34,The Fame Game,Hindi,The Fame Game,2022,,1,search,1.0,156441,The Fame Game,2022,156441
+tv,33,Euphoria,English,Euphoria,2019,,1,search,1.0,85552,Euphoria,2019,85552
+tv,32,All of Us Are Dead (Hindi+En),Others,All of Us Are Dead,2022,hi+en,1,search,1.0,99966,All of Us Are Dead,2022,99966
+tv,31,Paanch Phoron,Kolkata,Paanch Phoron,2019,,1,search,1.0,87032,Paanch Phoron,2019,87032
+tv,30,Paranoia,Kolkata,Paranoia,2017,,1,search,1.0,95955,Paranoia,2017,95955
+tv,29,Astey Ladies,Kolkata,Astey Ladies,2019,,1,search,1.0,87715,Astey Ladies,2019,87715
+tv,28,Cartoon,Kolkata,Cartoon,2017,,1,search,1.0,84795,Cartoon,2017,84795 232235
+tv,27,Dujone,Kolkata,Dujone,2021,,1,search,1.0,128898,Dujone,2021,128898
+tv,26,Damayanti,Kolkata,Damayanti,2020,,1,search,1.0,111918,Damayanti,2020,111918
+tv,25,Robindronath Ekhane Kawkhono Khete Aashenni,Kolkata,Robindronath Ekhane Kawkhono Khete Aashenni,2021,,1,search,1.0,131066,Robindronath Ekhane Kawkhono Khete Aashenni,2021,131066
+tv,23,Boli (2021),Bangla,Boli,2021,,1,search,1.0,146086,Boli,2021,146086
+tv,22,Juju Ashche (2022),Bangla,Juju Ashche,2022,,0,,0.393,,,,304157
+tv,21,The Great Indian Murder,Hindi,The Great Indian Murder,2022,,1,search,1.0,155846,The Great Indian Murder,2022,155846
+tv,19,Rudra: The Edge Of Darkness,Hindi,Rudra: The Edge Of Darkness,2022,,1,search,1.0,123888,Rudra: The Edge Of Darkness,2022,123888
+tv,18,GHOUL,Hindi,GHOUL,2018,,1,search,1.0,80707,GHOUL,2018,80707 84587
+tv,17,Decoupled,Hindi,Decoupled,2021,,1,search,1.0,138328,Decoupled,2021,138328
+tv,15,Shob Choritro,Kolkata,Shob Choritro,,,1,search,1.0,157823,Shob Choritro,2022,157823
+tv,14,Shaaticup,Bangla,Shaaticup,2022,,1,search,1.0,155957,Shaaticup,2022,155957
+tv,13,Goblin (Bangla Dub),Others,Goblin,2016,bn,1,search,1.0,67915,Guardian: The Lonely and Great God,2016,67915 261354 82591 74120 76286
+tv,11,Ladies and Gentlemen,Bangla,Ladies and Gentlemen,2021,,1,search,1.0,128857,Ladies and Gentlemen,2021,128857
+tv,9,Taqdeer,Bangla,Taqdeer,2020,,1,search,1.0,114809,Taqdeer,2020,114809
+tv,8,Bilaap 2021,Bangla,Bilaap,2021,,1,search,1.0,130801,Bilaap,2021,130801
+tv,7,Koshtoneer (2021),Bangla,Koshtoneer,2021,,0,,0.0,,,,
+tv,4,Contract,Bangla,Contract,2021,,1,search,1.0,121119,Contract,2021,121119 133250 139803
+tv,3,Driver (2022),Bangla,Driver,2022,,0,,0.65,,,,216649 156841 203190 109155 119769
+tv,2,August 14,Bangla,August 14,2020,,1,search,1.0,105174,August 14,2020,105174
+tv,1,Dhaka Metro,Bangla,Dhaka Metro,2019,,1,search,1.0,89324,Dhaka Metro,2019,89324
+tv,668,D7 (2019),Hindi,D7,2019,,1,search,0.97,88634,D7,2019,88634 93647 89777
+tv,85,Breathe,Hindi,Breathe,2018,,1,search,1.0,76659,Breathe,2018,76659
+tv,49,The Broker (2021),Bangla,The Broker,2021,,0,,0.058,,,,277028 24121

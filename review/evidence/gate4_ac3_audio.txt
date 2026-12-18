@@ -1,0 +1,8 @@
+Prey (2022), catalog stream 3348: H.264 video, AC3 5.1 audio (Matroska A_AC3). The emulator has no AC3 MediaCodec, so FFmpeg decodes it.
+12-18 02:05:15.545 10674 10674 I AkashPlayer: start MOVIE movie:3348
+12-18 02:05:19.270 10674 10674 I AkashPlayer: tracks: 1 audio, 4 subtitles, start audio=English 5.1 sub=off
+12-18 02:05:20.145 10674 10674 I AkashPlayer: first frame after 4598 ms
+
+audio_flinger while playing (the app is client 10674): active track, PCM 16 bit, channel mask 3F = 5.1, 48000 Hz, 0 underruns
+    Type     Id Active Client Session Port Id S  Flags   Format Chn mask  SRate ST Usg CT  G db  L dB  R dB  VS dB   Server FrmCnt  FrmRdy F Underruns  Flushed   Latency
+            132    yes  10674     817      92 A  0x000 00000001 0000003F  48000  3   1  3   -40     0     0     0  005C7182  12000   12000 A         0        0 -345745.06 k

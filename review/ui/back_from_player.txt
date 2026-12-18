@@ -1,0 +1,17 @@
+Back from the player, checked on the emulator on 17 Dec 2026 with real catalog titles.
+
+Live channel: Sport TV 3, from the Football Live row on Home.
+  Focused before: Football Live tile "Sport TV 3" at [232,657][704,923].
+  Played 15 s. The channel picture showed (review/screens/25_played_live_sport_tv_3.png).
+  Back: focus returned to the same tile "Sport TV 3" at [232,657][704,923].
+  Log: AkashUi back from player, focus on football/1522 restored=true
+
+Movie: Abby Sen (2015), opened from Recently Added Movies on Home.
+  Focused before: the Play button on its details page at [112,555][314,651].
+  Played 20 s. The film was playing (censor certificate frame at the start).
+  Back: focus returned to the Play button at [112,555][314,651].
+  Log: AkashUi back from player, focus on btn:play restored=true
+  Back once more: focus returned to the Abby Sen card on Home at [232,660][472,1020].
+
+Trailer: Panchayat, Trailer button on its details page.
+  Back from the trailer screen: focus returned to the Trailer button at [414,655][648,747].

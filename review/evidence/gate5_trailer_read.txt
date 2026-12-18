@@ -1,0 +1,7 @@
+uYPbbksJxIg preview 720p: 16778784 of 16778784 bytes in 20112 ms (6.7 Mbps), first bytes after 148 ms, new urls 0 [], trailer is 187 s long
+uYPbbksJxIg full 1080p video: 41335997 bytes in 22330 ms (14.8 Mbps), new urls 0 []
+zSWdZVtXT7E preview 720p: 6906216 of 6906216 bytes in 3187 ms (17.3 Mbps), first bytes after 65 ms, new urls 0 [], trailer is 175 s long
+zSWdZVtXT7E full 1080p video: 25256009 bytes in 8211 ms (24.6 Mbps), new urls 0 []
+TcMBFSGVi1c preview read failed: java.io.IOException: HTTP 403 at bytes [2097152, 4194304]
+Way9Dexny3w preview 720p: 7143214 of 7143214 bytes in 9260 ms (6.2 Mbps), first bytes after 105 ms, new urls 0 [], trailer is 144 s long
+Way9Dexny3w full 1080p video: 25888006 bytes in 12260 ms (16.9 Mbps), new urls 0 []

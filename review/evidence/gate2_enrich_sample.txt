@@ -1,0 +1,40 @@
+enriched 210 titles in 64 s (306 ms per title with 3 workers, 285 TMDB requests)
+matched 208 of 210 (99.0%), by source: search 61, provider id 147, people 0
+same pick as the study run: 209 of 210
+  differs: Ali: app 1471250, study 1648867
+IMDb: 194 ratings kept, 194 titles rated, for example Saving Private Ryan 8.6 (1677360 votes), Harry Potter and the Deathly Hallows: Part 2 8.1 (1073794 votes), Iron Man 2 6.9 (968128 votes), Westworld 8.4 (564168 votes), Star Wars: The Rise of Skywalker 6.3 (556045 votes)
+trending this week in the library: 96
+titles holding several provider copies: 1 shown
+  Fired (2010): Original = Fired (2010)  |  Original = Fired (2010)
+series Ali Baba Aur 40 Bhoot: 4 episodes in 1 seasons, ordered true, 4 with titles, 4 with stills
+    S1 E1 Chinh
+    S1 E2 Talash
+    S1 E3 Band Kua
+series Satrangi: Badle Ka Khel: 7 episodes in 1 seasons, ordered true, 7 with titles, 7 with stills
+    S1 E1 From Truce to War
+    S1 E2 Rise of the Ruthless
+    S1 E3 Trust and Treachery
+series HIS & HERS: 6 episodes in 1 seasons, ordered true, 0 with titles, 6 with stills
+    S1 E1 Episode 1 (TMDB)
+    S1 E2 Episode 2 (TMDB)
+    S1 E3 Episode 3 (TMDB)
+series Mrs. Deshpande: 6 episodes in 1 seasons, ordered true, 6 with titles, 6 with stills
+    S1 E1 Takes One to Catch One
+    S1 E2 The Secret Letters
+    S1 E3 Truth in the Woods
+series The Beast in Me: 8 episodes in 1 seasons, ordered true, 8 with titles, 8 with stills
+    S1 E1 Sick Puppy
+    S1 E2 Just Don't Want to Be Lonely
+    S1 E3 Elephant in the Room
+series Maharani: 36 episodes in 4 seasons, ordered true, 36 with titles, 36 with stills
+    S1 E1 Jaat Na Poocho Sadhu Ki
+    S1 E2 Dekh Tamasha Kursi Ka
+    S1 E3 Ghoonghat Ke Pat Khol Re
+series Criminal Justice: Behind Closed Doors: 8 episodes in 1 seasons, ordered true, 8 with titles, 8 with stills
+    S1 E1 A Perfect Family
+    S1 E2 Open and Shut
+    S1 E3 Reasonable Doubt
+series Fargo: 20 episodes in 2 seasons, ordered true, 20 with titles, 20 with stills
+    S1 E1 The Crocodile's Dilemma
+    S1 E2 The Rooster Prince
+    S1 E3 A Muddy Road

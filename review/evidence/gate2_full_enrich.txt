@@ -1,0 +1,15 @@
+enriched 3965 titles in 1194 s (301 ms per title with 3 workers, 5686 TMDB requests)
+movies: 3098 cards before matching, 3087 after merging, 3034 matched (98.3%), 0 failed on the network
+  Bangla: 271 of 314
+  English: 981 of 981
+  Hindi: 981 of 982
+  Kolkata: 308 of 313
+  Others: 493 of 497
+series: 867 cards before matching, 862 after merging, 838 matched (97.2%), 0 failed on the network
+  Bangla: 81 of 92
+  English: 312 of 313
+  Hindi: 313 of 316
+  Kolkata: 107 of 113
+  Others: 25 of 28
+by source: provider id 2798, search 1055, people 19
+IMDb ratings for 3716 titles, 86 trending titles in the library

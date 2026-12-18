@@ -1,0 +1,31 @@
+provider now: 206 channels in 9 dropped live categories, 19 movies in Music
+first sync: 15786 ms, 3965 titles, 111 channels, 3115 movies, 872 series, database 7120 KB
+dropped at sync: 206 channels, 19 movies, 0 series, 10 categories, 2 old rows deleted
+categories kept: live [Bangla, Sports, Sports Football], movies [Bangla, Kolkata, Hindi, English, Others]
+TMDB queue: 3965 titles pending, none from Music (19 Music-only titles checked)
+search probes with no hit: channels [Time TV (USA), Channel S (uk), NRB Bangla, TBN24 USA, Deshe Bideshe, Nandan TV, Probashi Bangla, Tele Film], Music titles [Best of Ayub Bacchu, Best of Subir Nandi, Best of Syed Abdul Hadi, Konok Chapa - Taal Patar Bashi, Samina Chowdhury - Shure rang, Coke Studio Bangla Concert Army Stadium, James Concert - Gaan Piriti - Kalkata, Jubin Nautiyal - The Garden Concert]
+second sync: 6024 ms, 0 new, 0 changed, 4098 unchanged of 4098, 0 deleted
+movie titles with several copies before TMDB merging: 17
+  Animals (2026): Original = Animals (2026)  |  Original = Animals (2026)
+  Beast (2022): Hindi + Tamil = Beast (2022) Hindi-Tamil Dual Audio  |  Hindi = Beast (2022) Hindi
+  Calling Sahasra (2023): Original = Calling Sahasra (2023)  |  Original = Calling Sahasra (2023)
+  Connect (2022): Hindi = Connect (2022) Hindi  |  Original = Connect (2022)
+  Court - State Vs. A Nobody (2025): Original = Court - State Vs. A Nobody (2025)  |  Original = Court: State vs. A Nobody (2025)
+  Devara: Part 1 (2024): Original = Devara: Part 1 (2024)  |  Original = Devara : Part 1 (2024)
+  Eagle (2024): Hindi = Eagle (Hindi) (2024)  |  Original = Eagle (2024)
+  Fired (2010): Original = Fired (2010)  |  Original = Fired (2010)
+  Ice-Cream (2016): Original = Ice-Cream (2016)  |  Original = Ice Cream (2016)
+  In the Lost Lands (2025): Original = In the Lost Lands (2025)  |  Original = In the Lost Lands (2025)
+  Jawan (2023): CAM = Jawan (2023) DVDScr  |  Original = Jawan (2023)
+  Kannappa (2025): Original = Kannappa (2025)  |  Original = Kannappa (2025)
+  Khawto (2016): Original = Khawto (2016)  |  Original = Khawto (2016)
+  Last Breath (2025): Original = Last Breath (2025)  |  Original = Last Breath (2025)
+  Password (2019): Original = Password 2019  |  Original = Password (2019)
+  Toofaan (2021): Original = Toofaan (2021)  |  Original = Toofaan (2021)
+  Viraata Parvam (2022): Telugu = Viraata Parvam (2022) Telugu  |  Hindi = Viraata Parvam (2022) Hindi
+series joined from several provider entries: 5 shown
+  Bodies: Bodies (2023)  |  Bodies (2023)
+  Fool Me Once: Fool Me Once (2024)  |  Fool Me Once (2024)
+  Nikhoj: Nikhoj  |  Nikhoj
+  The Gentlemen: The Gentlemen (2024)  |  The Gentlemen (2024)
+  Under the Banner of Heaven: Under the Banner of Heaven  |  Under the Banner of Heaven

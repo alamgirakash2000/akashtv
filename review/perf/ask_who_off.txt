@@ -1,0 +1,4 @@
+Ask who is watching turned off in Settings > Profiles, then a cold start of the release build.
+am start TotalTime 2340 ms. The picker was not shown (no "profiles shown" mark).
+profile picked 2262 ms, home rows shown 3587 ms, home hero shown 5491 ms after process start.
+Home opened on Continue Watching with the Resume hero (screenshot 02c).

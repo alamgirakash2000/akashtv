@@ -1,0 +1,163 @@
+== Interstellar (zSWdZVtXT7E)
+   title: Interstellar - Trailer - Official Warner Bros. UK, 175 s, resolved in 2142 ms, 52 streams
+     - VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1920x1080@25 2315kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1280x720@25 1216kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401F 1280x720@25 919kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 854x480@25 782kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 854x480@25 504kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 640x360@25 549kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 640x360@25 320kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 426x240@25 206kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D4015 426x240@25 175kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 256x144@25 107kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D400C 256x144@25 105kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 138kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 70kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 52kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.5 0x0@0 49kbps PROGRESSIVE  client=VISIONOS
+     (and 35 dubbed audio streams, never picked)
+   preview pick: VIDEO_ONLY mp4 avc1.4D401F 1280x720@25 919kbps PROGRESSIVE
+   full pick:    VIDEO_ONLY mp4 avc1.640028 1920x1080@25 3080kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+   preview first 2 MB: HTTP 206, 2097152 bytes in 3024 ms = 5.5 Mbps (stream peak 0.9 Mbps), media=true
+   full video first 128 KB: HTTP 206, media=true
+   full audio first 128 KB: HTTP 206, media=true
+== The Dark Knight (EXeTwQWrcwY)
+   title: The Dark Knight (2008) Official Trailer #1 - Christopher Nolan Movie HD, 150 s, resolved in 1023 ms, 15 streams
+     - VIDEO_ONLY webm vp9 1280x544@30 1074kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401F 1280x544@30 998kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 854x362@30 761kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 854x362@30 539kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 640x272@30 477kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 640x272@30 291kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D400D 426x182@30 258kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 426x182@30 145kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 256x128@30 105kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 av01.0.00M.08 256x128@30 97kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 99kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 55kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.5 0x0@0 49kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 47kbps PROGRESSIVE  client=VISIONOS
+   preview pick: VIDEO_ONLY mp4 avc1.4D401F 1280x544@30 998kbps PROGRESSIVE
+   full pick:    VIDEO_ONLY mp4 avc1.4D401F 1280x544@30 998kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+   preview first 2 MB: HTTP 206, 2097152 bytes in 1604 ms = 10.5 Mbps (stream peak 1.0 Mbps), media=true
+   full video first 128 KB: HTTP 206, media=true
+   full audio first 128 KB: HTTP 206, media=true
+== Inception (YoHD9XEInc0)
+   title: Inception (2010) Official Trailer #1 - Christopher Nolan Movie HD, 143 s, resolved in 1088 ms, 15 streams
+     - VIDEO_ONLY webm vp9 1280x720@24 1078kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 863kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 854x480@24 596kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 854x480@24 586kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 640x360@24 352kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 640x360@24 333kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 426x240@24 191kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D4015 426x240@24 163kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 256x144@24 97kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D400C 256x144@24 86kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 143kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 70kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 53kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.5 0x0@0 50kbps PROGRESSIVE  client=VISIONOS
+   preview pick: VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 863kbps PROGRESSIVE
+   full pick:    VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 863kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+   preview first 2 MB: HTTP 206, 2097152 bytes in 1791 ms = 9.4 Mbps (stream peak 0.9 Mbps), media=true
+   full video first 128 KB: HTTP 206, media=true
+   full audio first 128 KB: HTTP 206, media=true
+== Avengers: Endgame (TcMBFSGVi1c)
+   title: Marvel Studios' Avengers: Endgame - Official Trailer, 146 s, resolved in 1022 ms, 17 streams
+     - VIDEO_ONLY mp4 avc1.640028 1920x1080@24 4331kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1920x1080@24 2199kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 1332kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1280x720@24 1316kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 854x480@24 957kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 854x480@24 580kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 640x360@24 598kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 640x360@24 308kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D4015 426x240@24 244kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 426x240@24 129kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D400C 256x144@24 110kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 256x144@24 74kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 150kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 79kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 61kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.5 0x0@0 50kbps PROGRESSIVE  client=VISIONOS
+   preview pick: VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 1332kbps PROGRESSIVE
+   full pick:    VIDEO_ONLY mp4 avc1.640028 1920x1080@24 4331kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+   preview first 2 MB: HTTP 206, 2097152 bytes in 1583 ms = 10.6 Mbps (stream peak 1.3 Mbps), media=true
+   full video first 128 KB: HTTP 206, media=true
+   full audio first 128 KB: HTTP 206, media=true
+== Oppenheimer (uYPbbksJxIg)
+   title: Oppenheimer | New Trailer, 187 s, resolved in 1816 ms, 17 streams
+     - VIDEO_ONLY mp4 avc1.640028 1920x1080@24 3633kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1920x1080@24 1716kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1280x720@24 1045kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 1032kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 854x480@24 737kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 854x480@24 558kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 640x360@24 448kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 640x360@24 361kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D4015 426x240@24 214kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 426x240@24 150kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D400C 256x144@24 105kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 256x144@24 85kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 142kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 74kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 57kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.5 0x0@0 49kbps PROGRESSIVE  client=VISIONOS
+   preview pick: VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 1032kbps PROGRESSIVE
+   full pick:    VIDEO_ONLY mp4 avc1.640028 1920x1080@24 3633kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+   preview first 2 MB: HTTP 206, 2097152 bytes in 8031 ms = 2.1 Mbps (stream peak 1.0 Mbps), media=true
+   full video first 128 KB: HTTP 206, media=true
+   full audio first 128 KB: HTTP 206, media=true
+== Dune: Part Two (catalog) (Way9Dexny3w)
+   title: Dune: Part Two | Official Trailer, 144 s, resolved in 1396 ms, 17 streams
+     - VIDEO_ONLY mp4 avc1.640028 1920x1080@24 3008kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1920x1080@24 2044kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 1280x720@24 827kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 819kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 854x480@24 507kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 854x480@24 433kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 640x360@24 363kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 640x360@24 269kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 426x240@24 194kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D4015 426x240@24 138kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 256x144@24 93kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D400C 256x144@24 78kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 137kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 71kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 55kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.5 0x0@0 49kbps PROGRESSIVE  client=VISIONOS
+   preview pick: VIDEO_ONLY mp4 avc1.4D401F 1280x720@24 819kbps PROGRESSIVE
+   full pick:    VIDEO_ONLY mp4 avc1.640028 1920x1080@24 3008kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+   preview first 2 MB: HTTP 206, 2097152 bytes in 1636 ms = 10.3 Mbps (stream peak 0.8 Mbps), media=true
+   full video first 128 KB: HTTP 206, media=true
+   full audio first 128 KB: HTTP 206, media=true
+== The Vampire Diaries (catalog) (Ht22r0L-KM4)
+   title: Stefan Salvatore | another love ~ kurdish sub HD, 240 s, resolved in 1356 ms, 7 streams
+     - VIDEO_ONLY mp4 avc1.64001F 1280x720@30 1343kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D401E 640x360@30 487kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY webm vp9 640x360@30 196kbps PROGRESSIVE  client=VISIONOS
+     - VIDEO_ONLY mp4 avc1.4D400C 256x144@30 120kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY webm opus 0x0@0 153kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE  client=VISIONOS
+     - AUDIO_ONLY m4a mp4a.40.5 0x0@0 50kbps PROGRESSIVE  client=VISIONOS
+   preview pick: VIDEO_ONLY mp4 avc1.64001F 1280x720@30 1343kbps PROGRESSIVE
+   full pick:    VIDEO_ONLY mp4 avc1.64001F 1280x720@30 1343kbps PROGRESSIVE + AUDIO_ONLY m4a mp4a.40.2 0x0@0 130kbps PROGRESSIVE
+   preview first 2 MB: HTTP 206, 2097152 bytes in 1807 ms = 9.3 Mbps (stream peak 1.3 Mbps), media=true
+   full video first 128 KB: HTTP 206, media=true
+   full audio first 128 KB: HTTP 206, media=true
+== BEEF (catalog) (AFPIMHBzGDs)
+   resolve failed: org.schabi.newpipe.extractor.exceptions.PrivateContentException: This video is private
+   attempt 2 with fresh urls
+   resolve failed: org.schabi.newpipe.extractor.exceptions.PrivateContentException: This video is private
+== new urls were needed 1 times
+== broken key: failed as expected: ContentNotAvailableException
+== cache: second resolve of zSWdZVtXT7E took 1751 us, same answer=true
+== resolved 7 of 8
