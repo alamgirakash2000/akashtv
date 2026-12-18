@@ -1,10 +1,12 @@
 Dry run: git and gh commands are printed, not run. Nothing is changed.
 
 1. Tools
-  [dry run] winget install --id GitHub.cli -e
+  git and gh are there.
 
 2. GitHub login
   [dry run] gh auth status
+  [dry run] gh auth setup-git --hostname github.com
+  Logged in, and Git uses the same login.
 
 3. Update link
   [dry run] gh api user --jq .login
@@ -18,9 +20,8 @@ Dry run: git and gh commands are printed, not run. Nothing is changed.
   [dry run] gh release view v1.0.0 --repo your-github-name/AkashTV
 
 5. Repository
-  [dry run] git init -b main
-  [dry run] git config user.name your-github-name
-  [dry run] git config user.email your-github-name@users.noreply.github.com
+  The local repository is already set up.
+  [dry run] git config http.postBuffer 524288000
   [dry run] git remote get-url origin
   [dry run] git remote add origin https://github.com/your-github-name/AkashTV.git
 
@@ -28,6 +29,7 @@ Dry run: git and gh commands are printed, not run. Nothing is changed.
   [dry run] git add -A
   [dry run] git commit -m 'AkashTV v1.0.0'
   [dry run] git ls-remote --heads origin main
+  Uploading to GitHub. The first upload is about 100 MB and can take a few minutes.
   [dry run] git push -u origin main
 
 7. Release
